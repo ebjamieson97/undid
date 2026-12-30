@@ -1,0 +1,7 @@
+silo_name,start_time,end_time,treatment_time
+11,2000,2003,2001
+s11,2000,2003,2002
+35,2000,2003,2003
+s3,2000,2003,control
+22,2000,2003,control
+33,2000,2003,control

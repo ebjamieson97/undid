@@ -16,26 +16,33 @@ at each data silo.
 {cmd:undid_stage_two} reads the empty difference dataframe CSV file generated in stage one 
 and fills it. It calculates differences in mean outcomes (with and without covariate adjustment)
 and saves results in a filled_diff_df CSV file. It also generates a trends_data CSV file
-containing mean outcomes over time for visualization. Both files are saved with the silo name appended.
+containing the mean outcomes of every period. Both files are saved with the silo name appended.
+{p_end}
+
+{phang}
+Under common adoption, and with implementation "region", only the trends_data CSV file is created. 
+It is all that stage three needs.
 {p_end}
 
 {title:Syntax}
 
 {p 8 17 2}
 {cmd:undid_stage_two}
+{ifin}
 {cmd:,}
 {cmd:empty_diff_filepath(}{it:string}{cmd:)}
 {cmd:silo_name(}{it:string}{cmd:)}
 {cmd:time_column(}{it:varname}{cmd:)}
 {cmd:outcome_column(}{it:varname}{cmd:)}
-{cmd:silo_date_format(}{it:string}{cmd:)}
 {p_end}
 
 {p 8 17 2}
-[{cmd:consider_covariates(}{it:integer}{cmd:)}
+[{cmd:silo_date_format(}{it:string}{cmd:)}
+{cmd:consider_covariates(}{it:integer}{cmd:)}
 {cmd:filepath(}{it:string}{cmd:)}
 {cmd:anonymize_weights(}{it:integer}{cmd:)}
-{cmd:anonymize_size(}{it:integer}{cmd:)}]
+{cmd:anonymize_size(}{it:integer}{cmd:)}
+{cmd:factor(}{it:varlist}{cmd:)}]
 {p_end}
 
 {title:Parameters}
@@ -46,12 +53,13 @@ containing mean outcomes over time for visualization. Both files are saved with 
 {syntab:Required}
 {synopt:{opt empty_diff_filepath(string)}}filepath to empty_diff_df.csv file from stage one{p_end}
 {synopt:{opt silo_name(string)}}name of the local silo (must match spelling in empty_diff_df.csv){p_end}
-{synopt:{opt time_column(varname)}}name of date variable in local dataset (must be string){p_end}
+{synopt:{opt time_column(varname)}}name of date variable in local dataset: a string, a Stata date variable, or years{p_end}
 {synopt:{opt outcome_column(varname)}}name of outcome variable in local dataset (must be numeric){p_end}
-{synopt:{opt silo_date_format(string)}}date format used in local silo data{p_end}
 
 {syntab:Optional}
+{synopt:{opt silo_date_format(string)}}date format used in local silo data; only needed if time_column is a string{p_end}
 {synopt:{opt consider_covariates(integer)}}compute covariate-adjusted estimates: 1 = yes, 0 = no (default: 1){p_end}
+{synopt:{opt factor(varlist)}}covariates whose numbers stand for categories; they are turned into dummy variables, as string covariates always are{p_end}
 {synopt:{opt filepath(string)}}directory to save output files (default: temporary directory){p_end}
 
 {syntab:Privacy Protection}
@@ -63,7 +71,7 @@ containing mean outcomes over time for visualization. Both files are saved with 
 {title:Date Format Options}
 
 {pstd}
-The {cmd:silo_date_format()} parameter must match the format of dates in your {cmd:time_column()}. 
+If {cmd:time_column()} is a string variable, {cmd:silo_date_format()} must match its format. 
 Supported formats:
 
 {synoptset 25 tabbed}{...}
@@ -91,13 +99,13 @@ Supported formats:
 {p2colreset}{...}
 
 {pstd}
-Ensure the format specified exactly matches your data. The time_column must be a string variable 
-in one of these formats.
+Ensure the format specified exactly matches your data.
 
 {title:Output Files}
 
 {pstd}
-{cmd:undid_stage_two} generates two CSV files:
+{cmd:undid_stage_two} generates two CSV files (only the second one under common adoption and with 
+implementation "region"):
 
 {pstd}
 {bf:1. filled_diff_df_[silo_name].csv}
@@ -122,14 +130,13 @@ period-to-period contrast with columns for:
 {bf:2. trends_data_[silo_name].csv}
 
 {phang}
-Contains mean outcomes over time for parallel trends visualization. Each row represents a 
-time period with columns for:
+Contains mean outcomes over time. Each row represents a time period with columns for:
 
 {phang2}
 - Mean outcome (mean_outcome){p_end}
 
 {phang2}
-- Covariate-adjusted mean outcome (mean_outcome_residualized){p_end}
+- Covariate-adjusted mean outcome (lambda_covariates){p_end}
 
 {phang2}
 - Sample size at each time point{p_end}
@@ -203,43 +210,17 @@ absolutely required.
 Before running {cmd:undid_stage_two}, ensure your local dataset has:
 
 {phang}
-1. {bf:Time variable} as a string in one of the supported date formats{p_end}
+1. {bf:Time variable}: a string in one of the supported date formats, a Stata date variable, or years{p_end}
 
 {phang}
-2. {bf:Outcome variable} as a numeric variable with no missing values{p_end}
+2. {bf:Outcome variable}: numeric{p_end}
 
 {phang}
-3. {bf:Covariate variables} (if used) as numeric variables with no missing values{p_end}
+3. {bf:Covariate variables} (if used): with the names used in empty_diff_df.csv; string variables 
+are treated as categories{p_end}
 
 {pstd}
-The command performs extensive validation and will display informative error messages if 
-requirements are not met.
-
-{title:Common Issues and Solutions}
-
-{pstd}
-{bf:Error: time_column must be a string variable}
-
-{phang}
-Solution: Convert your time variable to string format matching one of the supported date formats
-
-{pstd}
-{bf:Error: The silo_name is not recognized}
-
-{phang}
-Solution: Check spelling matches exactly with empty_diff_df.csv (case-sensitive)
-
-{pstd}
-{bf:Error: covariate has missing values}
-
-{phang}
-Solution: Either drop observations with missing covariates or set consider_covariates(0)
-
-{pstd}
-{bf:Error: The local silo must have at least one obs before and after treatment}
-
-{phang}
-Solution: Verify your data includes both pre- and post-treatment periods
+Observations with missing values in any of these variables are left out, with a warning.
 
 {title:Package Author}
 
@@ -261,10 +242,10 @@ To cite the {cmd:undid} Stata package:{p_end}
 
 {pstd}
 Eric Jamieson (2026). undid: Difference-in-Differences with Unpoolable Data. 
-Stata package version 2.0.0. {browse "https://github.com/ebjamieson97/undid"}{p_end}
+Stata package version 3.0.0. {browse "https://github.com/ebjamieson97/undid"}{p_end}
 
 {* undid_stage_two                                    }
 {* written by Eric Jamieson                           }
-{* version 1.1.0 2025-09-30                           }
+{* version 3.0.0 2026-12-29                           }
 
 {smcl}

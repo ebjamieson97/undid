@@ -1,0 +1,19 @@
+silo_name,gvar,treat,diff_times,gt,RI,start_time,end_time,weights,diff_estimate,diff_var,diff_estimate_covariates,diff_var_covariates,covariates,date_format,freq,n,n_t,anonymize_size,treatment_times,implementation
+s3,2001,1,2001;2000,2001;2001,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s3,2001,1,2002;2000,2001;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s17,2001,0,2001;2000,2001;2001,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s17,2001,0,2002;2000,2001;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s2,2001,0,2001;2000,2001;2001,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s2,2001,0,2002;2000,2001;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s14,2001,0,2001;2000,2001;2001,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s14,2001,0,2002;2000,2001;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+16,2002,1,2002;2001,2002;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s17,2002,0,2002;2001,2002;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+38,2002,1,2002;2001,2002;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s2,2002,0,2002;2001,2002;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s14,2002,0,2002;2001,2002;2002,0,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+16,2001,-1,2001;2000,2001;2001,1,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+16,2001,-1,2002;2000,2001;2002,1,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+s3,2002,-1,2002;2001,2002;2002,1,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+38,2001,-1,2001;2000,2001;2001,1,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended
+38,2001,-1,2002;2000,2001;2002,1,2000,2002,att,NA,NA,NA,NA,x1;x2,yyyy,1 year,NA,NA,NA,2001;2002,blended

@@ -1,0 +1,7 @@
+silo_name,start_time,end_time,treatment_time
+New York,2000,2001,2003
+s16,2000,2001,2003
+s6,2000,2001,2003
+27,2000,2001,2003
+s19,2000,2001,2003
+32,2000,2001,control

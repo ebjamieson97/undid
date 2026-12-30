@@ -40,7 +40,7 @@ silo was treated (or if it serves as a control), and any covariates to be includ
 {synopthdr}
 {synoptline}
 {syntab:Required}
-{synopt:{opt silo_names(string)}}space-separated list of silo names{p_end}
+{synopt:{opt silo_names(string)}}space-separated list of silo names; put names with spaces in quotes{p_end}
 {synopt:{opt start_times(string)}}space-separated list of start times for each silo{p_end}
 {synopt:{opt end_times(string)}}space-separated list of end times for each silo{p_end}
 {synopt:{opt treatment_times(string)}}space-separated list of treatment times; use "control" for control silos{p_end}
@@ -93,10 +93,10 @@ To cite the {cmd:undid} Stata package:{p_end}
 
 {pstd}
 Eric Jamieson (2026). undid: Difference-in-Differences with Unpoolable Data. 
-Stata package version 2.0.0. {browse "https://github.com/ebjamieson97/undid"}{p_end}
+Stata package version 3.0.0. {browse "https://github.com/ebjamieson97/undid"}{p_end}
 
 {* undid_init                                         }
 {* written by Eric Jamieson                           }
-{* version 1.0.0 2025-02-15                           }
+{* version 3.0.0 2026-12-29                           }
 
 {smcl}

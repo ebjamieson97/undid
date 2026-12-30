@@ -1,0 +1,6 @@
+silo_name,treat,common_treatment_time,start_time,end_time,weights,diff_estimate,diff_var,diff_estimate_covariates,diff_var_covariates,covariates,date_format,freq,n,n_t,anonymize_size,implementation
+14,1,2003,2000,2005,diff,NA,NA,NA,NA,x1;x2,yyyy,2 years,NA,NA,NA,blended;region
+s16,0,2003,2000,2005,diff,NA,NA,NA,NA,x1;x2,yyyy,2 years,NA,NA,NA,blended;region
+B.C.,0,2003,2000,2005,diff,NA,NA,NA,NA,x1;x2,yyyy,2 years,NA,NA,NA,blended;region
+29,0,2003,2000,2005,diff,NA,NA,NA,NA,x1;x2,yyyy,2 years,NA,NA,NA,blended;region
+s9,0,2003,2000,2005,diff,NA,NA,NA,NA,x1;x2,yyyy,2 years,NA,NA,NA,blended;region

@@ -1,0 +1,10 @@
+silo_name,treatment_time,time,mean_outcome,lambda_covariates,covariates,date_format,freq,n,diff_var,diff_var_covariates,weights,anonymize_size,implementation
+13,control,01/31/2000,3.4565275,3.91206266562076,x3;x1,mm/dd/yyyy,6 months,4,NA,NA,both,NA,blended
+13,control,07/31/2000,6.130244,6.14563686619927,x3;x1,mm/dd/yyyy,6 months,5,NA,NA,both,NA,blended
+13,control,01/31/2001,5.569906,6.213701375198,x3;x1,mm/dd/yyyy,6 months,5,NA,NA,both,NA,blended
+13,control,07/31/2001,5.932475,6.58388452486655,x3;x1,mm/dd/yyyy,6 months,4,NA,NA,both,NA,blended
+13,control,01/31/2002,6.95155,7.38019884066124,x3;x1,mm/dd/yyyy,6 months,4,NA,NA,both,NA,blended
+13,control,07/31/2002,7.22466666666667,7.7263964463359,x3;x1,mm/dd/yyyy,6 months,6,NA,NA,both,NA,blended
+13,control,01/31/2003,8.69198714285714,8.57145751948975,x3;x1,mm/dd/yyyy,6 months,7,NA,NA,both,NA,blended
+13,control,07/31/2003,8.77152333333333,9.43469249940837,x3;x1,mm/dd/yyyy,6 months,6,NA,NA,both,NA,blended
+13,control,01/31/2004,10.38607,11.5683810848579,x3;x1,mm/dd/yyyy,6 months,1,NA,NA,both,NA,blended

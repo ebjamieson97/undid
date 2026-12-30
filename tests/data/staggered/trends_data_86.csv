@@ -1,0 +1,13 @@
+silo_name,treatment_time,time,mean_outcome,lambda_covariates,covariates,date_format,freq,n,diff_var,diff_var_covariates,weights,anonymize_size,implementation
+86,control,1989,0.4375,0.424034560001697,asian;black;male,yyyy,1 year,48,NA,NA,both,NA,blended;region
+86,control,1990,0.458333333333333,0.463898629003989,asian;black;male,yyyy,1 year,48,NA,NA,both,NA,blended;region
+86,control,1991,0.325581395348837,0.338542857330863,asian;black;male,yyyy,1 year,43,NA,NA,both,NA,blended;region
+86,control,1992,0.307692307692308,0.328555114788007,asian;black;male,yyyy,1 year,26,NA,NA,both,NA,blended;region
+86,control,1993,0.470588235294118,0.476195849879588,asian;black;male,yyyy,1 year,34,NA,NA,both,NA,blended;region
+86,control,1994,0.470588235294118,0.467843792070142,asian;black;male,yyyy,1 year,34,NA,NA,both,NA,blended;region
+86,control,1995,0.475,0.476646955761757,asian;black;male,yyyy,1 year,40,NA,NA,both,NA,blended;region
+86,control,1996,0.392156862745098,0.382190188076734,asian;black;male,yyyy,1 year,51,NA,NA,both,NA,blended;region
+86,control,1997,0.333333333333333,0.338652502827787,asian;black;male,yyyy,1 year,57,NA,NA,both,NA,blended;region
+86,control,1998,0.322033898305085,0.319808552013588,asian;black;male,yyyy,1 year,59,NA,NA,both,NA,blended;region
+86,control,1999,0.333333333333333,0.334845155939406,asian;black;male,yyyy,1 year,66,NA,NA,both,NA,blended;region
+86,control,2000,0.260869565217391,0.247797056098834,asian;black;male,yyyy,1 year,46,NA,NA,both,NA,blended;region

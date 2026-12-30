@@ -1,0 +1,367 @@
+case,step,message
+c0001,two 11,"W:13 observation(s) shortly after the end time (2002-04-30) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0001,two 11,"W:Collinear covariates were dropped for `implementation = ""region""`: x4. Which of them is dropped depends on the order in which the covariates are listed, and the estimates can depend on that choice."
+c0001,two 31,"W:16 observation(s) shortly after the end time (2002-04-30) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0001,two 31,"W:Collinear covariates were dropped for `implementation = ""region""`: x4. Which of them is dropped depends on the order in which the covariates are listed, and the estimates can depend on that choice."
+c0001,two s14,"W:22 observation(s) shortly after the end time (2002-04-30) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0001,two s14,"W:Collinear covariates were dropped for `implementation = ""region""`: x4. Which of them is dropped depends on the order in which the covariates are listed, and the estimates can depend on that choice."
+c0001,two s18,"W:17 observation(s) shortly after the end time (2002-04-30) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0001,two s18,"W:Collinear covariates were dropped for `implementation = ""region""`: x4. Which of them is dropped depends on the order in which the covariates are listed, and the estimates can depend on that choice."
+c0001,three 1,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0001,three 1,W:'nperm' was set to 1e+06 but only 2 exist. Setting nperm =  2
+c0001,three 1,W:'nperm' is less than 399.
+c0001,three 2,W:'notyet' arg is not applicable to common treatment time setting.
+c0001,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0001,three 2,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0001,three 2,W:'nperm' is less than 399.
+c0001,three 3,W:'notyet' arg is not applicable to common treatment time setting.
+c0001,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0001,three 3,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0001,three 3,W:'nperm' is less than 399.
+c0001,three 4,W:'notyet' arg is not applicable to common treatment time setting.
+c0001,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0001,three 4,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0001,three 4,W:'nperm' is less than 399.
+c0010,diff,"W:The following silos are treated after the end time (2003-06-20), so they are used as controls: 27"
+c0010,three 1,W:'notyet' arg is not applicable to common treatment time setting.
+c0010,three 1,E:Found 5 untreated silos and 0 treated silos. Unable to compute aggregate ATT.
+c0010,three 2,W:'notyet' arg is not applicable to common treatment time setting.
+c0010,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0010,three 2,W:'nperm' was set to 1e+06 but only 4 exist. Setting nperm =  4
+c0010,three 2,W:'nperm' is less than 399.
+c0010,three 3,W:'notyet' arg is not applicable to common treatment time setting.
+c0010,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0010,three 3,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0010,three 3,W:'nperm' is less than 399.
+c0010,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0010,three 4,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0010,three 4,W:'nperm' is less than 399.
+c0010,three 5,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0010,three 5,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0010,three 5,W:'nperm' is less than 399.
+c0015,diff,"W:The following silos are treated at or before the start time (2000), so they have no period before treatment and cannot serve as controls. They are left out: 37"
+c0015,two 26,W:No obs found for: 2004
+c0015,two s20,W:No obs found for: 2001
+c0015,three 2,"W:No difference is available for 8 of the 70 combinations of silo and (treatment time;period): 26 (2001-01-01;2004-01-01), 26 (2002-01-01;2004-01-01), 26 (2003-01-01;2004-01-01), 26 (2004-01-01;2004-01-01), s20 (2001-01-01;2001-01-01), and 3 more. These are left out."
+c0015,three 2,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 26, s20"
+c0015,three 3,"W:No difference is available for 8 of the 70 combinations of silo and (treatment time;period): 26 (2001-01-01;2004-01-01), 26 (2002-01-01;2004-01-01), 26 (2003-01-01;2004-01-01), 26 (2004-01-01;2004-01-01), s20 (2001-01-01;2001-01-01), and 3 more. These are left out."
+c0015,three 3,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 26, s20"
+c0015,three 4,"W:No difference is available for 8 of the 70 combinations of silo and (treatment time;period): 26 (2001-01-01;2004-01-01), 26 (2002-01-01;2004-01-01), 26 (2003-01-01;2004-01-01), 26 (2004-01-01;2004-01-01), s20 (2001-01-01;2001-01-01), and 3 more. These are left out."
+c0015,three 4,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 26, s20"
+c0015,three 5,"W:No difference is available for 8 of the 70 combinations of silo and (treatment time;period): 26 (2001-01-01;2004-01-01), 26 (2002-01-01;2004-01-01), 26 (2003-01-01;2004-01-01), 26 (2004-01-01;2004-01-01), s20 (2001-01-01;2001-01-01), and 3 more. These are left out."
+c0015,three 5,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 26, s20"
+c0018,diff,"W:The following silos are treated at or before the start time (2000m9), so they have no period before treatment and cannot serve as controls. They are left out: 29"
+c0018,two s6,W:No obs found for: 2000m10
+c0018,three 1,"W:No difference is available for 3 of the 15 combinations of silo and (treatment time;period): s6 (2000-10-01;2000-10-01), s6 (2000-11-01;2000-11-01), s6 (2000-11-01;2000-12-01). These are left out."
+c0018,three 1,E:No treated silo has a difference for the same treatment time and period as a control silo. Unable to compute any ATTs.
+c0018,three 2,"W:No difference is available for 3 of the 20 combinations of silo and (treatment time;period): s6 (2000-10-01;2000-10-01), s6 (2000-11-01;2000-11-01), s6 (2000-11-01;2000-12-01). These are left out."
+c0018,three 2,W:No ATT can be computed for the following treated silos. They are left out of the analysis: s6
+c0018,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0018,three 2,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0018,three 2,W:'nperm' is less than 399.
+c0018,three 3,"W:No difference is available for 3 of the 20 combinations of silo and (treatment time;period): s6 (2000-10-01;2000-10-01), s6 (2000-11-01;2000-11-01), s6 (2000-11-01;2000-12-01). These are left out."
+c0018,three 3,W:No ATT can be computed for the following treated silos. They are left out of the analysis: s6
+c0018,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0018,three 3,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0018,three 3,W:'nperm' is less than 399.
+c0018,three 4,"W:No difference is available for 3 of the 20 combinations of silo and (treatment time;period): s6 (2000-10-01;2000-10-01), s6 (2000-11-01;2000-11-01), s6 (2000-11-01;2000-12-01). These are left out."
+c0018,three 4,W:No ATT can be computed for the following treated silos. They are left out of the analysis: s6
+c0018,three 4,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0018,three 4,W:'nperm' is less than 399.
+c0018,three 5,"W:No difference is available for 3 of the 20 combinations of silo and (treatment time;period): s6 (2000-10-01;2000-10-01), s6 (2000-11-01;2000-11-01), s6 (2000-11-01;2000-12-01). These are left out."
+c0018,three 5,W:No ATT can be computed for the following treated silos. They are left out of the analysis: s6
+c0018,three 5,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0018,three 5,W:'nperm' is less than 399.
+c0024,two 29,W:No obs found for: 2000m11
+c0024,two s9,W:Found missing values in the following columns:   y: 2 Dropped 2 row(s) with missing values. 33 row(s) remain.
+c0024,three 1,W:'notyet' arg is not applicable to common treatment time setting.
+c0024,three 1,"W:No estimate or number of observations for the following silos and periods, which are left out: 29 (2000m11)"
+c0024,three 1,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0024,three 1,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0024,three 1,W:'nperm' is less than 399.
+c0024,three 2,"W:No estimate or number of observations for the following silos and periods, which are left out: 29 (2000m11)"
+c0024,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0024,three 2,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0024,three 2,W:'nperm' is less than 399.
+c0024,three 3,W:'notyet' arg is not applicable to common treatment time setting.
+c0024,three 3,E:Found 5 untreated silos and 0 treated silos. Unable to compute aggregate ATT.
+c0024,three 4,W:'notyet' arg is not applicable to common treatment time setting.
+c0024,three 4,"W:No estimate or number of observations for the following silos and periods, which are left out: 29 (2000m11)"
+c0024,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0024,three 4,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0024,three 4,W:'nperm' is less than 399.
+c0027,diff,"W:The following silos are treated after the end time (2001), so they are used as controls: s19, 21"
+c0027,two s19,"W:1 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0027,two s19,W:No obs found for: 2001
+c0027,two s19,E:Pre-treatment n. obs: 4  Post-treatment n. obs: 0  Need at least one obs on both sides of treatment.
+c0027,two s16,"W:1 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0027,two 21,"W:1 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0027,two 13,"W:12 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0027,two 38,"W:4 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0027,two s1,"W:11 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0027,two s3,"W:9 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0027,two 19,"W:8 observation(s) shortly after the end time (2001-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0044,two s17,W:No obs found for: 2000
+c0044,two s5,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 51 row(s) remain.
+c0044,two s9,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 44 row(s) remain.
+c0044,two s9,W:No obs found for: 2001
+c0044,three 1,"W:No estimate or number of observations for the following silos and periods, which are left out: s17 (2000), s9 (2001)"
+c0044,three 1,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0044,three 1,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0044,three 1,W:'nperm' is less than 399.
+c0044,three 2,"W:No estimate or number of observations for the following silos and periods, which are left out: s17 (2000), s9 (2001)"
+c0044,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0044,three 2,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0044,three 2,W:'nperm' is less than 399.
+c0044,three 3,W:'notyet' arg is not applicable to common treatment time setting.
+c0044,three 3,"W:No estimate or number of observations for the following silos and periods, which are left out: s17 (2000), s9 (2001)"
+c0044,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0044,three 3,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0044,three 3,W:'nperm' is less than 399.
+c0044,three 4,E:Found 0 untreated silos and 3 treated silos. Unable to compute aggregate ATT.
+c0044,three 5,W:'notyet' arg is not applicable to common treatment time setting.
+c0044,three 5,"W:No estimate or number of observations for the following silos and periods, which are left out: s17 (2000), s9 (2001)"
+c0044,three 5,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0044,three 5,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0044,three 5,W:'nperm' is less than 399.
+c0047,diff,"W:The following silos are treated after the end time (2003-06-01), so they are used as controls: s6"
+c0047,diff,"W:THE ESTIMATES MAY BE BIASED: the following silos are treated later than another silo within the same period, so their observations from between the two treatment times count as treated: s13, 11. Use a shorter period length (`freq`) that keeps these treatment times apart."
+c0047,two s1,W:No obs found for: 2002-08-27
+c0047,two s6,W:No obs found for: 2002-08-27
+c0047,two s9,"W:No obs found for: 2000-06-18, 2002-08-27"
+c0047,two 14,W:No obs found for: 2002-08-27
+c0047,two s13,W:No obs found for: 2002-08-27
+c0047,two 11,W:No obs found for: 2002-08-27
+c0047,three 1,"W:No difference is available for 16 of the 36 combinations of silo and (treatment time;period): 11 (2001-01-04;2002-08-27), 11 (2003-03-15;2003-03-15), 14 (2001-01-04;2002-08-27), 14 (2003-03-15;2003-03-15), s1 (2001-01-04;2002-08-27), and 11 more. These are left out."
+c0047,three 1,"W:No ATT can be computed for the following treated silos. They are left out of the analysis: 11, 14, s13"
+c0047,three 1,"W:No estimate or number of observations for the following silos and periods, which are left out: s1 (2002-08-27), s6 (2002-08-27), s9 (2000-06-18), s9 (2002-08-27)"
+c0047,three 1,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0047,three 1,W:'nperm' was set to 1e+06 but only 2 exist. Setting nperm =  2
+c0047,three 1,W:'nperm' is less than 399.
+c0047,three 2,"W:No difference is available for 16 of the 36 combinations of silo and (treatment time;period): 11 (2001-01-04;2002-08-27), 11 (2003-03-15;2003-03-15), 14 (2001-01-04;2002-08-27), 14 (2003-03-15;2003-03-15), s1 (2001-01-04;2002-08-27), and 11 more. These are left out."
+c0047,three 2,"W:No ATT can be computed for the following treated silos. They are left out of the analysis: 11, 14, s13"
+c0047,three 2,"W:No estimate or number of observations for the following silos and periods, which are left out: s1 (2002-08-27), s6 (2002-08-27), s9 (2000-06-18), s9 (2002-08-27)"
+c0047,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0047,three 2,W:'nperm' was set to 1e+06 but only 2 exist. Setting nperm =  2
+c0047,three 2,W:'nperm' is less than 399.
+c0047,three 3,"W:No difference is available for 16 of the 36 combinations of silo and (treatment time;period): 11 (2001-01-04;2002-08-27), 11 (2003-03-15;2003-03-15), 14 (2001-01-04;2002-08-27), 14 (2003-03-15;2003-03-15), s1 (2001-01-04;2002-08-27), and 11 more. These are left out."
+c0047,three 3,"W:No ATT can be computed for the following treated silos. They are left out of the analysis: 11, 14, s13"
+c0047,three 3,"W:No estimate or number of observations for the following silos and periods, which are left out: s1 (2002-08-27), s6 (2002-08-27), s9 (2000-06-18), s9 (2002-08-27)"
+c0047,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0047,three 3,W:'nperm' was set to 1e+06 but only 2 exist. Setting nperm =  2
+c0047,three 3,W:'nperm' is less than 399.
+c0047,three 4,"W:No difference is available for 16 of the 36 combinations of silo and (treatment time;period): 11 (2001-01-04;2002-08-27), 11 (2003-03-15;2003-03-15), 14 (2001-01-04;2002-08-27), 14 (2003-03-15;2003-03-15), s1 (2001-01-04;2002-08-27), and 11 more. These are left out."
+c0047,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0047,three 4,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 11, 14, s13"
+c0047,three 5,"W:No difference is available for 16 of the 36 combinations of silo and (treatment time;period): 11 (2001-01-04;2002-08-27), 11 (2003-03-15;2003-03-15), 14 (2001-01-04;2002-08-27), 14 (2003-03-15;2003-03-15), s1 (2001-01-04;2002-08-27), and 11 more. These are left out."
+c0047,three 5,"W:No ATT can be computed for the following treated silos. They are left out of the analysis: 11, 14, s13"
+c0047,three 5,"W:No estimate or number of observations for the following silos and periods, which are left out: s1 (2002-08-27), s6 (2002-08-27), s9 (2000-06-18), s9 (2002-08-27)"
+c0047,three 5,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0047,three 5,W:'nperm' was set to 1e+06 but only 2 exist. Setting nperm =  2
+c0047,three 5,W:'nperm' is less than 399.
+c0093,diff,"W:The following silos are treated at or before the start time (1999-12-01), so they have no period before treatment and cannot serve as controls. They are left out: 31"
+c0093,two 13,"W:Collinear covariates were dropped for `implementation = ""blended""`: x2_b (2004-05-26;2000-11-29, 2003-11-26;2001-11-28, 2004-05-26;2001-11-28 and 1 more); x2_c (2001-11-28;2000-11-29, 2003-11-26;2000-11-29, 2004-05-26;2000-11-29 and 2 more); x2_d (2001-11-28;2000-11-29, 2003-05-28;2000-11-29, 2003-11-26;2000-11-29 and 3 more). Which of them is dropped depends on the order in which the covariates are listed, and the estimates can depend on that choice."
+c0093,two B.C.,W:Found missing values in the following columns:   x2: 2 Dropped 2 row(s) with missing values. 185 row(s) remain.
+c0093,three 1,"W:Selected weights require values for n_t but all of these are missing. Setting `weights = ""none""`."
+c0093,three 1,"W:No difference is available for 42 of the 42 combinations of silo and (treatment time;period): 13 (2001-05-30;2001-05-30), B.C. (2001-05-30;2001-05-30), s6 (2001-05-30;2001-05-30), 13 (2001-05-30;2001-11-28), B.C. (2001-05-30;2001-11-28), and 37 more. These are left out."
+c0093,three 1,E:No treated silo has a difference for the same treatment time and period as a control silo. Unable to compute any ATTs.
+c0093,three 2,"W:Selected weights require values for n but all of these are missing. Setting `weights = ""none""`."
+c0093,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0093,three 2,W:'nperm' was set to 1e+06 but only 1 exist. Setting nperm =  1
+c0093,three 2,W:'nperm' is less than 399.
+c0093,three 3,"W:Selected weights require values for n_t but all of these are missing. Setting `weights = ""none""`."
+c0093,three 3,"W:No difference is available for 42 of the 42 combinations of silo and (treatment time;period): 13 (2001-05-30;2001-05-30), B.C. (2001-05-30;2001-05-30), s6 (2001-05-30;2001-05-30), 13 (2001-05-30;2001-11-28), B.C. (2001-05-30;2001-11-28), and 37 more. These are left out."
+c0093,three 3,E:No treated silo has a difference for the same treatment time and period as a control silo. Unable to compute any ATTs.
+c0093,three 4,"W:Selected weights require values for n but all of these are missing. Setting `weights = ""none""`."
+c0093,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0093,three 4,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0093,three 4,W:'nperm' is less than 399.
+c0093,three 5,"W:Selected weights require values for n and n_t but all of these are missing. Setting `weights = ""none""`."
+c0093,three 5,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0093,three 5,W:'nperm' is less than 399.
+c0095,diff,"W:The following silos are treated after the end time (2002), so they are used as controls: s17, s2"
+c0095,two s3,"W:11 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0095,two s17,"W:10 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0095,two s2,"W:8 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0095,two s2,W:No obs found for: 2001
+c0095,two s14,"W:6 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0095,two 16,"W:8 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0095,two 38,"W:11 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0095,three 1,"W:No difference is available for 2 of the 18 combinations of silo and (treatment time;period): s2 (2001-01-01;2001-01-01), s2 (2002-01-01;2002-01-01). These are left out."
+c0095,three 1,W:Randomization inference is not possible. The following silos are missing differences that it needs: s2
+c0095,three 2,"W:No difference is available for 2 of the 18 combinations of silo and (treatment time;period): s2 (2001-01-01;2001-01-01), s2 (2002-01-01;2002-01-01). These are left out."
+c0095,three 2,W:Randomization inference is not possible. The following silos are missing differences that it needs: s2
+c0095,three 3,"W:Selected weights require values for n but all of these are missing. Setting `weights = ""none""`."
+c0095,three 3,"W:No difference is available for 2 of the 18 combinations of silo and (treatment time;period): s2 (2001-01-01;2001-01-01), s2 (2002-01-01;2002-01-01). These are left out."
+c0095,three 3,W:Randomization inference is not possible. The following silos are missing differences that it needs: s2
+c0095,three 4,"W:Selected weights require values for n but all of these are missing. Setting `weights = ""none""`."
+c0095,three 4,"W:No difference is available for 2 of the 18 combinations of silo and (treatment time;period): s2 (2001-01-01;2001-01-01), s2 (2002-01-01;2002-01-01). These are left out."
+c0095,three 4,W:Randomization inference is not possible. The following silos are missing differences that it needs: s2
+c0095,three 5,"W:No difference is available for 2 of the 18 combinations of silo and (treatment time;period): s2 (2001-01-01;2001-01-01), s2 (2002-01-01;2002-01-01). These are left out."
+c0095,three 5,W:Randomization inference is not possible. The following silos are missing differences that it needs: s2
+c0097,diff,"W:The following silos are treated at or before the start time (15jan2000), so they have no period before treatment and cannot serve as controls. They are left out: 26"
+c0097,two 17,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 55 row(s) remain.
+c0097,two 17,W:No obs found for: 15may2002
+c0097,two s1,W:No obs found for: 15may2002
+c0097,two 25,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 203 row(s) remain.
+c0097,two 25,W:No obs found for: 15may2002
+c0097,three 2,"W:No difference is available for 30 of the 45 combinations of silo and (treatment time;period): 17 (2002-09-15;2002-09-15), 17 (2002-09-15;2003-01-15), 17 (2002-09-15;2003-05-15), 17 (2002-09-15;2003-09-15), 17 (2002-09-15;2004-01-15), and 25 more. These are left out."
+c0097,three 2,W:No ATT can be computed for the following treated silos. They are left out of the analysis: 17
+c0097,three 2,W:'notyet' arg is not applicable to common treatment time setting.
+c0097,three 2,"W:No estimate or number of observations for the following silos and periods, which are left out: 25 (15may2002), s1 (15may2002)"
+c0097,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0097,three 2,W:'nperm' was set to 1e+06 but only 1 exist. Setting nperm =  1
+c0097,three 2,W:'nperm' is less than 399.
+c0097,three 3,"W:No difference is available for 20 of the 30 combinations of silo and (treatment time;period): 17 (2002-09-15;2002-09-15), 17 (2002-09-15;2003-01-15), 17 (2002-09-15;2003-05-15), 17 (2002-09-15;2003-09-15), 17 (2002-09-15;2004-01-15), and 15 more. These are left out."
+c0097,three 3,E:No treated silo has a difference for the same treatment time and period as a control silo. Unable to compute any ATTs.
+c0097,three 4,"W:No difference is available for 30 of the 45 combinations of silo and (treatment time;period): 17 (2002-09-15;2002-09-15), 17 (2002-09-15;2003-01-15), 17 (2002-09-15;2003-05-15), 17 (2002-09-15;2003-09-15), 17 (2002-09-15;2004-01-15), and 25 more. These are left out."
+c0097,three 4,W:No ATT can be computed for the following treated silos. They are left out of the analysis: 17
+c0097,three 4,W:'notyet' arg is not applicable to common treatment time setting.
+c0097,three 4,"W:No estimate or number of observations for the following silos and periods, which are left out: 25 (15may2002), s1 (15may2002)"
+c0097,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0097,three 4,W:'nperm' was set to 1e+06 but only 1 exist. Setting nperm =  1
+c0097,three 4,W:'nperm' is less than 399.
+c0101,two 23,W:No obs found for: 2003
+c0101,two 23,E:Pre-treatment n. obs: 22  Post-treatment n. obs: 0  Need at least one obs on both sides of treatment.
+c0101,two 20,W:No obs found for: 2003
+c0101,two 20,E:Pre-treatment n. obs: 27  Post-treatment n. obs: 0  Need at least one obs on both sides of treatment.
+c0123,diff,"W:The following silos are treated after the end time (01/31/2004), so they are used as controls: 13, 14"
+c0123,diff,"W:THE ESTIMATES MAY BE BIASED: the following silos are treated later than another silo within the same period, so their observations from between the two treatment times count as treated: 31. Use a shorter period length (`freq`) that keeps these treatment times apart."
+c0123,two 31,"W:8 observation(s) shortly after the end time (2004-01-31) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0123,two 25,"W:9 observation(s) shortly after the end time (2004-01-31) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0123,two s14,"W:11 observation(s) shortly after the end time (2004-01-31) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0123,two 13,"W:2 observation(s) shortly after the end time (2004-01-31) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0123,two 14,"W:3 observation(s) shortly after the end time (2004-01-31) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0123,two 15,"W:11 observation(s) shortly after the end time (2004-01-31) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0123,three 1,W:'notyet' arg is not applicable to common treatment time setting.
+c0123,three 1,W:'nperm' was set to 1e+06 but only 59 exist. Setting nperm =  59
+c0123,three 1,W:'nperm' is less than 399.
+c0123,three 3,W:'nperm' was set to 1e+06 but only 19 exist. Setting nperm =  19
+c0123,three 3,W:'nperm' is less than 399.
+c0123,three 4,W:'nperm' was set to 1e+06 but only 19 exist. Setting nperm =  19
+c0123,three 4,W:'nperm' is less than 399.
+c0123,three 5,W:'notyet' arg is not applicable to common treatment time setting.
+c0123,three 5,W:'nperm' was set to 1e+06 but only 59 exist. Setting nperm =  59
+c0123,three 5,W:'nperm' is less than 399.
+c0135,diff,"W:The following silos are treated after the end time (2006), so they are used as controls: New York"
+c0135,two 14,"W:3 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0135,two 14,W:No obs found for: 2005
+c0135,two New York,"W:11 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0135,two 25,"W:4 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0135,two 12,"W:11 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0135,three 2,"W:No estimate or number of observations for the following silos and periods, which are left out: 14 (2005)"
+c0135,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0135,three 2,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0135,three 2,W:'nperm' is less than 399.
+c0138,two 14,W:Found missing values in the following columns:   x2: 1 Dropped 1 row(s) with missing values. 44 row(s) remain.
+c0138,two s16,W:Found missing values in the following columns:   x2: 1 Dropped 1 row(s) with missing values. 48 row(s) remain.
+c0138,three 1,W:'notyet' arg is not applicable to common treatment time setting.
+c0138,three 1,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0138,three 1,W:'nperm' was set to 1e+06 but only 4 exist. Setting nperm =  4
+c0138,three 1,W:'nperm' is less than 399.
+c0138,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0138,three 2,W:'nperm' was set to 1e+06 but only 3 exist. Setting nperm =  3
+c0138,three 2,W:'nperm' is less than 399.
+c0138,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0138,three 3,W:'nperm' was set to 1e+06 but only 4 exist. Setting nperm =  4
+c0138,three 3,W:'nperm' is less than 399.
+c0138,three 4,E:Found 4 untreated silos and 0 treated silos. Unable to compute aggregate ATT.
+c0138,three 5,W:'notyet' arg is not applicable to common treatment time setting.
+c0138,three 5,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0138,three 5,W:'nperm' was set to 1e+06 but only 4 exist. Setting nperm =  4
+c0138,three 5,W:'nperm' is less than 399.
+c0163,diff,"W:The following silos are treated after the end time (2002-03-03), so they are used as controls: s17"
+c0163,two 36,W:Found missing values in the following columns:   y: 2   x1: 1 Dropped 3 row(s) with missing values. 90 row(s) remain.
+c0163,two 36,"W:14 observation(s) shortly after the end time (2002-03-03) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0163,two s17,"W:15 observation(s) shortly after the end time (2002-03-03) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0163,two s10,"W:18 observation(s) shortly after the end time (2002-03-03) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0163,two s9,"W:18 observation(s) shortly after the end time (2002-03-03) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0163,two 31,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 95 row(s) remain.
+c0163,two 31,"W:8 observation(s) shortly after the end time (2002-03-03) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0163,two s5,"W:17 observation(s) shortly after the end time (2002-03-03) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0163,two New York,"W:18 observation(s) shortly after the end time (2002-03-03) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0163,three 1,W:'notyet' arg is not applicable to common treatment time setting.
+c0163,three 1,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0163,three 1,W:'nperm' was set to 1e+06 but only 6 exist. Setting nperm =  6
+c0163,three 1,W:'nperm' is less than 399.
+c0163,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0163,three 2,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0163,three 2,W:'nperm' is less than 399.
+c0163,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0163,three 3,W:'nperm' was set to 1e+06 but only 6 exist. Setting nperm =  6
+c0163,three 3,W:'nperm' is less than 399.
+c0163,three 4,W:'notyet' arg is not applicable to common treatment time setting.
+c0163,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0163,three 4,W:'nperm' was set to 1e+06 but only 5 exist. Setting nperm =  5
+c0163,three 4,W:'nperm' is less than 399.
+c0163,three 5,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0163,three 5,W:'nperm' was set to 1e+06 but only 6 exist. Setting nperm =  6
+c0163,three 5,W:'nperm' is less than 399.
+c0170,two s3,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 33 row(s) remain.
+c0170,two 22,W:No obs found for: 2003
+c0170,two s11,W:No obs found for: 2002
+c0170,two 35,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 23 row(s) remain.
+c0170,three 1,"W:No difference is available for 6 of the 36 combinations of silo and (treatment time;period): 22 (2001-01-01;2003-01-01), 22 (2002-01-01;2003-01-01), 22 (2003-01-01;2003-01-01), s11 (2001-01-01;2002-01-01), s11 (2002-01-01;2002-01-01), and 1 more. These are left out."
+c0170,three 1,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 22, s11"
+c0170,three 2,"W:No difference is available for 6 of the 36 combinations of silo and (treatment time;period): 22 (2001-01-01;2003-01-01), 22 (2002-01-01;2003-01-01), 22 (2003-01-01;2003-01-01), s11 (2001-01-01;2002-01-01), s11 (2002-01-01;2002-01-01), and 1 more. These are left out."
+c0170,three 2,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 22, s11"
+c0170,three 3,"W:No difference is available for 6 of the 36 combinations of silo and (treatment time;period): 22 (2001-01-01;2003-01-01), 22 (2002-01-01;2003-01-01), 22 (2003-01-01;2003-01-01), s11 (2001-01-01;2002-01-01), s11 (2002-01-01;2002-01-01), and 1 more. These are left out."
+c0170,three 3,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 22, s11"
+c0170,three 4,"W:No difference is available for 6 of the 36 combinations of silo and (treatment time;period): 22 (2001-01-01;2003-01-01), 22 (2002-01-01;2003-01-01), 22 (2003-01-01;2003-01-01), s11 (2001-01-01;2002-01-01), s11 (2002-01-01;2002-01-01), and 1 more. These are left out."
+c0170,three 4,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 22, s11"
+c0170,three 5,"W:No difference is available for 6 of the 36 combinations of silo and (treatment time;period): 22 (2001-01-01;2003-01-01), 22 (2002-01-01;2003-01-01), 22 (2003-01-01;2003-01-01), s11 (2001-01-01;2002-01-01), s11 (2002-01-01;2002-01-01), and 1 more. These are left out."
+c0170,three 5,"W:Randomization inference is not possible. The following silos are missing differences that it needs: 22, s11"
+c0177,two s15,W:Found missing values in the following columns:   y: 1 Dropped 1 row(s) with missing values. 62 row(s) remain.
+c0177,two s15,"W:9 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two 30,"W:2 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two s3,"W:7 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two s18,"W:7 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two 23,W:Found missing values in the following columns:   y: 1 Dropped 1 row(s) with missing values. 55 row(s) remain.
+c0177,two 23,"W:8 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two s2,"W:1 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two s19,"W:4 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two 28,"W:12 observation(s) shortly after the end time (2006-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0177,two 28,W:No obs found for: 2006
+c0177,three 1,W:'notyet' arg is not applicable to common treatment time setting.
+c0177,three 1,"W:No estimate or number of observations for the following silos and periods, which are left out: 28 (2006)"
+c0177,three 1,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0177,three 1,W:'nperm' was set to 1e+06 but only 7 exist. Setting nperm =  7
+c0177,three 1,W:'nperm' is less than 399.
+c0177,three 2,"W:No estimate or number of observations for the following silos and periods, which are left out: 28 (2006)"
+c0177,three 2,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0177,three 2,W:'nperm' was set to 1e+06 but only 7 exist. Setting nperm =  7
+c0177,three 2,W:'nperm' is less than 399.
+c0177,three 3,W:'notyet' arg is not applicable to common treatment time setting.
+c0177,three 3,"W:No estimate or number of observations for the following silos and periods, which are left out: 28 (2006)"
+c0177,three 3,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0177,three 3,W:'nperm' was set to 1e+06 but only 7 exist. Setting nperm =  7
+c0177,three 3,W:'nperm' is less than 399.
+c0177,three 4,W:'notyet' arg is not applicable to common treatment time setting.
+c0177,three 4,"W:No estimate or number of observations for the following silos and periods, which are left out: 28 (2006)"
+c0177,three 4,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0177,three 4,W:'nperm' was set to 1e+06 but only 7 exist. Setting nperm =  7
+c0177,three 4,W:'nperm' is less than 399.
+c0177,three 5,W:'notyet' arg is not applicable to common treatment time setting.
+c0177,three 5,"W:No estimate or number of observations for the following silos and periods, which are left out: 28 (2006)"
+c0177,three 5,W:At least 2 treated silos and 2 control silos are needed for the jackknife.
+c0177,three 5,W:'nperm' was set to 1e+06 but only 6 exist. Setting nperm =  6
+c0177,three 5,W:'nperm' is less than 399.
+c0184,diff,"W:The following silos are treated after the end time (2001), so they are used as controls: New York, s16, s6, 27, s19"
+c0184,diff,E:No silo is treated between the start time and the end time.
+c0196,diff,"W:The following silos are treated after the end time (2002), so they are used as controls: 37, s8"
+c0196,two s9,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 28 row(s) remain.
+c0196,two s9,"W:6 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0196,two 37,"W:11 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0196,two s8,"W:5 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0196,two 25,"W:7 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0196,two 24,W:Found missing values in the following columns:   x1: 1 Dropped 1 row(s) with missing values. 44 row(s) remain.
+c0196,two 24,"W:12 observation(s) shortly after the end time (2002-01-01) are not used. If they should be, the end time in the `init.csv` has to be later."
+c0196,three 2,W:'nperm' was set to 1e+06 but only 19 exist. Setting nperm =  19
+c0196,three 2,W:'nperm' is less than 399.
+c0196,three 3,W:'nperm' was set to 1e+06 but only 19 exist. Setting nperm =  19
+c0196,three 3,W:'nperm' is less than 399.
+c0196,three 4,W:'nperm' was set to 1e+06 but only 19 exist. Setting nperm =  19
+c0196,three 4,W:'nperm' is less than 399.
+c0196,three 5,W:'notyet' arg is not applicable to common treatment time setting.
+c0196,three 5,W:'nperm' was set to 1e+06 but only 11 exist. Setting nperm =  11
+c0196,three 5,W:'nperm' is less than 399.

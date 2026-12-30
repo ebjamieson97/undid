@@ -1,0 +1,21 @@
+case,date_format,freq,mult,covariates,factor,implementation,weights,anonymize
+c0001,yyyy-mm-dd,yearly,0,x1 x4 x2,,both,none,0
+c0010,yyyy-mm-dd,daily,200,,,region,none,0
+c0015,yyyy,yearly,0,x1 x2,,region,both,0
+c0018,yyyym00,monthly,0,,,region,both,0
+c0024,yyyym00,monthly,0,,,blended,both,0
+c0027,yyyy,yearly,0,x1,,both,none,0
+c0044,yyyy,yearly,0,x1,,both,both,4
+c0047,yyyy-mm-dd,daily,200,,,region,none,0
+c0093,yyyy-mm-dd,weekly,26,x1 x4 x2,,both,none,0
+c0095,yyyy,yearly,0,x1 x2,,blended,att,0
+c0097,ddmonyyyy,monthly,4,x3 x1,x3,region,none,2
+c0101,yyyy,yearly,0,,,region,diff,4
+c0123,mm/dd/yyyy,monthly,6,x3 x1,x3,blended,both,0
+c0135,yyyy,yearly,0,x1 x4 x2,,region,both,0
+c0138,yyyy,yearly,2,x1 x2,,both,diff,0
+c0163,yyyy-mm-dd,monthly,12,x1,,region,att,0
+c0170,yyyy,yearly,0,x1 x2,,region,both,0
+c0177,yyyy,yearly,2,x1 x4 x2,,both,none,0
+c0184,yyyy,yearly,0,,,both,diff,0
+c0196,yyyy,yearly,0,x1,,region,att,0

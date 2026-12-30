@@ -1,0 +1,2607 @@
+case,call,table,row,label,column,value
+c0001,1,agg,1,B,att,0.26628541069648959
+c0001,1,agg,1,B,se,NA
+c0001,1,agg,1,B,pval,NA
+c0001,1,agg,1,B,ri_pval,0.40090839662749322
+c0001,1,agg,1,B,jknife_se,NA
+c0001,1,agg,1,B,jknife_pval,NA
+c0001,1,specs,1,,adoption,common
+c0001,1,specs,1,,implementation,blended
+c0001,1,specs,1,,nperm,2
+c0001,1,specs,1,,start_date,2000-01-31
+c0001,1,specs,1,,end_date,2002-01-31
+c0001,1,specs,1,,weighting,diff
+c0001,1,specs,1,,agg,policy
+c0001,2,agg,1,Pooled,att,0.20813784607745034
+c0001,2,agg,2,B,att,0.20813784607745034
+c0001,2,agg,1,Pooled,se,0.27302264358267397
+c0001,2,agg,2,B,se,0.27302264358267397
+c0001,2,agg,1,Pooled,pval,0.48025048906685724
+c0001,2,agg,2,B,pval,0.48025048906685724
+c0001,2,agg,1,Pooled,ri_pval,0.60984781535831178
+c0001,2,agg,2,B,ri_pval,0.60984781535831178
+c0001,2,agg,1,Pooled,jknife_se,NA
+c0001,2,agg,2,B,jknife_se,NA
+c0001,2,agg,1,Pooled,jknife_pval,NA
+c0001,2,agg,2,B,jknife_pval,NA
+c0001,2,agg,1,Pooled,policy_weight,NA
+c0001,2,agg,2,B,policy_weight,1
+c0001,2,specs,1,,adoption,common
+c0001,2,specs,1,,implementation,region
+c0001,2,specs,1,,nperm,3
+c0001,2,specs,1,,start_date,2000-01-31
+c0001,2,specs,1,,end_date,2002-01-31
+c0001,2,specs,1,,weighting,none
+c0001,2,specs,1,,agg,policy
+c0001,3,agg,1,Pooled,att,0.074519652317554988
+c0001,3,agg,2,B,att,0.074519652317554988
+c0001,3,agg,1,Pooled,se,0.21209978408992147
+c0001,3,agg,2,B,se,0.21209978408992147
+c0001,3,agg,1,Pooled,pval,0.73965205650775934
+c0001,3,agg,2,B,pval,0.73965205650775934
+c0001,3,agg,1,Pooled,ri_pval,1
+c0001,3,agg,2,B,ri_pval,1
+c0001,3,agg,1,Pooled,jknife_se,NA
+c0001,3,agg,2,B,jknife_se,NA
+c0001,3,agg,1,Pooled,jknife_pval,NA
+c0001,3,agg,2,B,jknife_pval,NA
+c0001,3,agg,1,Pooled,policy_weight,NA
+c0001,3,agg,2,B,policy_weight,1
+c0001,3,specs,1,,adoption,common
+c0001,3,specs,1,,implementation,blended
+c0001,3,specs,1,,nperm,3
+c0001,3,specs,1,,start_date,2000-01-31
+c0001,3,specs,1,,end_date,2002-01-31
+c0001,3,specs,1,,weighting,both
+c0001,3,specs,1,,agg,policy
+c0001,4,agg,1,Pooled,att,0.074519652317554988
+c0001,4,agg,2,B,att,0.074519652317554988
+c0001,4,agg,1,Pooled,se,0.21209978408992147
+c0001,4,agg,2,B,se,0.21209978408992147
+c0001,4,agg,1,Pooled,pval,0.73965205650775934
+c0001,4,agg,2,B,pval,0.73965205650775934
+c0001,4,agg,1,Pooled,ri_pval,0.71522233488633624
+c0001,4,agg,2,B,ri_pval,0.71522233488633624
+c0001,4,agg,1,Pooled,jknife_se,NA
+c0001,4,agg,2,B,jknife_se,NA
+c0001,4,agg,1,Pooled,jknife_pval,NA
+c0001,4,agg,2,B,jknife_pval,NA
+c0001,4,agg,1,Pooled,policy_weight,NA
+c0001,4,agg,2,B,policy_weight,1
+c0001,4,specs,1,,adoption,common
+c0001,4,specs,1,,implementation,blended
+c0001,4,specs,1,,nperm,3
+c0001,4,specs,1,,start_date,2000-01-31
+c0001,4,specs,1,,end_date,2002-01-31
+c0001,4,specs,1,,weighting,att
+c0001,4,specs,1,,agg,policy
+c0010,2,agg,1,Pooled,att,-0.30246001288345653
+c0010,2,agg,2,B,att,-0.30246001288345653
+c0010,2,agg,1,Pooled,se,0.18924828459775828
+c0010,2,agg,2,B,se,0.18924828459775828
+c0010,2,agg,1,Pooled,pval,0.12364326515687572
+c0010,2,agg,2,B,pval,0.12364326515687572
+c0010,2,agg,1,Pooled,ri_pval,0.58422741993868943
+c0010,2,agg,2,B,ri_pval,0.58422741993868943
+c0010,2,agg,1,Pooled,jknife_se,NA
+c0010,2,agg,2,B,jknife_se,NA
+c0010,2,agg,1,Pooled,jknife_pval,NA
+c0010,2,agg,2,B,jknife_pval,NA
+c0010,2,agg,1,Pooled,policy_weight,NA
+c0010,2,agg,2,B,policy_weight,1
+c0010,2,specs,1,,adoption,common
+c0010,2,specs,1,,implementation,region
+c0010,2,specs,1,,nperm,4
+c0010,2,specs,1,,start_date,1999-12-01
+c0010,2,specs,1,,end_date,2003-03-15
+c0010,2,specs,1,,weighting,att
+c0010,2,specs,1,,agg,policy
+c0010,3,agg,1,B,att,-0.33471570998001443
+c0010,3,agg,1,B,se,0.23994407292396569
+c0010,3,agg,1,B,pval,0.17361695141557476
+c0010,3,agg,1,B,ri_pval,0.83333333333333337
+c0010,3,agg,1,B,jknife_se,NA
+c0010,3,agg,1,B,jknife_pval,NA
+c0010,3,specs,1,,adoption,common
+c0010,3,specs,1,,implementation,region
+c0010,3,specs,1,,nperm,5
+c0010,3,specs,1,,start_date,1999-12-01
+c0010,3,specs,1,,end_date,2003-03-15
+c0010,3,specs,1,,weighting,both
+c0010,3,specs,1,,agg,policy
+c0010,4,agg,1,B,att,-0.33471570998001443
+c0010,4,agg,1,B,se,0.23994407292396569
+c0010,4,agg,1,B,pval,0.17361695141557476
+c0010,4,agg,1,B,ri_pval,0.57505355115221346
+c0010,4,agg,1,B,jknife_se,NA
+c0010,4,agg,1,B,jknife_pval,NA
+c0010,4,specs,1,,adoption,common
+c0010,4,specs,1,,implementation,region
+c0010,4,specs,1,,nperm,5
+c0010,4,specs,1,,start_date,1999-12-01
+c0010,4,specs,1,,end_date,2003-03-15
+c0010,4,specs,1,,weighting,both
+c0010,4,specs,1,,agg,policy
+c0010,5,agg,1,Pooled,att,-0.4565928394294505
+c0010,5,agg,2,B,att,-0.4565928394294505
+c0010,5,agg,1,Pooled,se,0.22138731341185228
+c0010,5,agg,2,B,se,0.22138731341185228
+c0010,5,agg,1,Pooled,pval,0.048226881181642249
+c0010,5,agg,2,B,pval,0.048226881181642249
+c0010,5,agg,1,Pooled,ri_pval,0.5
+c0010,5,agg,2,B,ri_pval,0.5
+c0010,5,agg,1,Pooled,jknife_se,NA
+c0010,5,agg,2,B,jknife_se,NA
+c0010,5,agg,1,Pooled,jknife_pval,NA
+c0010,5,agg,2,B,jknife_pval,NA
+c0010,5,agg,1,Pooled,policy_weight,NA
+c0010,5,agg,2,B,policy_weight,1
+c0010,5,specs,1,,adoption,common
+c0010,5,specs,1,,implementation,region
+c0010,5,specs,1,,nperm,5
+c0010,5,specs,1,,start_date,1999-12-01
+c0010,5,specs,1,,end_date,2003-03-15
+c0010,5,specs,1,,weighting,none
+c0010,5,specs,1,,agg,policy
+c0015,2,agg,1,Pooled,att,-0.17506907766191498
+c0015,2,agg,2,A,att,-0.40942408353126397
+c0015,2,agg,3,B,att,0.059285928207434002
+c0015,2,agg,1,Pooled,se,0.23435500586934899
+c0015,2,agg,2,A,se,0.39329051152804945
+c0015,2,agg,3,B,se,0.055937400936160474
+c0015,2,agg,1,Pooled,pval,0.59154827530227139
+c0015,2,agg,2,A,pval,0.40718120312197637
+c0015,2,agg,3,B,pval,0.48150427637390641
+c0015,2,agg,1,Pooled,ri_pval,NA
+c0015,2,agg,2,A,ri_pval,NA
+c0015,2,agg,3,B,ri_pval,NA
+c0015,2,agg,1,Pooled,jknife_se,0.62224402564017389
+c0015,2,agg,2,A,jknife_se,0.57334372846483361
+c0015,2,agg,3,B,jknife_se,0.90723791751582705
+c0015,2,agg,1,Pooled,jknife_pval,0.78789222134499015
+c0015,2,agg,2,A,jknife_pval,0.50198772281965409
+c0015,2,agg,3,B,jknife_pval,0.95002006789629501
+c0015,2,agg,1,Pooled,policy_weight,NA
+c0015,2,agg,2,A,policy_weight,0.5
+c0015,2,agg,3,B,policy_weight,0.5
+c0015,2,sub,1,A: 2001,att,0.13995478497178931
+c0015,2,sub,2,A: 2002,att,-1.173531707887598
+c0015,2,sub,3,A: 2003,att,-0.32867552138081102
+c0015,2,sub,4,B: 2001,att,0.088330347924286554
+c0015,2,sub,5,B: 2004,att,-0.69586898443073242
+c0015,2,sub,1,A: 2001,se,0.16429689330744626
+c0015,2,sub,2,A: 2002,se,0.21082554985140417
+c0015,2,sub,3,A: 2003,se,0.24899295219099066
+c0015,2,sub,4,B: 2001,se,0.21333019662106023
+c0015,2,sub,5,B: 2004,se,0.25564333111801674
+c0015,2,sub,1,A: 2001,pval,0.48402965626646044
+c0015,2,sub,2,A: 2002,pval,0.03079141225337536
+c0015,2,sub,3,A: 2003,pval,0.41273646541429382
+c0015,2,sub,4,B: 2001,pval,0.70665670065392727
+c0015,2,sub,5,B: 2004,pval,0.22413287242390215
+c0015,2,sub,1,A: 2001,ri_pval,NA
+c0015,2,sub,2,A: 2002,ri_pval,NA
+c0015,2,sub,3,A: 2003,ri_pval,NA
+c0015,2,sub,4,B: 2001,ri_pval,NA
+c0015,2,sub,5,B: 2004,ri_pval,NA
+c0015,2,sub,1,A: 2001,jknife_se,NA
+c0015,2,sub,2,A: 2002,jknife_se,NA
+c0015,2,sub,3,A: 2003,jknife_se,NA
+c0015,2,sub,4,B: 2001,jknife_se,NA
+c0015,2,sub,5,B: 2004,jknife_se,NA
+c0015,2,sub,1,A: 2001,jknife_pval,NA
+c0015,2,sub,2,A: 2002,jknife_pval,NA
+c0015,2,sub,3,A: 2003,jknife_pval,NA
+c0015,2,sub,4,B: 2001,jknife_pval,NA
+c0015,2,sub,5,B: 2004,jknife_pval,NA
+c0015,2,sub,1,A: 2001,weights,0.38961038961038963
+c0015,2,sub,2,A: 2002,weights,0.31168831168831168
+c0015,2,sub,3,A: 2003,weights,0.29870129870129869
+c0015,2,sub,4,B: 2001,weights,0.96296296296296291
+c0015,2,sub,5,B: 2004,weights,0.037037037037037035
+c0015,2,att_rt,1,13 2004-01-01,att,-0.69586898443073242
+c0015,2,att_rt,2,26 2001-01-01,att,0.18485893713364954
+c0015,2,att_rt,3,26 2002-01-01,att,-0.29723713117458361
+c0015,2,att_rt,4,26 2003-01-01,att,0.35382126324213492
+c0015,2,att_rt,5,35 2002-01-01,att,-1.4747868085359297
+c0015,2,att_rt,6,35 2003-01-01,att,-0.89819126491700985
+c0015,2,att_rt,7,35 2004-01-01,att,-0.95131519521420937
+c0015,2,att_rt,8,s12 2003-01-01,att,-0.58898633503502851
+c0015,2,att_rt,9,s12 2004-01-01,att,-0.090057275531111647
+c0015,2,att_rt,10,s5 2001-01-01,att,0.65028188330136949
+c0015,2,att_rt,11,s5 2002-01-01,att,0.16874608354467702
+c0015,2,att_rt,12,s5 2003-01-01,att,-0.012668210372334565
+c0015,2,att_rt,13,s5 2004-01-01,att,-0.28380418924257289
+c0015,2,att_rt,1,13 2004-01-01,se,0.25564333111801674
+c0015,2,att_rt,2,26 2001-01-01,se,NA
+c0015,2,att_rt,3,26 2002-01-01,se,1.075783504149203
+c0015,2,att_rt,4,26 2003-01-01,se,0.48182804638727816
+c0015,2,att_rt,5,35 2002-01-01,se,NA
+c0015,2,att_rt,6,35 2003-01-01,se,NA
+c0015,2,att_rt,7,35 2004-01-01,se,NA
+c0015,2,att_rt,8,s12 2003-01-01,se,0.56517285397322581
+c0015,2,att_rt,9,s12 2004-01-01,se,0.3209881759365375
+c0015,2,att_rt,10,s5 2001-01-01,se,NA
+c0015,2,att_rt,11,s5 2002-01-01,se,1.075783504149203
+c0015,2,att_rt,12,s5 2003-01-01,se,0.48182804638727816
+c0015,2,att_rt,13,s5 2004-01-01,se,0.76034615325054988
+c0015,2,att_rt,1,13 2004-01-01,pval,0.22413287242390215
+c0015,2,att_rt,2,26 2001-01-01,pval,NA
+c0015,2,att_rt,3,26 2002-01-01,pval,0.82838461917703821
+c0015,2,att_rt,4,26 2003-01-01,pval,0.59676676305603871
+c0015,2,att_rt,5,35 2002-01-01,pval,NA
+c0015,2,att_rt,6,35 2003-01-01,pval,NA
+c0015,2,att_rt,7,35 2004-01-01,pval,NA
+c0015,2,att_rt,8,s12 2003-01-01,pval,0.48686664516411343
+c0015,2,att_rt,9,s12 2004-01-01,pval,0.82586518943199783
+c0015,2,att_rt,10,s5 2001-01-01,pval,NA
+c0015,2,att_rt,11,s5 2002-01-01,pval,0.90094772224897079
+c0015,2,att_rt,12,s5 2003-01-01,pval,0.98326586483641543
+c0015,2,att_rt,13,s5 2004-01-01,pval,0.77257312546976487
+c0015,2,att_rt,1,13 2004-01-01,n_t,1
+c0015,2,att_rt,2,26 2001-01-01,n_t,11
+c0015,2,att_rt,3,26 2002-01-01,n_t,7
+c0015,2,att_rt,4,26 2003-01-01,n_t,12
+c0015,2,att_rt,5,35 2002-01-01,n_t,11
+c0015,2,att_rt,6,35 2003-01-01,n_t,8
+c0015,2,att_rt,7,35 2004-01-01,n_t,5
+c0015,2,att_rt,8,s12 2003-01-01,n_t,11
+c0015,2,att_rt,9,s12 2004-01-01,n_t,12
+c0015,2,att_rt,10,s5 2001-01-01,n_t,6
+c0015,2,att_rt,11,s5 2002-01-01,n_t,6
+c0015,2,att_rt,12,s5 2003-01-01,n_t,5
+c0015,2,att_rt,13,s5 2004-01-01,n_t,9
+c0015,2,att_rt,1,13 2004-01-01,n_controls,2
+c0015,2,att_rt,2,26 2001-01-01,n_controls,1
+c0015,2,att_rt,3,26 2002-01-01,n_controls,2
+c0015,2,att_rt,4,26 2003-01-01,n_controls,2
+c0015,2,att_rt,5,35 2002-01-01,n_controls,1
+c0015,2,att_rt,6,35 2003-01-01,n_controls,1
+c0015,2,att_rt,7,35 2004-01-01,n_controls,1
+c0015,2,att_rt,8,s12 2003-01-01,n_controls,2
+c0015,2,att_rt,9,s12 2004-01-01,n_controls,2
+c0015,2,att_rt,10,s5 2001-01-01,n_controls,1
+c0015,2,att_rt,11,s5 2002-01-01,n_controls,2
+c0015,2,att_rt,12,s5 2003-01-01,n_controls,2
+c0015,2,att_rt,13,s5 2004-01-01,n_controls,2
+c0015,2,att_rt,1,13 2004-01-01,event_time,0
+c0015,2,att_rt,2,26 2001-01-01,event_time,0
+c0015,2,att_rt,3,26 2002-01-01,event_time,1
+c0015,2,att_rt,4,26 2003-01-01,event_time,2
+c0015,2,att_rt,5,35 2002-01-01,event_time,0
+c0015,2,att_rt,6,35 2003-01-01,event_time,1
+c0015,2,att_rt,7,35 2004-01-01,event_time,2
+c0015,2,att_rt,8,s12 2003-01-01,event_time,0
+c0015,2,att_rt,9,s12 2004-01-01,event_time,1
+c0015,2,att_rt,10,s5 2001-01-01,event_time,0
+c0015,2,att_rt,11,s5 2002-01-01,event_time,1
+c0015,2,att_rt,12,s5 2003-01-01,event_time,2
+c0015,2,att_rt,13,s5 2004-01-01,event_time,3
+c0015,2,specs,1,,adoption,staggered
+c0015,2,specs,1,,implementation,region
+c0015,2,specs,1,,nperm,NA
+c0015,2,specs,1,,start_date,2000
+c0015,2,specs,1,,end_date,2004
+c0015,2,specs,1,,weighting,both
+c0015,2,specs,1,,agg,policy_cohort
+c0015,3,agg,1,Pooled,att,-0.22915100209330325
+c0015,3,agg,2,A,att,-0.40942408353126397
+c0015,3,agg,3,B,att,0.059285928207433988
+c0015,3,agg,1,Pooled,se,0.24035764023409234
+c0015,3,agg,2,A,se,0.16170835345784515
+c0015,3,agg,3,B,se,0.19490679062140842
+c0015,3,agg,1,Pooled,pval,0.51519250631778535
+c0015,3,agg,2,A,pval,0.12696058636974547
+c0015,3,agg,3,B,pval,0.7808722081180357
+c0015,3,agg,1,Pooled,ri_pval,NA
+c0015,3,agg,2,A,ri_pval,NA
+c0015,3,agg,3,B,ri_pval,NA
+c0015,3,agg,1,Pooled,jknife_se,0.57549543307722217
+c0015,3,agg,2,A,jknife_se,0.57334372846483361
+c0015,3,agg,3,B,jknife_se,0.90723791751582716
+c0015,3,agg,1,Pooled,jknife_pval,0.70427903285275339
+c0015,3,agg,2,A,jknife_pval,0.50198772281965409
+c0015,3,agg,3,B,jknife_pval,0.95002006789629501
+c0015,3,agg,1,Pooled,policy_weight,NA
+c0015,3,agg,2,A,policy_weight,0.61538461538461542
+c0015,3,agg,3,B,policy_weight,0.38461538461538464
+c0015,3,sub,1,A: 0,att,-0.62630473547910293
+c0015,3,sub,2,A: 1,att,-0.3832176794048705
+c0015,3,sub,3,A: 2,att,-0.030042401009731046
+c0015,3,sub,4,B: 0,att,0.45797461648249782
+c0015,3,sub,5,B: 1,att,0.16874608354467702
+c0015,3,sub,6,B: 2,att,-0.012668210372334565
+c0015,3,sub,7,B: 3,att,-0.28380418924257289
+c0015,3,sub,1,A: 0,se,0.47946167644507365
+c0015,3,sub,2,A: 1,se,0.26385062927679848
+c0015,3,sub,3,A: 2,se,0.70943495205579854
+c0015,3,sub,4,B: 0,se,0.889912143842295
+c0015,3,sub,5,B: 1,se,NA
+c0015,3,sub,6,B: 2,se,NA
+c0015,3,sub,7,B: 3,se,NA
+c0015,3,sub,1,A: 0,pval,0.32148473414086343
+c0015,3,sub,2,A: 1,pval,0.28353641358075804
+c0015,3,sub,3,A: 2,pval,0.97305719669392876
+c0015,3,sub,4,B: 0,pval,0.69742594284695358
+c0015,3,sub,5,B: 1,pval,NA
+c0015,3,sub,6,B: 2,pval,NA
+c0015,3,sub,7,B: 3,pval,NA
+c0015,3,sub,1,A: 0,ri_pval,NA
+c0015,3,sub,2,A: 1,ri_pval,NA
+c0015,3,sub,3,A: 2,ri_pval,NA
+c0015,3,sub,4,B: 0,ri_pval,NA
+c0015,3,sub,5,B: 1,ri_pval,NA
+c0015,3,sub,6,B: 2,ri_pval,NA
+c0015,3,sub,7,B: 3,ri_pval,NA
+c0015,3,sub,1,A: 0,jknife_se,0.65038678488943102
+c0015,3,sub,2,A: 1,jknife_se,0.49746613940375756
+c0015,3,sub,3,A: 2,jknife_se,1.1942464117237397
+c0015,3,sub,4,B: 0,jknife_se,1.2374206777128616
+c0015,3,sub,5,B: 1,jknife_se,NA
+c0015,3,sub,6,B: 2,jknife_se,NA
+c0015,3,sub,7,B: 3,jknife_se,NA
+c0015,3,sub,1,A: 0,jknife_pval,0.37274933084446521
+c0015,3,sub,2,A: 1,jknife_pval,0.47033306211941384
+c0015,3,sub,3,A: 2,jknife_pval,0.98074635741128779
+c0015,3,sub,4,B: 0,jknife_pval,0.724017765517738
+c0015,3,sub,5,B: 1,jknife_pval,NA
+c0015,3,sub,6,B: 2,jknife_pval,NA
+c0015,3,sub,7,B: 3,jknife_pval,NA
+c0015,3,sub,1,A: 0,weights,0.42857142857142855
+c0015,3,sub,2,A: 1,weights,0.35064935064935066
+c0015,3,sub,3,A: 2,weights,0.22077922077922077
+c0015,3,sub,4,B: 0,weights,0.25925925925925924
+c0015,3,sub,5,B: 1,weights,0.22222222222222221
+c0015,3,sub,6,B: 2,weights,0.18518518518518517
+c0015,3,sub,7,B: 3,weights,0.33333333333333331
+c0015,3,att_rt,1,13 2004-01-01,att,-0.69586898443073242
+c0015,3,att_rt,2,26 2001-01-01,att,0.18485893713364954
+c0015,3,att_rt,3,26 2002-01-01,att,-0.29723713117458361
+c0015,3,att_rt,4,26 2003-01-01,att,0.35382126324213492
+c0015,3,att_rt,5,35 2002-01-01,att,-1.4747868085359297
+c0015,3,att_rt,6,35 2003-01-01,att,-0.89819126491700985
+c0015,3,att_rt,7,35 2004-01-01,att,-0.95131519521420937
+c0015,3,att_rt,8,s12 2003-01-01,att,-0.58898633503502851
+c0015,3,att_rt,9,s12 2004-01-01,att,-0.090057275531111647
+c0015,3,att_rt,10,s5 2001-01-01,att,0.65028188330136949
+c0015,3,att_rt,11,s5 2002-01-01,att,0.16874608354467702
+c0015,3,att_rt,12,s5 2003-01-01,att,-0.012668210372334565
+c0015,3,att_rt,13,s5 2004-01-01,att,-0.28380418924257289
+c0015,3,att_rt,1,13 2004-01-01,se,NA
+c0015,3,att_rt,2,26 2001-01-01,se,NA
+c0015,3,att_rt,3,26 2002-01-01,se,NA
+c0015,3,att_rt,4,26 2003-01-01,se,NA
+c0015,3,att_rt,5,35 2002-01-01,se,NA
+c0015,3,att_rt,6,35 2003-01-01,se,NA
+c0015,3,att_rt,7,35 2004-01-01,se,NA
+c0015,3,att_rt,8,s12 2003-01-01,se,NA
+c0015,3,att_rt,9,s12 2004-01-01,se,NA
+c0015,3,att_rt,10,s5 2001-01-01,se,NA
+c0015,3,att_rt,11,s5 2002-01-01,se,NA
+c0015,3,att_rt,12,s5 2003-01-01,se,NA
+c0015,3,att_rt,13,s5 2004-01-01,se,NA
+c0015,3,att_rt,1,13 2004-01-01,pval,NA
+c0015,3,att_rt,2,26 2001-01-01,pval,NA
+c0015,3,att_rt,3,26 2002-01-01,pval,NA
+c0015,3,att_rt,4,26 2003-01-01,pval,NA
+c0015,3,att_rt,5,35 2002-01-01,pval,NA
+c0015,3,att_rt,6,35 2003-01-01,pval,NA
+c0015,3,att_rt,7,35 2004-01-01,pval,NA
+c0015,3,att_rt,8,s12 2003-01-01,pval,NA
+c0015,3,att_rt,9,s12 2004-01-01,pval,NA
+c0015,3,att_rt,10,s5 2001-01-01,pval,NA
+c0015,3,att_rt,11,s5 2002-01-01,pval,NA
+c0015,3,att_rt,12,s5 2003-01-01,pval,NA
+c0015,3,att_rt,13,s5 2004-01-01,pval,NA
+c0015,3,att_rt,1,13 2004-01-01,n_t,1
+c0015,3,att_rt,2,26 2001-01-01,n_t,11
+c0015,3,att_rt,3,26 2002-01-01,n_t,7
+c0015,3,att_rt,4,26 2003-01-01,n_t,12
+c0015,3,att_rt,5,35 2002-01-01,n_t,11
+c0015,3,att_rt,6,35 2003-01-01,n_t,8
+c0015,3,att_rt,7,35 2004-01-01,n_t,5
+c0015,3,att_rt,8,s12 2003-01-01,n_t,11
+c0015,3,att_rt,9,s12 2004-01-01,n_t,12
+c0015,3,att_rt,10,s5 2001-01-01,n_t,6
+c0015,3,att_rt,11,s5 2002-01-01,n_t,6
+c0015,3,att_rt,12,s5 2003-01-01,n_t,5
+c0015,3,att_rt,13,s5 2004-01-01,n_t,9
+c0015,3,att_rt,1,13 2004-01-01,n_controls,2
+c0015,3,att_rt,2,26 2001-01-01,n_controls,1
+c0015,3,att_rt,3,26 2002-01-01,n_controls,2
+c0015,3,att_rt,4,26 2003-01-01,n_controls,2
+c0015,3,att_rt,5,35 2002-01-01,n_controls,1
+c0015,3,att_rt,6,35 2003-01-01,n_controls,1
+c0015,3,att_rt,7,35 2004-01-01,n_controls,1
+c0015,3,att_rt,8,s12 2003-01-01,n_controls,2
+c0015,3,att_rt,9,s12 2004-01-01,n_controls,2
+c0015,3,att_rt,10,s5 2001-01-01,n_controls,1
+c0015,3,att_rt,11,s5 2002-01-01,n_controls,2
+c0015,3,att_rt,12,s5 2003-01-01,n_controls,2
+c0015,3,att_rt,13,s5 2004-01-01,n_controls,2
+c0015,3,att_rt,1,13 2004-01-01,event_time,0
+c0015,3,att_rt,2,26 2001-01-01,event_time,0
+c0015,3,att_rt,3,26 2002-01-01,event_time,1
+c0015,3,att_rt,4,26 2003-01-01,event_time,2
+c0015,3,att_rt,5,35 2002-01-01,event_time,0
+c0015,3,att_rt,6,35 2003-01-01,event_time,1
+c0015,3,att_rt,7,35 2004-01-01,event_time,2
+c0015,3,att_rt,8,s12 2003-01-01,event_time,0
+c0015,3,att_rt,9,s12 2004-01-01,event_time,1
+c0015,3,att_rt,10,s5 2001-01-01,event_time,0
+c0015,3,att_rt,11,s5 2002-01-01,event_time,1
+c0015,3,att_rt,12,s5 2003-01-01,event_time,2
+c0015,3,att_rt,13,s5 2004-01-01,event_time,3
+c0015,3,specs,1,,adoption,staggered
+c0015,3,specs,1,,implementation,region
+c0015,3,specs,1,,nperm,NA
+c0015,3,specs,1,,start_date,2000
+c0015,3,specs,1,,end_date,2004
+c0015,3,specs,1,,weighting,both
+c0015,3,specs,1,,agg,policy_time
+c0015,4,agg,1,A,att,-0.39990617841605886
+c0015,4,agg,2,B,att,0.079130792409264822
+c0015,4,agg,1,A,se,0.22235973665337153
+c0015,4,agg,2,B,se,0.23565430270316687
+c0015,4,agg,1,A,pval,0.16994099360812023
+c0015,4,agg,2,B,pval,0.7591407849579902
+c0015,4,agg,1,A,ri_pval,NA
+c0015,4,agg,2,B,ri_pval,NA
+c0015,4,agg,1,A,jknife_se,0.72526726292518817
+c0015,4,agg,2,B,jknife_se,0.85900365815971069
+c0015,4,agg,1,A,jknife_pval,0.60128014939234098
+c0015,4,agg,2,B,jknife_pval,0.92960200054280895
+c0015,4,sub,1,A: 2001,att,0.18485893713364954
+c0015,4,sub,2,A: 2002,att,-0.88601196985525665
+c0015,4,sub,3,A: 2003,att,-0.37778544556996779
+c0015,4,sub,4,A: 2004,att,-0.52068623537266046
+c0015,4,sub,5,B: 2001,att,0.65028188330136949
+c0015,4,sub,6,B: 2002,att,0.16874608354467702
+c0015,4,sub,7,B: 2003,att,-0.012668210372334565
+c0015,4,sub,8,B: 2004,att,-0.48983658683665265
+c0015,4,sub,1,A: 2001,se,NA
+c0015,4,sub,2,A: 2002,se,0.58877483868067304
+c0015,4,sub,3,A: 2003,se,0.37653605602030904
+c0015,4,sub,4,A: 2004,se,0.43062895984154886
+c0015,4,sub,5,B: 2001,se,NA
+c0015,4,sub,6,B: 2002,se,1.075783504149203
+c0015,4,sub,7,B: 2003,se,0.48182804638727816
+c0015,4,sub,8,B: 2004,se,0.20603239759407976
+c0015,4,sub,1,A: 2001,pval,NA
+c0015,4,sub,2,A: 2002,pval,0.37338810991191818
+c0015,4,sub,3,A: 2003,pval,0.42137470543379663
+c0015,4,sub,4,A: 2004,pval,0.43991277187727218
+c0015,4,sub,5,B: 2001,pval,NA
+c0015,4,sub,6,B: 2002,pval,0.90094772224897079
+c0015,4,sub,7,B: 2003,pval,0.98326586483641543
+c0015,4,sub,8,B: 2004,pval,0.25347034016230247
+c0015,4,sub,1,A: 2001,ri_pval,NA
+c0015,4,sub,2,A: 2002,ri_pval,NA
+c0015,4,sub,3,A: 2003,ri_pval,NA
+c0015,4,sub,4,A: 2004,ri_pval,NA
+c0015,4,sub,5,B: 2001,ri_pval,NA
+c0015,4,sub,6,B: 2002,ri_pval,NA
+c0015,4,sub,7,B: 2003,ri_pval,NA
+c0015,4,sub,8,B: 2004,ri_pval,NA
+c0015,4,sub,1,A: 2001,jknife_se,NA
+c0015,4,sub,2,A: 2002,jknife_se,1.6498577203632969
+c0015,4,sub,3,A: 2003,jknife_se,0.48478341516743612
+c0015,4,sub,4,A: 2004,jknife_se,0.59942219927095497
+c0015,4,sub,5,B: 2001,jknife_se,NA
+c0015,4,sub,6,B: 2002,jknife_se,NA
+c0015,4,sub,7,B: 2003,jknife_se,NA
+c0015,4,sub,8,B: 2004,jknife_se,0.6196809624377303
+c0015,4,sub,1,A: 2001,jknife_pval,NA
+c0015,4,sub,2,A: 2002,jknife_pval,0.61057173047754076
+c0015,4,sub,3,A: 2003,jknife_pval,0.46542746247896882
+c0015,4,sub,4,A: 2004,jknife_pval,0.41842590724107315
+c0015,4,sub,5,B: 2001,jknife_pval,NA
+c0015,4,sub,6,B: 2002,jknife_pval,NA
+c0015,4,sub,7,B: 2003,jknife_pval,NA
+c0015,4,sub,8,B: 2004,jknife_pval,0.45934954827252183
+c0015,4,sub,1,A: 2001,weights,NA
+c0015,4,sub,2,A: 2002,weights,NA
+c0015,4,sub,3,A: 2003,weights,NA
+c0015,4,sub,4,A: 2004,weights,NA
+c0015,4,sub,5,B: 2001,weights,NA
+c0015,4,sub,6,B: 2002,weights,NA
+c0015,4,sub,7,B: 2003,weights,NA
+c0015,4,sub,8,B: 2004,weights,NA
+c0015,4,att_rt,1,13 2004-01-01,att,-0.69586898443073242
+c0015,4,att_rt,2,26 2001-01-01,att,0.18485893713364954
+c0015,4,att_rt,3,26 2002-01-01,att,-0.29723713117458361
+c0015,4,att_rt,4,26 2003-01-01,att,0.35382126324213492
+c0015,4,att_rt,5,35 2002-01-01,att,-1.4747868085359297
+c0015,4,att_rt,6,35 2003-01-01,att,-0.89819126491700985
+c0015,4,att_rt,7,35 2004-01-01,att,-0.95131519521420937
+c0015,4,att_rt,8,s12 2003-01-01,att,-0.58898633503502851
+c0015,4,att_rt,9,s12 2004-01-01,att,-0.090057275531111647
+c0015,4,att_rt,10,s5 2001-01-01,att,0.65028188330136949
+c0015,4,att_rt,11,s5 2002-01-01,att,0.16874608354467702
+c0015,4,att_rt,12,s5 2003-01-01,att,-0.012668210372334565
+c0015,4,att_rt,13,s5 2004-01-01,att,-0.28380418924257289
+c0015,4,att_rt,1,13 2004-01-01,se,0.25564333111801674
+c0015,4,att_rt,2,26 2001-01-01,se,NA
+c0015,4,att_rt,3,26 2002-01-01,se,1.075783504149203
+c0015,4,att_rt,4,26 2003-01-01,se,0.48182804638727816
+c0015,4,att_rt,5,35 2002-01-01,se,NA
+c0015,4,att_rt,6,35 2003-01-01,se,NA
+c0015,4,att_rt,7,35 2004-01-01,se,NA
+c0015,4,att_rt,8,s12 2003-01-01,se,0.56517285397322581
+c0015,4,att_rt,9,s12 2004-01-01,se,0.3209881759365375
+c0015,4,att_rt,10,s5 2001-01-01,se,NA
+c0015,4,att_rt,11,s5 2002-01-01,se,1.075783504149203
+c0015,4,att_rt,12,s5 2003-01-01,se,0.48182804638727816
+c0015,4,att_rt,13,s5 2004-01-01,se,0.76034615325054988
+c0015,4,att_rt,1,13 2004-01-01,pval,0.22413287242390215
+c0015,4,att_rt,2,26 2001-01-01,pval,NA
+c0015,4,att_rt,3,26 2002-01-01,pval,0.82838461917703821
+c0015,4,att_rt,4,26 2003-01-01,pval,0.59676676305603871
+c0015,4,att_rt,5,35 2002-01-01,pval,NA
+c0015,4,att_rt,6,35 2003-01-01,pval,NA
+c0015,4,att_rt,7,35 2004-01-01,pval,NA
+c0015,4,att_rt,8,s12 2003-01-01,pval,0.48686664516411343
+c0015,4,att_rt,9,s12 2004-01-01,pval,0.82586518943199783
+c0015,4,att_rt,10,s5 2001-01-01,pval,NA
+c0015,4,att_rt,11,s5 2002-01-01,pval,0.90094772224897079
+c0015,4,att_rt,12,s5 2003-01-01,pval,0.98326586483641543
+c0015,4,att_rt,13,s5 2004-01-01,pval,0.77257312546976487
+c0015,4,att_rt,1,13 2004-01-01,n_t,1
+c0015,4,att_rt,2,26 2001-01-01,n_t,11
+c0015,4,att_rt,3,26 2002-01-01,n_t,7
+c0015,4,att_rt,4,26 2003-01-01,n_t,12
+c0015,4,att_rt,5,35 2002-01-01,n_t,11
+c0015,4,att_rt,6,35 2003-01-01,n_t,8
+c0015,4,att_rt,7,35 2004-01-01,n_t,5
+c0015,4,att_rt,8,s12 2003-01-01,n_t,11
+c0015,4,att_rt,9,s12 2004-01-01,n_t,12
+c0015,4,att_rt,10,s5 2001-01-01,n_t,6
+c0015,4,att_rt,11,s5 2002-01-01,n_t,6
+c0015,4,att_rt,12,s5 2003-01-01,n_t,5
+c0015,4,att_rt,13,s5 2004-01-01,n_t,9
+c0015,4,att_rt,1,13 2004-01-01,n_controls,2
+c0015,4,att_rt,2,26 2001-01-01,n_controls,1
+c0015,4,att_rt,3,26 2002-01-01,n_controls,2
+c0015,4,att_rt,4,26 2003-01-01,n_controls,2
+c0015,4,att_rt,5,35 2002-01-01,n_controls,1
+c0015,4,att_rt,6,35 2003-01-01,n_controls,1
+c0015,4,att_rt,7,35 2004-01-01,n_controls,1
+c0015,4,att_rt,8,s12 2003-01-01,n_controls,2
+c0015,4,att_rt,9,s12 2004-01-01,n_controls,2
+c0015,4,att_rt,10,s5 2001-01-01,n_controls,1
+c0015,4,att_rt,11,s5 2002-01-01,n_controls,2
+c0015,4,att_rt,12,s5 2003-01-01,n_controls,2
+c0015,4,att_rt,13,s5 2004-01-01,n_controls,2
+c0015,4,att_rt,1,13 2004-01-01,event_time,0
+c0015,4,att_rt,2,26 2001-01-01,event_time,0
+c0015,4,att_rt,3,26 2002-01-01,event_time,1
+c0015,4,att_rt,4,26 2003-01-01,event_time,2
+c0015,4,att_rt,5,35 2002-01-01,event_time,0
+c0015,4,att_rt,6,35 2003-01-01,event_time,1
+c0015,4,att_rt,7,35 2004-01-01,event_time,2
+c0015,4,att_rt,8,s12 2003-01-01,event_time,0
+c0015,4,att_rt,9,s12 2004-01-01,event_time,1
+c0015,4,att_rt,10,s5 2001-01-01,event_time,0
+c0015,4,att_rt,11,s5 2002-01-01,event_time,1
+c0015,4,att_rt,12,s5 2003-01-01,event_time,2
+c0015,4,att_rt,13,s5 2004-01-01,event_time,3
+c0015,4,specs,1,,adoption,staggered
+c0015,4,specs,1,,implementation,region
+c0015,4,specs,1,,nperm,NA
+c0015,4,specs,1,,start_date,2000
+c0015,4,specs,1,,end_date,2004
+c0015,4,specs,1,,weighting,diff
+c0015,4,specs,1,,agg,policy_calendar
+c0015,5,agg,1,,att,-0.50858647089717701
+c0015,5,agg,1,,se,0.25894990897953735
+c0015,5,agg,1,,pval,0.14428331893014698
+c0015,5,agg,1,,ri_pval,NA
+c0015,5,agg,1,,jknife_se,0.33995655562512539
+c0015,5,agg,1,,jknife_pval,0.18527923055577855
+c0015,5,sub,1,2001,att,0.10914266234747712
+c0015,5,sub,2,2002,att,-1.1080977562223828
+c0015,5,sub,3,2003,att,-0.33952180528307008
+c0015,5,sub,4,2004,att,-0.69586898443073242
+c0015,5,sub,1,2001,se,0.12876468476094441
+c0015,5,sub,2,2002,se,0.18398476731105637
+c0015,5,sub,3,2003,se,0.24946452975195843
+c0015,5,sub,4,2004,se,0.25564333111801674
+c0015,5,sub,1,2001,pval,0.42916267011903375
+c0015,5,sub,2,2002,pval,0.026478115445118664
+c0015,5,sub,3,2003,pval,0.40340758015525291
+c0015,5,sub,4,2004,pval,0.22413287242390215
+c0015,5,sub,1,2001,ri_pval,NA
+c0015,5,sub,2,2002,ri_pval,NA
+c0015,5,sub,3,2003,ri_pval,NA
+c0015,5,sub,4,2004,ri_pval,NA
+c0015,5,sub,1,2001,jknife_se,0.65071041737761959
+c0015,5,sub,2,2002,jknife_se,NA
+c0015,5,sub,3,2003,jknife_se,NA
+c0015,5,sub,4,2004,jknife_se,NA
+c0015,5,sub,1,2001,jknife_pval,0.8723075477777803
+c0015,5,sub,2,2002,jknife_pval,NA
+c0015,5,sub,3,2003,jknife_pval,NA
+c0015,5,sub,4,2004,jknife_pval,NA
+c0015,5,sub,1,2001,weights,NA
+c0015,5,sub,2,2002,weights,NA
+c0015,5,sub,3,2003,weights,NA
+c0015,5,sub,4,2004,weights,NA
+c0015,5,att_rt,1,13 2004-01-01,att,-0.69586898443073242
+c0015,5,att_rt,2,26 2001-01-01,att,0.18485893713364954
+c0015,5,att_rt,3,26 2002-01-01,att,-0.29723713117458361
+c0015,5,att_rt,4,26 2003-01-01,att,0.35382126324213492
+c0015,5,att_rt,5,35 2002-01-01,att,-1.4747868085359297
+c0015,5,att_rt,6,35 2003-01-01,att,-0.89819126491700985
+c0015,5,att_rt,7,35 2004-01-01,att,-0.95131519521420937
+c0015,5,att_rt,8,s12 2003-01-01,att,-0.58898633503502851
+c0015,5,att_rt,9,s12 2004-01-01,att,-0.090057275531111647
+c0015,5,att_rt,10,s5 2001-01-01,att,0.65028188330136949
+c0015,5,att_rt,11,s5 2002-01-01,att,0.16874608354467702
+c0015,5,att_rt,12,s5 2003-01-01,att,-0.012668210372334565
+c0015,5,att_rt,13,s5 2004-01-01,att,-0.28380418924257289
+c0015,5,att_rt,1,13 2004-01-01,se,0.25564333111801674
+c0015,5,att_rt,2,26 2001-01-01,se,NA
+c0015,5,att_rt,3,26 2002-01-01,se,1.075783504149203
+c0015,5,att_rt,4,26 2003-01-01,se,0.48182804638727816
+c0015,5,att_rt,5,35 2002-01-01,se,NA
+c0015,5,att_rt,6,35 2003-01-01,se,NA
+c0015,5,att_rt,7,35 2004-01-01,se,NA
+c0015,5,att_rt,8,s12 2003-01-01,se,0.56517285397322581
+c0015,5,att_rt,9,s12 2004-01-01,se,0.3209881759365375
+c0015,5,att_rt,10,s5 2001-01-01,se,NA
+c0015,5,att_rt,11,s5 2002-01-01,se,1.075783504149203
+c0015,5,att_rt,12,s5 2003-01-01,se,0.48182804638727816
+c0015,5,att_rt,13,s5 2004-01-01,se,0.76034615325054988
+c0015,5,att_rt,1,13 2004-01-01,pval,0.22413287242390215
+c0015,5,att_rt,2,26 2001-01-01,pval,NA
+c0015,5,att_rt,3,26 2002-01-01,pval,0.82838461917703821
+c0015,5,att_rt,4,26 2003-01-01,pval,0.59676676305603871
+c0015,5,att_rt,5,35 2002-01-01,pval,NA
+c0015,5,att_rt,6,35 2003-01-01,pval,NA
+c0015,5,att_rt,7,35 2004-01-01,pval,NA
+c0015,5,att_rt,8,s12 2003-01-01,pval,0.48686664516411343
+c0015,5,att_rt,9,s12 2004-01-01,pval,0.82586518943199783
+c0015,5,att_rt,10,s5 2001-01-01,pval,NA
+c0015,5,att_rt,11,s5 2002-01-01,pval,0.90094772224897079
+c0015,5,att_rt,12,s5 2003-01-01,pval,0.98326586483641543
+c0015,5,att_rt,13,s5 2004-01-01,pval,0.77257312546976487
+c0015,5,att_rt,1,13 2004-01-01,n_t,1
+c0015,5,att_rt,2,26 2001-01-01,n_t,11
+c0015,5,att_rt,3,26 2002-01-01,n_t,7
+c0015,5,att_rt,4,26 2003-01-01,n_t,12
+c0015,5,att_rt,5,35 2002-01-01,n_t,11
+c0015,5,att_rt,6,35 2003-01-01,n_t,8
+c0015,5,att_rt,7,35 2004-01-01,n_t,5
+c0015,5,att_rt,8,s12 2003-01-01,n_t,11
+c0015,5,att_rt,9,s12 2004-01-01,n_t,12
+c0015,5,att_rt,10,s5 2001-01-01,n_t,6
+c0015,5,att_rt,11,s5 2002-01-01,n_t,6
+c0015,5,att_rt,12,s5 2003-01-01,n_t,5
+c0015,5,att_rt,13,s5 2004-01-01,n_t,9
+c0015,5,att_rt,1,13 2004-01-01,n_controls,2
+c0015,5,att_rt,2,26 2001-01-01,n_controls,1
+c0015,5,att_rt,3,26 2002-01-01,n_controls,2
+c0015,5,att_rt,4,26 2003-01-01,n_controls,2
+c0015,5,att_rt,5,35 2002-01-01,n_controls,1
+c0015,5,att_rt,6,35 2003-01-01,n_controls,1
+c0015,5,att_rt,7,35 2004-01-01,n_controls,1
+c0015,5,att_rt,8,s12 2003-01-01,n_controls,2
+c0015,5,att_rt,9,s12 2004-01-01,n_controls,2
+c0015,5,att_rt,10,s5 2001-01-01,n_controls,1
+c0015,5,att_rt,11,s5 2002-01-01,n_controls,2
+c0015,5,att_rt,12,s5 2003-01-01,n_controls,2
+c0015,5,att_rt,13,s5 2004-01-01,n_controls,2
+c0015,5,att_rt,1,13 2004-01-01,event_time,0
+c0015,5,att_rt,2,26 2001-01-01,event_time,0
+c0015,5,att_rt,3,26 2002-01-01,event_time,1
+c0015,5,att_rt,4,26 2003-01-01,event_time,2
+c0015,5,att_rt,5,35 2002-01-01,event_time,0
+c0015,5,att_rt,6,35 2003-01-01,event_time,1
+c0015,5,att_rt,7,35 2004-01-01,event_time,2
+c0015,5,att_rt,8,s12 2003-01-01,event_time,0
+c0015,5,att_rt,9,s12 2004-01-01,event_time,1
+c0015,5,att_rt,10,s5 2001-01-01,event_time,0
+c0015,5,att_rt,11,s5 2002-01-01,event_time,1
+c0015,5,att_rt,12,s5 2003-01-01,event_time,2
+c0015,5,att_rt,13,s5 2004-01-01,event_time,3
+c0015,5,specs,1,,adoption,staggered
+c0015,5,specs,1,,implementation,region
+c0015,5,specs,1,,nperm,NA
+c0015,5,specs,1,,start_date,2000
+c0015,5,specs,1,,end_date,2004
+c0015,5,specs,1,,weighting,diff
+c0015,5,specs,1,,agg,cohort
+c0018,2,agg,1,Pooled,att,-1.2926706666666654
+c0018,2,agg,2,B,att,-1.2926706666666654
+c0018,2,agg,1,Pooled,se,0.0081517224728122617
+c0018,2,agg,2,B,se,0.0081517224728122617
+c0018,2,agg,1,Pooled,pval,3.9764642146476578e-05
+c0018,2,agg,2,B,pval,3.9764642146476578e-05
+c0018,2,agg,1,Pooled,ri_pval,0.33333333333333331
+c0018,2,agg,2,B,ri_pval,0.33333333333333331
+c0018,2,agg,1,Pooled,jknife_se,NA
+c0018,2,agg,2,B,jknife_se,NA
+c0018,2,agg,1,Pooled,jknife_pval,NA
+c0018,2,agg,2,B,jknife_pval,NA
+c0018,2,agg,1,Pooled,policy_weight,NA
+c0018,2,agg,2,B,policy_weight,1
+c0018,2,sub,1,B: 2000m10,att,-1.2893944404761899
+c0018,2,sub,2,B: 2000m11,att,-1.2731093392857136
+c0018,2,sub,3,B: 2000m12,att,-1.3057275565476165
+c0018,2,sub,1,B: 2000m10,se,NA
+c0018,2,sub,2,B: 2000m11,se,0.045338501984127623
+c0018,2,sub,3,B: 2000m12,se,0.09621895386904783
+c0018,2,sub,1,B: 2000m10,pval,NA
+c0018,2,sub,2,B: 2000m11,pval,0.022661992381053524
+c0018,2,sub,3,B: 2000m12,pval,0.046827818365338308
+c0018,2,sub,1,B: 2000m10,ri_pval,1
+c0018,2,sub,2,B: 2000m11,ri_pval,0.16666666666666666
+c0018,2,sub,3,B: 2000m12,ri_pval,0.33333333333333331
+c0018,2,sub,1,B: 2000m10,jknife_se,NA
+c0018,2,sub,2,B: 2000m11,jknife_se,NA
+c0018,2,sub,3,B: 2000m12,jknife_se,NA
+c0018,2,sub,1,B: 2000m10,jknife_pval,NA
+c0018,2,sub,2,B: 2000m11,jknife_pval,NA
+c0018,2,sub,3,B: 2000m12,jknife_pval,NA
+c0018,2,sub,1,B: 2000m10,weights,0.40000000000000002
+c0018,2,sub,2,B: 2000m11,weights,0.20000000000000001
+c0018,2,sub,3,B: 2000m12,weights,0.40000000000000002
+c0018,2,att_rt,1,20 2000-11-01,att,-1.1370938333333305
+c0018,2,att_rt,2,20 2000-12-01,att,-0.72841383333333032
+c0018,2,att_rt,3,38 2000-10-01,att,-1.2893944404761899
+c0018,2,att_rt,4,38 2000-11-01,att,-1.3003124404761901
+c0018,2,att_rt,5,38 2000-12-01,att,-1.35821062229437
+c0018,2,att_rt,1,20 2000-11-01,se,NA
+c0018,2,att_rt,2,20 2000-12-01,se,NA
+c0018,2,att_rt,3,38 2000-10-01,se,NA
+c0018,2,att_rt,4,38 2000-11-01,se,NA
+c0018,2,att_rt,5,38 2000-12-01,se,NA
+c0018,2,att_rt,1,20 2000-11-01,pval,NA
+c0018,2,att_rt,2,20 2000-12-01,pval,NA
+c0018,2,att_rt,3,38 2000-10-01,pval,NA
+c0018,2,att_rt,4,38 2000-11-01,pval,NA
+c0018,2,att_rt,5,38 2000-12-01,pval,NA
+c0018,2,att_rt,1,20 2000-11-01,n_t,1
+c0018,2,att_rt,2,20 2000-12-01,n_t,1
+c0018,2,att_rt,3,38 2000-10-01,n_t,12
+c0018,2,att_rt,4,38 2000-11-01,n_t,5
+c0018,2,att_rt,5,38 2000-12-01,n_t,11
+c0018,2,att_rt,1,20 2000-11-01,n_controls,1
+c0018,2,att_rt,2,20 2000-12-01,n_controls,1
+c0018,2,att_rt,3,38 2000-10-01,n_controls,1
+c0018,2,att_rt,4,38 2000-11-01,n_controls,1
+c0018,2,att_rt,5,38 2000-12-01,n_controls,1
+c0018,2,att_rt,1,20 2000-11-01,event_time,0
+c0018,2,att_rt,2,20 2000-12-01,event_time,1
+c0018,2,att_rt,3,38 2000-10-01,event_time,0
+c0018,2,att_rt,4,38 2000-11-01,event_time,1
+c0018,2,att_rt,5,38 2000-12-01,event_time,2
+c0018,2,specs,1,,adoption,staggered
+c0018,2,specs,1,,implementation,region
+c0018,2,specs,1,,nperm,5
+c0018,2,specs,1,,start_date,2000m9
+c0018,2,specs,1,,end_date,2000m12
+c0018,2,specs,1,,weighting,att
+c0018,2,specs,1,,agg,policy_calendar
+c0018,3,agg,1,B,att,-1.2926706666666654
+c0018,3,agg,1,B,se,0.034668054244908854
+c0018,3,agg,1,B,pval,3.0891425693246249e-06
+c0018,3,agg,1,B,ri_pval,0.33333333333333331
+c0018,3,agg,1,B,jknife_se,NA
+c0018,3,agg,1,B,jknife_pval,NA
+c0018,3,att_rt,1,20 2000-11-01,att,-1.1370938333333305
+c0018,3,att_rt,2,20 2000-12-01,att,-0.72841383333333032
+c0018,3,att_rt,3,38 2000-10-01,att,-1.2893944404761899
+c0018,3,att_rt,4,38 2000-11-01,att,-1.3003124404761901
+c0018,3,att_rt,5,38 2000-12-01,att,-1.3582106222943702
+c0018,3,att_rt,1,20 2000-11-01,se,NA
+c0018,3,att_rt,2,20 2000-12-01,se,NA
+c0018,3,att_rt,3,38 2000-10-01,se,NA
+c0018,3,att_rt,4,38 2000-11-01,se,NA
+c0018,3,att_rt,5,38 2000-12-01,se,NA
+c0018,3,att_rt,1,20 2000-11-01,pval,NA
+c0018,3,att_rt,2,20 2000-12-01,pval,NA
+c0018,3,att_rt,3,38 2000-10-01,pval,NA
+c0018,3,att_rt,4,38 2000-11-01,pval,NA
+c0018,3,att_rt,5,38 2000-12-01,pval,NA
+c0018,3,att_rt,1,20 2000-11-01,n_t,1
+c0018,3,att_rt,2,20 2000-12-01,n_t,1
+c0018,3,att_rt,3,38 2000-10-01,n_t,12
+c0018,3,att_rt,4,38 2000-11-01,n_t,5
+c0018,3,att_rt,5,38 2000-12-01,n_t,11
+c0018,3,att_rt,1,20 2000-11-01,n_controls,1
+c0018,3,att_rt,2,20 2000-12-01,n_controls,1
+c0018,3,att_rt,3,38 2000-10-01,n_controls,1
+c0018,3,att_rt,4,38 2000-11-01,n_controls,1
+c0018,3,att_rt,5,38 2000-12-01,n_controls,1
+c0018,3,att_rt,1,20 2000-11-01,event_time,0
+c0018,3,att_rt,2,20 2000-12-01,event_time,1
+c0018,3,att_rt,3,38 2000-10-01,event_time,0
+c0018,3,att_rt,4,38 2000-11-01,event_time,1
+c0018,3,att_rt,5,38 2000-12-01,event_time,2
+c0018,3,specs,1,,adoption,staggered
+c0018,3,specs,1,,implementation,region
+c0018,3,specs,1,,nperm,5
+c0018,3,specs,1,,start_date,2000m9
+c0018,3,specs,1,,end_date,2000m12
+c0018,3,specs,1,,weighting,both
+c0018,3,specs,1,,agg,policy
+c0018,4,agg,1,B,att,-1.7350995166666654
+c0018,4,agg,1,B,se,0.43932849860375522
+c0018,4,agg,1,B,pval,0.058537850502966733
+c0018,4,agg,1,B,ri_pval,0.091601502391274514
+c0018,4,agg,1,B,jknife_se,1.5995519235624027
+c0018,4,agg,1,B,jknife_pval,0.39138805068988736
+c0018,4,sub,1,B: 2000m10,att,-2.3954665654761902
+c0018,4,sub,2,B: 2000m11,att,-1.2731093392857136
+c0018,4,sub,3,B: 2000m12,att,-1.3057275565476165
+c0018,4,sub,1,B: 2000m10,se,NA
+c0018,4,sub,2,B: 2000m11,se,0.10357198996677536
+c0018,4,sub,3,B: 2000m12,se,0.4718270880968794
+c0018,4,sub,1,B: 2000m10,pval,NA
+c0018,4,sub,2,B: 2000m11,pval,0.051677484361509554
+c0018,4,sub,3,B: 2000m12,pval,0.22074907057833859
+c0018,4,sub,1,B: 2000m10,ri_pval,0.39631936666163237
+c0018,4,sub,2,B: 2000m11,ri_pval,0.062368236253242615
+c0018,4,sub,3,B: 2000m12,ri_pval,0.25187785514449024
+c0018,4,sub,1,B: 2000m10,jknife_se,NA
+c0018,4,sub,2,B: 2000m11,jknife_se,NA
+c0018,4,sub,3,B: 2000m12,jknife_se,NA
+c0018,4,sub,1,B: 2000m10,jknife_pval,NA
+c0018,4,sub,2,B: 2000m11,jknife_pval,NA
+c0018,4,sub,3,B: 2000m12,jknife_pval,NA
+c0018,4,sub,1,B: 2000m10,weights,0.40000000000000002
+c0018,4,sub,2,B: 2000m11,weights,0.20000000000000001
+c0018,4,sub,3,B: 2000m12,weights,0.40000000000000002
+c0018,4,att_rt,1,20 2000-11-01,att,-1.1370938333333305
+c0018,4,att_rt,2,20 2000-12-01,att,-0.72841383333333032
+c0018,4,att_rt,3,38 2000-10-01,att,-2.3954665654761902
+c0018,4,att_rt,4,38 2000-11-01,att,-1.3003124404761901
+c0018,4,att_rt,5,38 2000-12-01,att,-1.35821062229437
+c0018,4,att_rt,1,20 2000-11-01,se,NA
+c0018,4,att_rt,2,20 2000-12-01,se,NA
+c0018,4,att_rt,3,38 2000-10-01,se,NA
+c0018,4,att_rt,4,38 2000-11-01,se,NA
+c0018,4,att_rt,5,38 2000-12-01,se,NA
+c0018,4,att_rt,1,20 2000-11-01,pval,NA
+c0018,4,att_rt,2,20 2000-12-01,pval,NA
+c0018,4,att_rt,3,38 2000-10-01,pval,NA
+c0018,4,att_rt,4,38 2000-11-01,pval,NA
+c0018,4,att_rt,5,38 2000-12-01,pval,NA
+c0018,4,att_rt,1,20 2000-11-01,n_t,1
+c0018,4,att_rt,2,20 2000-12-01,n_t,1
+c0018,4,att_rt,3,38 2000-10-01,n_t,12
+c0018,4,att_rt,4,38 2000-11-01,n_t,5
+c0018,4,att_rt,5,38 2000-12-01,n_t,11
+c0018,4,att_rt,1,20 2000-11-01,n_controls,1
+c0018,4,att_rt,2,20 2000-12-01,n_controls,1
+c0018,4,att_rt,3,38 2000-10-01,n_controls,2
+c0018,4,att_rt,4,38 2000-11-01,n_controls,1
+c0018,4,att_rt,5,38 2000-12-01,n_controls,1
+c0018,4,att_rt,1,20 2000-11-01,event_time,0
+c0018,4,att_rt,2,20 2000-12-01,event_time,1
+c0018,4,att_rt,3,38 2000-10-01,event_time,0
+c0018,4,att_rt,4,38 2000-11-01,event_time,1
+c0018,4,att_rt,5,38 2000-12-01,event_time,2
+c0018,4,specs,1,,adoption,staggered
+c0018,4,specs,1,,implementation,region
+c0018,4,specs,1,,nperm,5
+c0018,4,specs,1,,start_date,2000m9
+c0018,4,specs,1,,end_date,2000m12
+c0018,4,specs,1,,weighting,att
+c0018,4,specs,1,,agg,policy_calendar
+c0018,5,agg,1,B,att,-1.4850310362318828
+c0018,5,agg,1,B,se,0.1476022911265871
+c0018,5,agg,1,B,pval,0.063068665000165253
+c0018,5,agg,1,B,ri_pval,0.16666666666666666
+c0018,5,agg,1,B,jknife_se,1.5995519235624027
+c0018,5,agg,1,B,jknife_pval,0.45120856332000381
+c0018,5,sub,1,B: 2000m10,att,-1.5244794078674937
+c0018,5,sub,2,B: 2000m11,att,-0.9327538333333304
+c0018,5,sub,1,B: 2000m10,se,0.16852504896643491
+c0018,5,sub,2,B: 2000m11,se,0.20434000000000008
+c0018,5,sub,1,B: 2000m10,pval,0.012000869941376913
+c0018,5,sub,2,B: 2000m11,pval,0.13729642558551583
+c0018,5,sub,1,B: 2000m10,ri_pval,0.66666666666666663
+c0018,5,sub,2,B: 2000m11,ri_pval,0.33333333333333331
+c0018,5,sub,1,B: 2000m10,jknife_se,NA
+c0018,5,sub,2,B: 2000m11,jknife_se,NA
+c0018,5,sub,1,B: 2000m10,jknife_pval,NA
+c0018,5,sub,2,B: 2000m11,jknife_pval,NA
+c0018,5,sub,1,B: 2000m10,weights,0.93333333333333335
+c0018,5,sub,2,B: 2000m11,weights,0.066666666666666666
+c0018,5,att_rt,1,20 2000-11-01,att,-1.1370938333333305
+c0018,5,att_rt,2,20 2000-12-01,att,-0.72841383333333032
+c0018,5,att_rt,3,38 2000-10-01,att,-1.7702953643892334
+c0018,5,att_rt,4,38 2000-11-01,att,-1.3003124404761901
+c0018,5,att_rt,5,38 2000-12-01,att,-1.3582106222943702
+c0018,5,att_rt,1,20 2000-11-01,se,NA
+c0018,5,att_rt,2,20 2000-12-01,se,NA
+c0018,5,att_rt,3,38 2000-10-01,se,NA
+c0018,5,att_rt,4,38 2000-11-01,se,NA
+c0018,5,att_rt,5,38 2000-12-01,se,NA
+c0018,5,att_rt,1,20 2000-11-01,pval,NA
+c0018,5,att_rt,2,20 2000-12-01,pval,NA
+c0018,5,att_rt,3,38 2000-10-01,pval,NA
+c0018,5,att_rt,4,38 2000-11-01,pval,NA
+c0018,5,att_rt,5,38 2000-12-01,pval,NA
+c0018,5,att_rt,1,20 2000-11-01,n_t,1
+c0018,5,att_rt,2,20 2000-12-01,n_t,1
+c0018,5,att_rt,3,38 2000-10-01,n_t,12
+c0018,5,att_rt,4,38 2000-11-01,n_t,5
+c0018,5,att_rt,5,38 2000-12-01,n_t,11
+c0018,5,att_rt,1,20 2000-11-01,n_controls,1
+c0018,5,att_rt,2,20 2000-12-01,n_controls,1
+c0018,5,att_rt,3,38 2000-10-01,n_controls,2
+c0018,5,att_rt,4,38 2000-11-01,n_controls,1
+c0018,5,att_rt,5,38 2000-12-01,n_controls,1
+c0018,5,att_rt,1,20 2000-11-01,event_time,0
+c0018,5,att_rt,2,20 2000-12-01,event_time,1
+c0018,5,att_rt,3,38 2000-10-01,event_time,0
+c0018,5,att_rt,4,38 2000-11-01,event_time,1
+c0018,5,att_rt,5,38 2000-12-01,event_time,2
+c0018,5,specs,1,,adoption,staggered
+c0018,5,specs,1,,implementation,region
+c0018,5,specs,1,,nperm,5
+c0018,5,specs,1,,start_date,2000m9
+c0018,5,specs,1,,end_date,2000m12
+c0018,5,specs,1,,weighting,both
+c0018,5,specs,1,,agg,policy_cohort
+c0024,1,agg,1,Pooled,att,-0.70232983867694809
+c0024,1,agg,2,B,att,-0.70232983867694809
+c0024,1,agg,1,Pooled,se,NA
+c0024,1,agg,2,B,se,NA
+c0024,1,agg,1,Pooled,pval,NA
+c0024,1,agg,2,B,pval,NA
+c0024,1,agg,1,Pooled,ri_pval,0.54632351558593395
+c0024,1,agg,2,B,ri_pval,0.54632351558593395
+c0024,1,agg,1,Pooled,jknife_se,NA
+c0024,1,agg,2,B,jknife_se,NA
+c0024,1,agg,1,Pooled,jknife_pval,NA
+c0024,1,agg,2,B,jknife_pval,NA
+c0024,1,agg,1,Pooled,policy_weight,NA
+c0024,1,agg,2,B,policy_weight,1
+c0024,1,specs,1,,adoption,common
+c0024,1,specs,1,,implementation,blended
+c0024,1,specs,1,,nperm,5
+c0024,1,specs,1,,start_date,2000m9
+c0024,1,specs,1,,end_date,2000m12
+c0024,1,specs,1,,weighting,none
+c0024,1,specs,1,,agg,policy
+c0024,2,agg,1,Pooled,att,-0.88351401735662782
+c0024,2,agg,2,B,att,-0.88351401735662782
+c0024,2,agg,1,Pooled,se,NA
+c0024,2,agg,2,B,se,NA
+c0024,2,agg,1,Pooled,pval,NA
+c0024,2,agg,2,B,pval,NA
+c0024,2,agg,1,Pooled,ri_pval,0.45728594338443063
+c0024,2,agg,2,B,ri_pval,0.45728594338443063
+c0024,2,agg,1,Pooled,jknife_se,NA
+c0024,2,agg,2,B,jknife_se,NA
+c0024,2,agg,1,Pooled,jknife_pval,NA
+c0024,2,agg,2,B,jknife_pval,NA
+c0024,2,agg,1,Pooled,policy_weight,NA
+c0024,2,agg,2,B,policy_weight,1
+c0024,2,specs,1,,adoption,common
+c0024,2,specs,1,,implementation,blended
+c0024,2,specs,1,,nperm,5
+c0024,2,specs,1,,start_date,2000m9
+c0024,2,specs,1,,end_date,2000m12
+c0024,2,specs,1,,weighting,att
+c0024,2,specs,1,,agg,policy
+c0024,4,agg,1,,att,-0.88351401735662782
+c0024,4,agg,1,,se,0.49852536682721621
+c0024,4,agg,1,,pval,0.099772378556810176
+c0024,4,agg,1,,ri_pval,0.45728594338443063
+c0024,4,agg,1,,jknife_se,NA
+c0024,4,agg,1,,jknife_pval,NA
+c0024,4,specs,1,,adoption,common
+c0024,4,specs,1,,implementation,blended
+c0024,4,specs,1,,nperm,5
+c0024,4,specs,1,,start_date,2000m9
+c0024,4,specs,1,,end_date,2000m12
+c0024,4,specs,1,,weighting,diff
+c0024,4,specs,1,,agg,none
+c0044,1,agg,1,,att,1.1443565097680093
+c0044,1,agg,1,,se,0.36110017279772988
+c0044,1,agg,1,,pval,0.011382742006997217
+c0044,1,agg,1,,ri_pval,0.18309959270547704
+c0044,1,agg,1,,jknife_se,NA
+c0044,1,agg,1,,jknife_pval,NA
+c0044,1,specs,1,,adoption,common
+c0044,1,specs,1,,implementation,blended
+c0044,1,specs,1,,nperm,3
+c0044,1,specs,1,,start_date,2000
+c0044,1,specs,1,,end_date,2004
+c0044,1,specs,1,,weighting,att
+c0044,1,specs,1,,agg,none
+c0044,2,agg,1,Pooled,att,1.1310797714768077
+c0044,2,agg,2,A,att,1.1310797714768077
+c0044,2,agg,1,Pooled,se,0.25798559901388751
+c0044,2,agg,2,A,se,0.25798559901388751
+c0044,2,agg,1,Pooled,pval,0.0017601422766158894
+c0044,2,agg,2,A,pval,0.0017601422766158894
+c0044,2,agg,1,Pooled,ri_pval,0.30325159831111037
+c0044,2,agg,2,A,ri_pval,0.30325159831111037
+c0044,2,agg,1,Pooled,jknife_se,NA
+c0044,2,agg,2,A,jknife_se,NA
+c0044,2,agg,1,Pooled,jknife_pval,NA
+c0044,2,agg,2,A,jknife_pval,NA
+c0044,2,agg,1,Pooled,policy_weight,NA
+c0044,2,agg,2,A,policy_weight,1
+c0044,2,specs,1,,adoption,common
+c0044,2,specs,1,,implementation,blended
+c0044,2,specs,1,,nperm,3
+c0044,2,specs,1,,start_date,2000
+c0044,2,specs,1,,end_date,2004
+c0044,2,specs,1,,weighting,att
+c0044,2,specs,1,,agg,policy
+c0044,3,agg,1,,att,1.1310797714768077
+c0044,3,agg,1,,se,NA
+c0044,3,agg,1,,pval,NA
+c0044,3,agg,1,,ri_pval,0.30325159831111037
+c0044,3,agg,1,,jknife_se,NA
+c0044,3,agg,1,,jknife_pval,NA
+c0044,3,specs,1,,adoption,common
+c0044,3,specs,1,,implementation,blended
+c0044,3,specs,1,,nperm,3
+c0044,3,specs,1,,start_date,2000
+c0044,3,specs,1,,end_date,2004
+c0044,3,specs,1,,weighting,att
+c0044,3,specs,1,,agg,none
+c0044,5,agg,1,,att,1.0703079171075827
+c0044,5,agg,1,,se,0.3851664862253647
+c0044,5,agg,1,,pval,0.021442125499386133
+c0044,5,agg,1,,ri_pval,0.13643164855258527
+c0044,5,agg,1,,jknife_se,NA
+c0044,5,agg,1,,jknife_pval,NA
+c0044,5,specs,1,,adoption,common
+c0044,5,specs,1,,implementation,blended
+c0044,5,specs,1,,nperm,3
+c0044,5,specs,1,,start_date,2000
+c0044,5,specs,1,,end_date,2004
+c0044,5,specs,1,,weighting,none
+c0044,5,specs,1,,agg,none
+c0047,1,agg,1,Pooled,att,-0.30960416459862311
+c0047,1,agg,2,B,att,-0.30960416459862311
+c0047,1,agg,1,Pooled,se,0.3085533773031891
+c0047,1,agg,2,B,se,0.3085533773031891
+c0047,1,agg,1,Pooled,pval,0.34504589795818974
+c0047,1,agg,2,B,pval,0.34504589795818974
+c0047,1,agg,1,Pooled,ri_pval,0.56653898653876322
+c0047,1,agg,2,B,ri_pval,0.56653898653876322
+c0047,1,agg,1,Pooled,jknife_se,NA
+c0047,1,agg,2,B,jknife_se,NA
+c0047,1,agg,1,Pooled,jknife_pval,NA
+c0047,1,agg,2,B,jknife_pval,NA
+c0047,1,agg,1,Pooled,policy_weight,NA
+c0047,1,agg,2,B,policy_weight,1
+c0047,1,specs,1,,adoption,common
+c0047,1,specs,1,,implementation,region
+c0047,1,specs,1,,nperm,2
+c0047,1,specs,1,,start_date,1999-12-01
+c0047,1,specs,1,,end_date,2003-03-15
+c0047,1,specs,1,,weighting,diff
+c0047,1,specs,1,,agg,policy
+c0047,2,agg,1,B,att,-0.069214914102558159
+c0047,2,agg,1,B,se,0.33908019626758917
+c0047,2,agg,1,B,pval,0.84335260221564612
+c0047,2,agg,1,B,ri_pval,1
+c0047,2,agg,1,B,jknife_se,NA
+c0047,2,agg,1,B,jknife_pval,NA
+c0047,2,specs,1,,adoption,common
+c0047,2,specs,1,,implementation,region
+c0047,2,specs,1,,nperm,2
+c0047,2,specs,1,,start_date,1999-12-01
+c0047,2,specs,1,,end_date,2003-03-15
+c0047,2,specs,1,,weighting,none
+c0047,2,specs,1,,agg,policy
+c0047,3,agg,1,B,att,-0.069214914102558159
+c0047,3,agg,1,B,se,0.60050786285148494
+c0047,3,agg,1,B,pval,0.9110790964391462
+c0047,3,agg,1,B,ri_pval,1
+c0047,3,agg,1,B,jknife_se,NA
+c0047,3,agg,1,B,jknife_pval,NA
+c0047,3,specs,1,,adoption,common
+c0047,3,specs,1,,implementation,region
+c0047,3,specs,1,,nperm,2
+c0047,3,specs,1,,start_date,1999-12-01
+c0047,3,specs,1,,end_date,2003-03-15
+c0047,3,specs,1,,weighting,none
+c0047,3,specs,1,,agg,policy
+c0047,4,agg,1,,att,0.23489853226669707
+c0047,4,agg,1,,se,0.095215531048663316
+c0047,4,agg,1,,pval,0.090302909860892663
+c0047,4,agg,1,,ri_pval,NA
+c0047,4,agg,1,,jknife_se,NA
+c0047,4,agg,1,,jknife_pval,NA
+c0047,4,sub,1,2001-01-04,att,0.23489853226669707
+c0047,4,sub,1,2001-01-04,se,0.095215531048663316
+c0047,4,sub,1,2001-01-04,pval,0.090302909860892663
+c0047,4,sub,1,2001-01-04,ri_pval,NA
+c0047,4,sub,1,2001-01-04,jknife_se,NA
+c0047,4,sub,1,2001-01-04,jknife_pval,NA
+c0047,4,sub,1,2001-01-04,weights,1
+c0047,4,att_rt,1,s1 2001-01-04,att,0.016854840034962515
+c0047,4,att_rt,2,s1 2001-07-23,att,0.64263781755525562
+c0047,4,att_rt,3,s1 2002-02-08,att,0.081224079221437151
+c0047,4,att_rt,4,s1 2003-03-15,att,0.3234526855426898
+c0047,4,att_rt,1,s1 2001-01-04,se,0.21708749952668113
+c0047,4,att_rt,2,s1 2001-07-23,se,0.12064819909051662
+c0047,4,att_rt,3,s1 2002-02-08,se,0.1766702354155131
+c0047,4,att_rt,4,s1 2003-03-15,se,NA
+c0047,4,att_rt,1,s1 2001-01-04,pval,0.94300218579402462
+c0047,4,att_rt,2,s1 2001-07-23,pval,0.012930076355999836
+c0047,4,att_rt,3,s1 2002-02-08,pval,0.67696678378945752
+c0047,4,att_rt,4,s1 2003-03-15,pval,NA
+c0047,4,att_rt,1,s1 2001-01-04,n_t,26
+c0047,4,att_rt,2,s1 2001-07-23,n_t,14
+c0047,4,att_rt,3,s1 2002-02-08,n_t,21
+c0047,4,att_rt,4,s1 2003-03-15,n_t,36
+c0047,4,att_rt,1,s1 2001-01-04,n_controls,4
+c0047,4,att_rt,2,s1 2001-07-23,n_controls,4
+c0047,4,att_rt,3,s1 2002-02-08,n_controls,4
+c0047,4,att_rt,4,s1 2003-03-15,n_controls,1
+c0047,4,att_rt,1,s1 2001-01-04,event_time,0
+c0047,4,att_rt,2,s1 2001-07-23,event_time,1
+c0047,4,att_rt,3,s1 2002-02-08,event_time,2
+c0047,4,att_rt,4,s1 2003-03-15,event_time,4
+c0047,4,specs,1,,adoption,staggered
+c0047,4,specs,1,,implementation,region
+c0047,4,specs,1,,nperm,NA
+c0047,4,specs,1,,start_date,1999-12-01
+c0047,4,specs,1,,end_date,2003-03-15
+c0047,4,specs,1,,weighting,att
+c0047,4,specs,1,,agg,cohort
+c0047,5,agg,1,B,att,-0.30960416459862311
+c0047,5,agg,1,B,se,0.37977133540456054
+c0047,5,agg,1,B,pval,0.43853076051617179
+c0047,5,agg,1,B,ri_pval,1
+c0047,5,agg,1,B,jknife_se,NA
+c0047,5,agg,1,B,jknife_pval,NA
+c0047,5,specs,1,,adoption,common
+c0047,5,specs,1,,implementation,region
+c0047,5,specs,1,,nperm,2
+c0047,5,specs,1,,start_date,1999-12-01
+c0047,5,specs,1,,end_date,2003-03-15
+c0047,5,specs,1,,weighting,diff
+c0047,5,specs,1,,agg,policy
+c0093,2,agg,1,Pooled,att,-0.69869107959390087
+c0093,2,agg,2,A,att,-0.69869107959390087
+c0093,2,agg,1,Pooled,se,0.44342163511889376
+c0093,2,agg,2,A,se,0.44342163511889376
+c0093,2,agg,1,Pooled,pval,0.14955285921746736
+c0093,2,agg,2,A,pval,0.14955285921746736
+c0093,2,agg,1,Pooled,ri_pval,1
+c0093,2,agg,2,A,ri_pval,1
+c0093,2,agg,1,Pooled,jknife_se,NA
+c0093,2,agg,2,A,jknife_se,NA
+c0093,2,agg,1,Pooled,jknife_pval,NA
+c0093,2,agg,2,A,jknife_pval,NA
+c0093,2,agg,1,Pooled,policy_weight,NA
+c0093,2,agg,2,A,policy_weight,1
+c0093,2,specs,1,,adoption,common
+c0093,2,specs,1,,implementation,blended
+c0093,2,specs,1,,nperm,1
+c0093,2,specs,1,,start_date,1999-12-01
+c0093,2,specs,1,,end_date,2004-11-24
+c0093,2,specs,1,,weighting,none
+c0093,2,specs,1,,agg,policy
+c0093,4,agg,1,,att,-0.87414174203181461
+c0093,4,agg,1,,se,7.8105643543037759
+c0093,4,agg,1,,pval,0.91259814467502198
+c0093,4,agg,1,,ri_pval,0.66666666666666663
+c0093,4,agg,1,,jknife_se,NA
+c0093,4,agg,1,,jknife_pval,NA
+c0093,4,sub,1,2001-05-30;2001-05-30,att,0.22842549188500016
+c0093,4,sub,2,2001-05-30;2001-11-28,att,-1.8082880711441502
+c0093,4,sub,3,2001-05-30;2002-05-29,att,7.8323550113871301
+c0093,4,sub,4,2001-05-30;2002-11-27,att,0.26491803485279997
+c0093,4,sub,5,2001-05-30;2003-05-28,att,75.795543195285802
+c0093,4,sub,6,2001-05-30;2003-11-26,att,-52.353956784093313
+c0093,4,sub,7,2001-05-30;2004-05-26,att,13.48500392991445
+c0093,4,sub,8,2001-05-30;2004-11-24,att,-19.527087153072987
+c0093,4,sub,9,2002-05-29;2002-05-29,att,1.535298286803813
+c0093,4,sub,10,2002-05-29;2002-11-27,att,-2.7923213879940501
+c0093,4,sub,11,2002-05-29;2003-05-28,att,12.77359394551295
+c0093,4,sub,12,2002-05-29;2003-11-26,att,-40.968805629101595
+c0093,4,sub,13,2002-05-29;2004-05-26,att,4.572553232540999
+c0093,4,sub,14,2002-05-29;2004-11-24,att,-11.27521649122226
+c0093,4,sub,1,2001-05-30;2001-05-30,se,1.0963546542281755
+c0093,4,sub,2,2001-05-30;2001-11-28,se,NA
+c0093,4,sub,3,2001-05-30;2002-05-29,se,2.0128778676653316
+c0093,4,sub,4,2001-05-30;2002-11-27,se,NA
+c0093,4,sub,5,2001-05-30;2003-05-28,se,NA
+c0093,4,sub,6,2001-05-30;2003-11-26,se,NA
+c0093,4,sub,7,2001-05-30;2004-05-26,se,NA
+c0093,4,sub,8,2001-05-30;2004-11-24,se,NA
+c0093,4,sub,9,2002-05-29;2002-05-29,se,0.95752388083207085
+c0093,4,sub,10,2002-05-29;2002-11-27,se,NA
+c0093,4,sub,11,2002-05-29;2003-05-28,se,NA
+c0093,4,sub,12,2002-05-29;2003-11-26,se,NA
+c0093,4,sub,13,2002-05-29;2004-05-26,se,NA
+c0093,4,sub,14,2002-05-29;2004-11-24,se,NA
+c0093,4,sub,1,2001-05-30;2001-05-30,pval,NA
+c0093,4,sub,2,2001-05-30;2001-11-28,pval,NA
+c0093,4,sub,3,2001-05-30;2002-05-29,pval,NA
+c0093,4,sub,4,2001-05-30;2002-11-27,pval,NA
+c0093,4,sub,5,2001-05-30;2003-05-28,pval,NA
+c0093,4,sub,6,2001-05-30;2003-11-26,pval,NA
+c0093,4,sub,7,2001-05-30;2004-05-26,pval,NA
+c0093,4,sub,8,2001-05-30;2004-11-24,pval,NA
+c0093,4,sub,9,2002-05-29;2002-05-29,pval,NA
+c0093,4,sub,10,2002-05-29;2002-11-27,pval,NA
+c0093,4,sub,11,2002-05-29;2003-05-28,pval,NA
+c0093,4,sub,12,2002-05-29;2003-11-26,pval,NA
+c0093,4,sub,13,2002-05-29;2004-05-26,pval,NA
+c0093,4,sub,14,2002-05-29;2004-11-24,pval,NA
+c0093,4,sub,1,2001-05-30;2001-05-30,ri_pval,1
+c0093,4,sub,2,2001-05-30;2001-11-28,ri_pval,1
+c0093,4,sub,3,2001-05-30;2002-05-29,ri_pval,0.33333333333333331
+c0093,4,sub,4,2001-05-30;2002-11-27,ri_pval,1
+c0093,4,sub,5,2001-05-30;2003-05-28,ri_pval,0.66666666666666663
+c0093,4,sub,6,2001-05-30;2003-11-26,ri_pval,0.66666666666666663
+c0093,4,sub,7,2001-05-30;2004-05-26,ri_pval,0.33333333333333331
+c0093,4,sub,8,2001-05-30;2004-11-24,ri_pval,0.33333333333333331
+c0093,4,sub,9,2002-05-29;2002-05-29,ri_pval,0.66666666666666663
+c0093,4,sub,10,2002-05-29;2002-11-27,ri_pval,0.33333333333333331
+c0093,4,sub,11,2002-05-29;2003-05-28,ri_pval,0.33333333333333331
+c0093,4,sub,12,2002-05-29;2003-11-26,ri_pval,0.33333333333333331
+c0093,4,sub,13,2002-05-29;2004-05-26,ri_pval,0.33333333333333331
+c0093,4,sub,14,2002-05-29;2004-11-24,ri_pval,0.33333333333333331
+c0093,4,sub,1,2001-05-30;2001-05-30,jknife_se,NA
+c0093,4,sub,2,2001-05-30;2001-11-28,jknife_se,NA
+c0093,4,sub,3,2001-05-30;2002-05-29,jknife_se,NA
+c0093,4,sub,4,2001-05-30;2002-11-27,jknife_se,NA
+c0093,4,sub,5,2001-05-30;2003-05-28,jknife_se,NA
+c0093,4,sub,6,2001-05-30;2003-11-26,jknife_se,NA
+c0093,4,sub,7,2001-05-30;2004-05-26,jknife_se,NA
+c0093,4,sub,8,2001-05-30;2004-11-24,jknife_se,NA
+c0093,4,sub,9,2002-05-29;2002-05-29,jknife_se,NA
+c0093,4,sub,10,2002-05-29;2002-11-27,jknife_se,NA
+c0093,4,sub,11,2002-05-29;2003-05-28,jknife_se,NA
+c0093,4,sub,12,2002-05-29;2003-11-26,jknife_se,NA
+c0093,4,sub,13,2002-05-29;2004-05-26,jknife_se,NA
+c0093,4,sub,14,2002-05-29;2004-11-24,jknife_se,NA
+c0093,4,sub,1,2001-05-30;2001-05-30,jknife_pval,NA
+c0093,4,sub,2,2001-05-30;2001-11-28,jknife_pval,NA
+c0093,4,sub,3,2001-05-30;2002-05-29,jknife_pval,NA
+c0093,4,sub,4,2001-05-30;2002-11-27,jknife_pval,NA
+c0093,4,sub,5,2001-05-30;2003-05-28,jknife_pval,NA
+c0093,4,sub,6,2001-05-30;2003-11-26,jknife_pval,NA
+c0093,4,sub,7,2001-05-30;2004-05-26,jknife_pval,NA
+c0093,4,sub,8,2001-05-30;2004-11-24,jknife_pval,NA
+c0093,4,sub,9,2002-05-29;2002-05-29,jknife_pval,NA
+c0093,4,sub,10,2002-05-29;2002-11-27,jknife_pval,NA
+c0093,4,sub,11,2002-05-29;2003-05-28,jknife_pval,NA
+c0093,4,sub,12,2002-05-29;2003-11-26,jknife_pval,NA
+c0093,4,sub,13,2002-05-29;2004-05-26,jknife_pval,NA
+c0093,4,sub,14,2002-05-29;2004-11-24,jknife_pval,NA
+c0093,4,sub,1,2001-05-30;2001-05-30,weights,NA
+c0093,4,sub,2,2001-05-30;2001-11-28,weights,NA
+c0093,4,sub,3,2001-05-30;2002-05-29,weights,NA
+c0093,4,sub,4,2001-05-30;2002-11-27,weights,NA
+c0093,4,sub,5,2001-05-30;2003-05-28,weights,NA
+c0093,4,sub,6,2001-05-30;2003-11-26,weights,NA
+c0093,4,sub,7,2001-05-30;2004-05-26,weights,NA
+c0093,4,sub,8,2001-05-30;2004-11-24,weights,NA
+c0093,4,sub,9,2002-05-29;2002-05-29,weights,NA
+c0093,4,sub,10,2002-05-29;2002-11-27,weights,NA
+c0093,4,sub,11,2002-05-29;2003-05-28,weights,NA
+c0093,4,sub,12,2002-05-29;2003-11-26,weights,NA
+c0093,4,sub,13,2002-05-29;2004-05-26,weights,NA
+c0093,4,sub,14,2002-05-29;2004-11-24,weights,NA
+c0093,4,att_rt,1,B.C. 2002-05-29,att,1.535298286803813
+c0093,4,att_rt,2,B.C. 2002-11-27,att,-2.7923213879940501
+c0093,4,att_rt,3,B.C. 2003-05-28,att,12.77359394551295
+c0093,4,att_rt,4,B.C. 2003-11-26,att,-40.968805629101595
+c0093,4,att_rt,5,B.C. 2004-05-26,att,4.572553232540999
+c0093,4,att_rt,6,B.C. 2004-11-24,att,-11.27521649122226
+c0093,4,att_rt,7,s6 2001-05-30,att,0.22842549188500016
+c0093,4,att_rt,8,s6 2001-11-28,att,-1.8082880711441502
+c0093,4,att_rt,9,s6 2002-05-29,att,7.8323550113871301
+c0093,4,att_rt,10,s6 2002-11-27,att,0.26491803485279997
+c0093,4,att_rt,11,s6 2003-05-28,att,75.795543195285802
+c0093,4,att_rt,12,s6 2003-11-26,att,-52.353956784093313
+c0093,4,att_rt,13,s6 2004-05-26,att,13.48500392991445
+c0093,4,att_rt,14,s6 2004-11-24,att,-19.527087153072987
+c0093,4,att_rt,1,B.C. 2002-05-29,se,0.95752388083207085
+c0093,4,att_rt,2,B.C. 2002-11-27,se,NA
+c0093,4,att_rt,3,B.C. 2003-05-28,se,NA
+c0093,4,att_rt,4,B.C. 2003-11-26,se,NA
+c0093,4,att_rt,5,B.C. 2004-05-26,se,NA
+c0093,4,att_rt,6,B.C. 2004-11-24,se,NA
+c0093,4,att_rt,7,s6 2001-05-30,se,1.0963546542281755
+c0093,4,att_rt,8,s6 2001-11-28,se,NA
+c0093,4,att_rt,9,s6 2002-05-29,se,2.0128778676653316
+c0093,4,att_rt,10,s6 2002-11-27,se,NA
+c0093,4,att_rt,11,s6 2003-05-28,se,NA
+c0093,4,att_rt,12,s6 2003-11-26,se,NA
+c0093,4,att_rt,13,s6 2004-05-26,se,NA
+c0093,4,att_rt,14,s6 2004-11-24,se,NA
+c0093,4,att_rt,1,B.C. 2002-05-29,pval,NA
+c0093,4,att_rt,2,B.C. 2002-11-27,pval,NA
+c0093,4,att_rt,3,B.C. 2003-05-28,pval,NA
+c0093,4,att_rt,4,B.C. 2003-11-26,pval,NA
+c0093,4,att_rt,5,B.C. 2004-05-26,pval,NA
+c0093,4,att_rt,6,B.C. 2004-11-24,pval,NA
+c0093,4,att_rt,7,s6 2001-05-30,pval,NA
+c0093,4,att_rt,8,s6 2001-11-28,pval,NA
+c0093,4,att_rt,9,s6 2002-05-29,pval,NA
+c0093,4,att_rt,10,s6 2002-11-27,pval,NA
+c0093,4,att_rt,11,s6 2003-05-28,pval,NA
+c0093,4,att_rt,12,s6 2003-11-26,pval,NA
+c0093,4,att_rt,13,s6 2004-05-26,pval,NA
+c0093,4,att_rt,14,s6 2004-11-24,pval,NA
+c0093,4,att_rt,1,B.C. 2002-05-29,n_t,NA
+c0093,4,att_rt,2,B.C. 2002-11-27,n_t,NA
+c0093,4,att_rt,3,B.C. 2003-05-28,n_t,NA
+c0093,4,att_rt,4,B.C. 2003-11-26,n_t,NA
+c0093,4,att_rt,5,B.C. 2004-05-26,n_t,NA
+c0093,4,att_rt,6,B.C. 2004-11-24,n_t,NA
+c0093,4,att_rt,7,s6 2001-05-30,n_t,NA
+c0093,4,att_rt,8,s6 2001-11-28,n_t,NA
+c0093,4,att_rt,9,s6 2002-05-29,n_t,NA
+c0093,4,att_rt,10,s6 2002-11-27,n_t,NA
+c0093,4,att_rt,11,s6 2003-05-28,n_t,NA
+c0093,4,att_rt,12,s6 2003-11-26,n_t,NA
+c0093,4,att_rt,13,s6 2004-05-26,n_t,NA
+c0093,4,att_rt,14,s6 2004-11-24,n_t,NA
+c0093,4,att_rt,1,B.C. 2002-05-29,n_controls,1
+c0093,4,att_rt,2,B.C. 2002-11-27,n_controls,1
+c0093,4,att_rt,3,B.C. 2003-05-28,n_controls,1
+c0093,4,att_rt,4,B.C. 2003-11-26,n_controls,1
+c0093,4,att_rt,5,B.C. 2004-05-26,n_controls,1
+c0093,4,att_rt,6,B.C. 2004-11-24,n_controls,1
+c0093,4,att_rt,7,s6 2001-05-30,n_controls,1
+c0093,4,att_rt,8,s6 2001-11-28,n_controls,1
+c0093,4,att_rt,9,s6 2002-05-29,n_controls,1
+c0093,4,att_rt,10,s6 2002-11-27,n_controls,1
+c0093,4,att_rt,11,s6 2003-05-28,n_controls,1
+c0093,4,att_rt,12,s6 2003-11-26,n_controls,1
+c0093,4,att_rt,13,s6 2004-05-26,n_controls,1
+c0093,4,att_rt,14,s6 2004-11-24,n_controls,1
+c0093,4,att_rt,1,B.C. 2002-05-29,event_time,0
+c0093,4,att_rt,2,B.C. 2002-11-27,event_time,1
+c0093,4,att_rt,3,B.C. 2003-05-28,event_time,2
+c0093,4,att_rt,4,B.C. 2003-11-26,event_time,3
+c0093,4,att_rt,5,B.C. 2004-05-26,event_time,4
+c0093,4,att_rt,6,B.C. 2004-11-24,event_time,5
+c0093,4,att_rt,7,s6 2001-05-30,event_time,0
+c0093,4,att_rt,8,s6 2001-11-28,event_time,1
+c0093,4,att_rt,9,s6 2002-05-29,event_time,2
+c0093,4,att_rt,10,s6 2002-11-27,event_time,3
+c0093,4,att_rt,11,s6 2003-05-28,event_time,4
+c0093,4,att_rt,12,s6 2003-11-26,event_time,5
+c0093,4,att_rt,13,s6 2004-05-26,event_time,6
+c0093,4,att_rt,14,s6 2004-11-24,event_time,7
+c0093,4,specs,1,,adoption,staggered
+c0093,4,specs,1,,implementation,blended
+c0093,4,specs,1,,nperm,5
+c0093,4,specs,1,,start_date,1999-12-01
+c0093,4,specs,1,,end_date,2004-11-24
+c0093,4,specs,1,,weighting,none
+c0093,4,specs,1,,agg,simple
+c0093,5,agg,1,,att,1.2023145627585936
+c0093,5,agg,1,,se,0.33327985784992725
+c0093,5,agg,1,,pval,0.0086526746556394498
+c0093,5,agg,1,,ri_pval,0.33333333333333331
+c0093,5,agg,1,,jknife_se,0.50832229049585365
+c0093,5,agg,1,,jknife_pval,0.14171681956792453
+c0093,5,sub,1,0,att,1.9050400631304965
+c0093,5,sub,2,1,att,1.9085258484848466
+c0093,5,sub,3,2,att,2.2817512500000001
+c0093,5,sub,4,3,att,1.351268728981545
+c0093,5,sub,5,4,att,1.5353708712121201
+c0093,5,sub,6,5,att,-0.034126331168829793
+c0093,5,sub,7,6,att,1.00515857142857
+c0093,5,sub,8,7,att,-0.33447250000000039
+c0093,5,sub,1,0,se,0.37161347753936358
+c0093,5,sub,2,1,se,0.79122643560606254
+c0093,5,sub,3,2,se,0.42435375000000009
+c0093,5,sub,4,3,se,0.29118755673274488
+c0093,5,sub,5,4,se,0.23683462878788031
+c0093,5,sub,6,5,se,0.39799866883116941
+c0093,5,sub,7,6,se,NA
+c0093,5,sub,8,7,se,NA
+c0093,5,sub,1,0,pval,0.12264438742689741
+c0093,5,sub,2,1,pval,0.25019618596693854
+c0093,5,sub,3,2,pval,0.11705940313772346
+c0093,5,sub,4,3,pval,0.13512021876319943
+c0093,5,sub,5,4,pval,0.097432204578694587
+c0093,5,sub,6,5,pval,0.94554633146082112
+c0093,5,sub,7,6,pval,NA
+c0093,5,sub,8,7,pval,NA
+c0093,5,sub,1,0,ri_pval,0.16666666666666666
+c0093,5,sub,2,1,ri_pval,0.16666666666666666
+c0093,5,sub,3,2,ri_pval,0.16666666666666666
+c0093,5,sub,4,3,ri_pval,0.16666666666666666
+c0093,5,sub,5,4,ri_pval,0.16666666666666666
+c0093,5,sub,6,5,ri_pval,0.83333333333333337
+c0093,5,sub,7,6,ri_pval,0.66666666666666663
+c0093,5,sub,8,7,ri_pval,1
+c0093,5,sub,1,0,jknife_se,0.49935897286522962
+c0093,5,sub,2,1,jknife_se,1.5651678797207933
+c0093,5,sub,3,2,jknife_se,NA
+c0093,5,sub,4,3,jknife_se,NA
+c0093,5,sub,5,4,jknife_se,NA
+c0093,5,sub,6,5,jknife_se,NA
+c0093,5,sub,7,6,jknife_se,NA
+c0093,5,sub,8,7,jknife_se,NA
+c0093,5,sub,1,0,jknife_pval,0.062352244589231449
+c0093,5,sub,2,1,jknife_pval,0.34699128537592028
+c0093,5,sub,3,2,jknife_pval,NA
+c0093,5,sub,4,3,jknife_pval,NA
+c0093,5,sub,5,4,jknife_pval,NA
+c0093,5,sub,6,5,jknife_pval,NA
+c0093,5,sub,7,6,jknife_pval,NA
+c0093,5,sub,8,7,jknife_pval,NA
+c0093,5,sub,1,0,weights,NA
+c0093,5,sub,2,1,weights,NA
+c0093,5,sub,3,2,weights,NA
+c0093,5,sub,4,3,weights,NA
+c0093,5,sub,5,4,weights,NA
+c0093,5,sub,6,5,weights,NA
+c0093,5,sub,7,6,weights,NA
+c0093,5,sub,8,7,weights,NA
+c0093,5,att_rt,1,B.C. 2002-05-29,att,2.27665354066986
+c0093,5,att_rt,2,B.C. 2002-11-27,att,2.6997522840909092
+c0093,5,att_rt,3,B.C. 2003-05-28,att,1.8573974999999998
+c0093,5,att_rt,4,B.C. 2003-11-26,att,1.0600811722488002
+c0093,5,att_rt,5,B.C. 2004-05-26,att,1.2985362424242399
+c0093,5,att_rt,6,B.C. 2004-11-24,att,0.36387233766233962
+c0093,5,att_rt,7,s6 2001-05-30,att,1.5334265855911329
+c0093,5,att_rt,8,s6 2001-11-28,att,1.1172994128787841
+c0093,5,att_rt,9,s6 2002-05-29,att,2.706105
+c0093,5,att_rt,10,s6 2002-11-27,att,1.6424562857142899
+c0093,5,att_rt,11,s6 2003-05-28,att,1.7722055000000005
+c0093,5,att_rt,12,s6 2003-11-26,att,-0.4321249999999992
+c0093,5,att_rt,13,s6 2004-05-26,att,1.00515857142857
+c0093,5,att_rt,14,s6 2004-11-24,att,-0.33447250000000039
+c0093,5,att_rt,1,B.C. 2002-05-29,se,NA
+c0093,5,att_rt,2,B.C. 2002-11-27,se,NA
+c0093,5,att_rt,3,B.C. 2003-05-28,se,NA
+c0093,5,att_rt,4,B.C. 2003-11-26,se,NA
+c0093,5,att_rt,5,B.C. 2004-05-26,se,NA
+c0093,5,att_rt,6,B.C. 2004-11-24,se,NA
+c0093,5,att_rt,7,s6 2001-05-30,se,NA
+c0093,5,att_rt,8,s6 2001-11-28,se,NA
+c0093,5,att_rt,9,s6 2002-05-29,se,NA
+c0093,5,att_rt,10,s6 2002-11-27,se,NA
+c0093,5,att_rt,11,s6 2003-05-28,se,NA
+c0093,5,att_rt,12,s6 2003-11-26,se,NA
+c0093,5,att_rt,13,s6 2004-05-26,se,NA
+c0093,5,att_rt,14,s6 2004-11-24,se,NA
+c0093,5,att_rt,1,B.C. 2002-05-29,pval,NA
+c0093,5,att_rt,2,B.C. 2002-11-27,pval,NA
+c0093,5,att_rt,3,B.C. 2003-05-28,pval,NA
+c0093,5,att_rt,4,B.C. 2003-11-26,pval,NA
+c0093,5,att_rt,5,B.C. 2004-05-26,pval,NA
+c0093,5,att_rt,6,B.C. 2004-11-24,pval,NA
+c0093,5,att_rt,7,s6 2001-05-30,pval,NA
+c0093,5,att_rt,8,s6 2001-11-28,pval,NA
+c0093,5,att_rt,9,s6 2002-05-29,pval,NA
+c0093,5,att_rt,10,s6 2002-11-27,pval,NA
+c0093,5,att_rt,11,s6 2003-05-28,pval,NA
+c0093,5,att_rt,12,s6 2003-11-26,pval,NA
+c0093,5,att_rt,13,s6 2004-05-26,pval,NA
+c0093,5,att_rt,14,s6 2004-11-24,pval,NA
+c0093,5,att_rt,1,B.C. 2002-05-29,n_t,NA
+c0093,5,att_rt,2,B.C. 2002-11-27,n_t,NA
+c0093,5,att_rt,3,B.C. 2003-05-28,n_t,NA
+c0093,5,att_rt,4,B.C. 2003-11-26,n_t,NA
+c0093,5,att_rt,5,B.C. 2004-05-26,n_t,NA
+c0093,5,att_rt,6,B.C. 2004-11-24,n_t,NA
+c0093,5,att_rt,7,s6 2001-05-30,n_t,NA
+c0093,5,att_rt,8,s6 2001-11-28,n_t,NA
+c0093,5,att_rt,9,s6 2002-05-29,n_t,NA
+c0093,5,att_rt,10,s6 2002-11-27,n_t,NA
+c0093,5,att_rt,11,s6 2003-05-28,n_t,NA
+c0093,5,att_rt,12,s6 2003-11-26,n_t,NA
+c0093,5,att_rt,13,s6 2004-05-26,n_t,NA
+c0093,5,att_rt,14,s6 2004-11-24,n_t,NA
+c0093,5,att_rt,1,B.C. 2002-05-29,n_controls,1
+c0093,5,att_rt,2,B.C. 2002-11-27,n_controls,1
+c0093,5,att_rt,3,B.C. 2003-05-28,n_controls,1
+c0093,5,att_rt,4,B.C. 2003-11-26,n_controls,1
+c0093,5,att_rt,5,B.C. 2004-05-26,n_controls,1
+c0093,5,att_rt,6,B.C. 2004-11-24,n_controls,1
+c0093,5,att_rt,7,s6 2001-05-30,n_controls,2
+c0093,5,att_rt,8,s6 2001-11-28,n_controls,2
+c0093,5,att_rt,9,s6 2002-05-29,n_controls,1
+c0093,5,att_rt,10,s6 2002-11-27,n_controls,1
+c0093,5,att_rt,11,s6 2003-05-28,n_controls,1
+c0093,5,att_rt,12,s6 2003-11-26,n_controls,1
+c0093,5,att_rt,13,s6 2004-05-26,n_controls,1
+c0093,5,att_rt,14,s6 2004-11-24,n_controls,1
+c0093,5,att_rt,1,B.C. 2002-05-29,event_time,0
+c0093,5,att_rt,2,B.C. 2002-11-27,event_time,1
+c0093,5,att_rt,3,B.C. 2003-05-28,event_time,2
+c0093,5,att_rt,4,B.C. 2003-11-26,event_time,3
+c0093,5,att_rt,5,B.C. 2004-05-26,event_time,4
+c0093,5,att_rt,6,B.C. 2004-11-24,event_time,5
+c0093,5,att_rt,7,s6 2001-05-30,event_time,0
+c0093,5,att_rt,8,s6 2001-11-28,event_time,1
+c0093,5,att_rt,9,s6 2002-05-29,event_time,2
+c0093,5,att_rt,10,s6 2002-11-27,event_time,3
+c0093,5,att_rt,11,s6 2003-05-28,event_time,4
+c0093,5,att_rt,12,s6 2003-11-26,event_time,5
+c0093,5,att_rt,13,s6 2004-05-26,event_time,6
+c0093,5,att_rt,14,s6 2004-11-24,event_time,7
+c0093,5,specs,1,,adoption,staggered
+c0093,5,specs,1,,implementation,blended
+c0093,5,specs,1,,nperm,5
+c0093,5,specs,1,,start_date,1999-12-01
+c0093,5,specs,1,,end_date,2004-11-24
+c0093,5,specs,1,,weighting,none
+c0093,5,specs,1,,agg,time
+c0095,1,agg,1,,att,-0.40924138818742994
+c0095,1,agg,1,,se,0.22679275575196445
+c0095,1,agg,1,,pval,0.32215861441259552
+c0095,1,agg,1,,ri_pval,NA
+c0095,1,agg,1,,jknife_se,0.52709017966259375
+c0095,1,agg,1,,jknife_pval,0.47261438206717643
+c0095,1,sub,1,2001,att,-0.63603414393939439
+c0095,1,sub,2,2002,att,-0.18244863243546552
+c0095,1,sub,1,2001,se,NA
+c0095,1,sub,2,2002,se,0.36380228262683606
+c0095,1,sub,1,2001,pval,NA
+c0095,1,sub,2,2002,pval,0.66577531338086615
+c0095,1,sub,1,2001,ri_pval,NA
+c0095,1,sub,2,2002,ri_pval,NA
+c0095,1,sub,1,2001,jknife_se,NA
+c0095,1,sub,2,2002,jknife_se,0.62637419421568397
+c0095,1,sub,1,2001,jknife_pval,NA
+c0095,1,sub,2,2002,jknife_pval,0.78253586664501007
+c0095,1,sub,1,2001,weights,NA
+c0095,1,sub,2,2002,weights,NA
+c0095,1,att_rt,1,16 2002-01-01,att,-0.036611231060605959
+c0095,1,att_rt,2,38 2002-01-01,att,0.36196960227272801
+c0095,1,att_rt,3,s3 2001-01-01,att,-0.63603414393939439
+c0095,1,att_rt,4,s3 2002-01-01,att,-0.87270426851851868
+c0095,1,att_rt,1,16 2002-01-01,se,NA
+c0095,1,att_rt,2,38 2002-01-01,se,NA
+c0095,1,att_rt,3,s3 2001-01-01,se,NA
+c0095,1,att_rt,4,s3 2002-01-01,se,NA
+c0095,1,att_rt,1,16 2002-01-01,pval,NA
+c0095,1,att_rt,2,38 2002-01-01,pval,NA
+c0095,1,att_rt,3,s3 2001-01-01,pval,NA
+c0095,1,att_rt,4,s3 2002-01-01,pval,NA
+c0095,1,att_rt,1,16 2002-01-01,n_t,6
+c0095,1,att_rt,2,38 2002-01-01,n_t,8
+c0095,1,att_rt,3,s3 2001-01-01,n_t,8
+c0095,1,att_rt,4,s3 2002-01-01,n_t,12
+c0095,1,att_rt,1,16 2002-01-01,n_controls,2
+c0095,1,att_rt,2,38 2002-01-01,n_controls,2
+c0095,1,att_rt,3,s3 2001-01-01,n_controls,2
+c0095,1,att_rt,4,s3 2002-01-01,n_controls,3
+c0095,1,att_rt,1,16 2002-01-01,event_time,0
+c0095,1,att_rt,2,38 2002-01-01,event_time,0
+c0095,1,att_rt,3,s3 2001-01-01,event_time,0
+c0095,1,att_rt,4,s3 2002-01-01,event_time,1
+c0095,1,specs,1,,adoption,staggered
+c0095,1,specs,1,,implementation,blended
+c0095,1,specs,1,,nperm,NA
+c0095,1,specs,1,,start_date,2000
+c0095,1,specs,1,,end_date,2002
+c0095,1,specs,1,,weighting,none
+c0095,1,specs,1,,agg,calendar
+c0095,2,agg,1,,att,-0.35124015093644723
+c0095,2,agg,1,,se,0.51391933654250821
+c0095,2,agg,1,,pval,0.61832439555161556
+c0095,2,agg,1,,ri_pval,NA
+c0095,2,agg,1,,jknife_se,0.56403652424350825
+c0095,2,agg,1,,jknife_pval,0.56076222173853663
+c0095,2,sub,1,2001,att,-0.86515948747895544
+c0095,2,sub,2,2002,att,0.16267918560606104
+c0095,2,sub,1,2001,se,0.0075447810395632975
+c0095,2,sub,2,2002,se,0.199290416666667
+c0095,2,sub,1,2001,pval,0.0055516180571708084
+c0095,2,sub,2,2002,pval,0.564172344292872
+c0095,2,sub,1,2001,ri_pval,NA
+c0095,2,sub,2,2002,ri_pval,NA
+c0095,2,sub,1,2001,jknife_se,NA
+c0095,2,sub,2,2002,jknife_se,0.67584487857598363
+c0095,2,sub,1,2001,jknife_pval,NA
+c0095,2,sub,2,2002,jknife_pval,0.81934218422801963
+c0095,2,sub,1,2001,weights,NA
+c0095,2,sub,2,2002,weights,NA
+c0095,2,att_rt,1,16 2002-01-01,att,-0.036611231060605959
+c0095,2,att_rt,2,38 2002-01-01,att,0.36196960227272801
+c0095,2,att_rt,3,s3 2001-01-01,att,-0.85761470643939208
+c0095,2,att_rt,4,s3 2002-01-01,att,-0.87270426851851868
+c0095,2,att_rt,1,16 2002-01-01,se,0.59288672159602862
+c0095,2,att_rt,2,38 2002-01-01,se,0.59288672159602862
+c0095,2,att_rt,3,s3 2001-01-01,se,0.18550675325259672
+c0095,2,att_rt,4,s3 2002-01-01,se,0.1907647536397859
+c0095,2,att_rt,1,16 2002-01-01,pval,0.9607380713264434
+c0095,2,att_rt,2,38 2002-01-01,pval,0.65105635238109782
+c0095,2,att_rt,3,s3 2001-01-01,pval,0.019053001488219357
+c0095,2,att_rt,4,s3 2002-01-01,pval,0.044608832986886837
+c0095,2,att_rt,1,16 2002-01-01,n_t,6
+c0095,2,att_rt,2,38 2002-01-01,n_t,8
+c0095,2,att_rt,3,s3 2001-01-01,n_t,8
+c0095,2,att_rt,4,s3 2002-01-01,n_t,12
+c0095,2,att_rt,1,16 2002-01-01,n_controls,2
+c0095,2,att_rt,2,38 2002-01-01,n_controls,2
+c0095,2,att_rt,3,s3 2001-01-01,n_controls,4
+c0095,2,att_rt,4,s3 2002-01-01,n_controls,3
+c0095,2,att_rt,1,16 2002-01-01,event_time,0
+c0095,2,att_rt,2,38 2002-01-01,event_time,0
+c0095,2,att_rt,3,s3 2001-01-01,event_time,0
+c0095,2,att_rt,4,s3 2002-01-01,event_time,1
+c0095,2,specs,1,,adoption,staggered
+c0095,2,specs,1,,implementation,blended
+c0095,2,specs,1,,nperm,NA
+c0095,2,specs,1,,start_date,2000
+c0095,2,specs,1,,end_date,2002
+c0095,2,specs,1,,weighting,none
+c0095,2,specs,1,,agg,cohort
+c0095,3,agg,1,,att,-0.35949481755987162
+c0095,3,agg,1,,se,0.20321981552252305
+c0095,3,agg,1,,pval,0.32754623779620318
+c0095,3,agg,1,,ri_pval,NA
+c0095,3,agg,1,,jknife_se,0.36175611708511574
+c0095,3,agg,1,,jknife_pval,0.36597244798123768
+c0095,3,sub,1,0,att,-0.15627500203734856
+c0095,3,sub,2,1,att,-0.56271463308239467
+c0095,3,sub,1,0,se,0.34541884307260751
+c0095,3,sub,2,1,se,NA
+c0095,3,sub,1,0,pval,0.69530160271156616
+c0095,3,sub,2,1,pval,NA
+c0095,3,sub,1,0,ri_pval,NA
+c0095,3,sub,2,1,ri_pval,NA
+c0095,3,sub,1,0,jknife_se,0.54869872367269357
+c0095,3,sub,2,1,jknife_se,NA
+c0095,3,sub,1,0,jknife_pval,0.78720928145139946
+c0095,3,sub,2,1,jknife_pval,NA
+c0095,3,sub,1,0,weights,NA
+c0095,3,sub,2,1,weights,NA
+c0095,3,att_rt,1,16 2002-01-01,att,-0.67431772461996098
+c0095,3,att_rt,2,38 2002-01-01,att,0.49855734272113206
+c0095,3,att_rt,3,s3 2001-01-01,att,-0.29306462421321677
+c0095,3,att_rt,4,s3 2002-01-01,att,-0.56271463308239467
+c0095,3,att_rt,1,16 2002-01-01,se,NA
+c0095,3,att_rt,2,38 2002-01-01,se,NA
+c0095,3,att_rt,3,s3 2001-01-01,se,NA
+c0095,3,att_rt,4,s3 2002-01-01,se,NA
+c0095,3,att_rt,1,16 2002-01-01,pval,NA
+c0095,3,att_rt,2,38 2002-01-01,pval,NA
+c0095,3,att_rt,3,s3 2001-01-01,pval,NA
+c0095,3,att_rt,4,s3 2002-01-01,pval,NA
+c0095,3,att_rt,1,16 2002-01-01,n_t,6
+c0095,3,att_rt,2,38 2002-01-01,n_t,8
+c0095,3,att_rt,3,s3 2001-01-01,n_t,8
+c0095,3,att_rt,4,s3 2002-01-01,n_t,12
+c0095,3,att_rt,1,16 2002-01-01,n_controls,2
+c0095,3,att_rt,2,38 2002-01-01,n_controls,2
+c0095,3,att_rt,3,s3 2001-01-01,n_controls,4
+c0095,3,att_rt,4,s3 2002-01-01,n_controls,3
+c0095,3,att_rt,1,16 2002-01-01,event_time,0
+c0095,3,att_rt,2,38 2002-01-01,event_time,0
+c0095,3,att_rt,3,s3 2001-01-01,event_time,0
+c0095,3,att_rt,4,s3 2002-01-01,event_time,1
+c0095,3,specs,1,,adoption,staggered
+c0095,3,specs,1,,implementation,blended
+c0095,3,specs,1,,nperm,NA
+c0095,3,specs,1,,start_date,2000
+c0095,3,specs,1,,end_date,2002
+c0095,3,specs,1,,weighting,none
+c0095,3,specs,1,,agg,time
+c0095,4,agg,1,Pooled,att,-0.28788574253670346
+c0095,4,agg,2,A,att,-0.087880190949414461
+c0095,4,agg,3,B,att,-0.42788962864780572
+c0095,4,agg,1,Pooled,se,0.11646787913132886
+c0095,4,agg,2,A,se,0.41467395680075775
+c0095,4,agg,3,B,se,0.095335674909204179
+c0095,4,agg,1,Pooled,pval,0.2447380799487365
+c0095,4,agg,2,A,pval,0.86705079423461828
+c0095,4,agg,3,B,pval,0.13956209144642778
+c0095,4,agg,1,Pooled,ri_pval,NA
+c0095,4,agg,2,A,ri_pval,NA
+c0095,4,agg,3,B,ri_pval,NA
+c0095,4,agg,1,Pooled,jknife_se,0.36763310746921241
+c0095,4,agg,2,A,jknife_se,0.89591335108873149
+c0095,4,agg,3,B,jknife_se,NA
+c0095,4,agg,1,Pooled,jknife_pval,0.46902932005292963
+c0095,4,agg,2,A,jknife_pval,0.92567169422175088
+c0095,4,agg,3,B,jknife_pval,NA
+c0095,4,agg,1,Pooled,policy_weight,NA
+c0095,4,agg,2,A,policy_weight,0.41176470588235292
+c0095,4,agg,3,B,policy_weight,0.58823529411764708
+c0095,4,sub,1,A: 2002,att,-0.087880190949414461
+c0095,4,sub,2,B: 2001,att,-0.29306462421321677
+c0095,4,sub,3,B: 2002,att,-0.56271463308239467
+c0095,4,sub,1,A: 2002,se,0.41467395680075775
+c0095,4,sub,2,B: 2001,se,0.1633397123244178
+c0095,4,sub,3,B: 2002,se,0.097687063689530229
+c0095,4,sub,1,A: 2002,pval,0.86705079423461828
+c0095,4,sub,2,B: 2001,pval,0.17066818424892036
+c0095,4,sub,3,B: 2002,pval,0.028839499672782681
+c0095,4,sub,1,A: 2002,ri_pval,NA
+c0095,4,sub,2,B: 2001,ri_pval,NA
+c0095,4,sub,3,B: 2002,ri_pval,NA
+c0095,4,sub,1,A: 2002,jknife_se,0.89591335108873149
+c0095,4,sub,2,B: 2001,jknife_se,NA
+c0095,4,sub,3,B: 2002,jknife_se,NA
+c0095,4,sub,1,A: 2002,jknife_pval,0.92567169422175088
+c0095,4,sub,2,B: 2001,jknife_pval,NA
+c0095,4,sub,3,B: 2002,jknife_pval,NA
+c0095,4,sub,1,A: 2002,weights,NA
+c0095,4,sub,2,B: 2001,weights,NA
+c0095,4,sub,3,B: 2002,weights,NA
+c0095,4,att_rt,1,16 2002-01-01,att,-0.67431772461996098
+c0095,4,att_rt,2,38 2002-01-01,att,0.49855734272113206
+c0095,4,att_rt,3,s3 2001-01-01,att,-0.29306462421321677
+c0095,4,att_rt,4,s3 2002-01-01,att,-0.56271463308239467
+c0095,4,att_rt,1,16 2002-01-01,se,0.26238088602052456
+c0095,4,att_rt,2,38 2002-01-01,se,0.26238088602052456
+c0095,4,att_rt,3,s3 2001-01-01,se,0.1633397123244178
+c0095,4,att_rt,4,s3 2002-01-01,se,0.097687063689530229
+c0095,4,att_rt,1,16 2002-01-01,pval,0.23623662610441615
+c0095,4,att_rt,2,38 2002-01-01,pval,0.30841051440097306
+c0095,4,att_rt,3,s3 2001-01-01,pval,0.17066818424892036
+c0095,4,att_rt,4,s3 2002-01-01,pval,0.028839499672782681
+c0095,4,att_rt,1,16 2002-01-01,n_t,6
+c0095,4,att_rt,2,38 2002-01-01,n_t,8
+c0095,4,att_rt,3,s3 2001-01-01,n_t,8
+c0095,4,att_rt,4,s3 2002-01-01,n_t,12
+c0095,4,att_rt,1,16 2002-01-01,n_controls,2
+c0095,4,att_rt,2,38 2002-01-01,n_controls,2
+c0095,4,att_rt,3,s3 2001-01-01,n_controls,4
+c0095,4,att_rt,4,s3 2002-01-01,n_controls,3
+c0095,4,att_rt,1,16 2002-01-01,event_time,0
+c0095,4,att_rt,2,38 2002-01-01,event_time,0
+c0095,4,att_rt,3,s3 2001-01-01,event_time,0
+c0095,4,att_rt,4,s3 2002-01-01,event_time,1
+c0095,4,specs,1,,adoption,staggered
+c0095,4,specs,1,,implementation,blended
+c0095,4,specs,1,,nperm,NA
+c0095,4,specs,1,,start_date,2000
+c0095,4,specs,1,,end_date,2002
+c0095,4,specs,1,,weighting,none
+c0095,4,specs,1,,agg,policy_calendar
+c0095,5,agg,1,A,att,-0.087880190949414461
+c0095,5,agg,2,B,att,-0.30903707621155807
+c0095,5,agg,1,A,se,0.8293479136015155
+c0095,5,agg,2,B,se,0.35875424139640921
+c0095,5,agg,1,A,pval,0.932792650081126
+c0095,5,agg,2,B,pval,0.54730915892502829
+c0095,5,agg,1,A,ri_pval,NA
+c0095,5,agg,2,B,ri_pval,NA
+c0095,5,agg,1,A,jknife_se,0.89591335108873149
+c0095,5,agg,2,B,jknife_se,NA
+c0095,5,agg,1,A,jknife_pval,0.92567169422175088
+c0095,5,agg,2,B,jknife_pval,NA
+c0095,5,sub,1,A: 2002,att,-0.087880190949414461
+c0095,5,sub,2,B: 2001,att,-0.055359519340721475
+c0095,5,sub,3,B: 2002,att,-0.56271463308239467
+c0095,5,sub,1,A: 2002,se,0.8293479136015155
+c0095,5,sub,2,B: 2001,se,NA
+c0095,5,sub,3,B: 2002,se,NA
+c0095,5,sub,1,A: 2002,pval,0.932792650081126
+c0095,5,sub,2,B: 2001,pval,NA
+c0095,5,sub,3,B: 2002,pval,NA
+c0095,5,sub,1,A: 2002,ri_pval,NA
+c0095,5,sub,2,B: 2001,ri_pval,NA
+c0095,5,sub,3,B: 2002,ri_pval,NA
+c0095,5,sub,1,A: 2002,jknife_se,0.89591335108873149
+c0095,5,sub,2,B: 2001,jknife_se,NA
+c0095,5,sub,3,B: 2002,jknife_se,NA
+c0095,5,sub,1,A: 2002,jknife_pval,0.92567169422175088
+c0095,5,sub,2,B: 2001,jknife_pval,NA
+c0095,5,sub,3,B: 2002,jknife_pval,NA
+c0095,5,sub,1,A: 2002,weights,NA
+c0095,5,sub,2,B: 2001,weights,NA
+c0095,5,sub,3,B: 2002,weights,NA
+c0095,5,att_rt,1,16 2002-01-01,att,-0.67431772461996098
+c0095,5,att_rt,2,38 2002-01-01,att,0.49855734272113206
+c0095,5,att_rt,3,s3 2001-01-01,att,-0.055359519340721475
+c0095,5,att_rt,4,s3 2002-01-01,att,-0.56271463308239467
+c0095,5,att_rt,1,16 2002-01-01,se,NA
+c0095,5,att_rt,2,38 2002-01-01,se,NA
+c0095,5,att_rt,3,s3 2001-01-01,se,NA
+c0095,5,att_rt,4,s3 2002-01-01,se,NA
+c0095,5,att_rt,1,16 2002-01-01,pval,NA
+c0095,5,att_rt,2,38 2002-01-01,pval,NA
+c0095,5,att_rt,3,s3 2001-01-01,pval,NA
+c0095,5,att_rt,4,s3 2002-01-01,pval,NA
+c0095,5,att_rt,1,16 2002-01-01,n_t,6
+c0095,5,att_rt,2,38 2002-01-01,n_t,8
+c0095,5,att_rt,3,s3 2001-01-01,n_t,8
+c0095,5,att_rt,4,s3 2002-01-01,n_t,12
+c0095,5,att_rt,1,16 2002-01-01,n_controls,2
+c0095,5,att_rt,2,38 2002-01-01,n_controls,2
+c0095,5,att_rt,3,s3 2001-01-01,n_controls,2
+c0095,5,att_rt,4,s3 2002-01-01,n_controls,3
+c0095,5,att_rt,1,16 2002-01-01,event_time,0
+c0095,5,att_rt,2,38 2002-01-01,event_time,0
+c0095,5,att_rt,3,s3 2001-01-01,event_time,0
+c0095,5,att_rt,4,s3 2002-01-01,event_time,1
+c0095,5,specs,1,,adoption,staggered
+c0095,5,specs,1,,implementation,blended
+c0095,5,specs,1,,nperm,NA
+c0095,5,specs,1,,start_date,2000
+c0095,5,specs,1,,end_date,2002
+c0095,5,specs,1,,weighting,none
+c0095,5,specs,1,,agg,policy_calendar
+c0097,2,agg,1,Pooled,att,-0.20365222215556136
+c0097,2,agg,2,A,att,-0.20365222215556136
+c0097,2,agg,1,Pooled,se,0.17400650654156269
+c0097,2,agg,2,A,se,0.17400650654156269
+c0097,2,agg,1,Pooled,pval,0.26011085640504622
+c0097,2,agg,2,A,pval,0.26011085640504622
+c0097,2,agg,1,Pooled,ri_pval,1
+c0097,2,agg,2,A,ri_pval,1
+c0097,2,agg,1,Pooled,jknife_se,NA
+c0097,2,agg,2,A,jknife_se,NA
+c0097,2,agg,1,Pooled,jknife_pval,NA
+c0097,2,agg,2,A,jknife_pval,NA
+c0097,2,agg,1,Pooled,policy_weight,NA
+c0097,2,agg,2,A,policy_weight,1
+c0097,2,specs,1,,adoption,common
+c0097,2,specs,1,,implementation,region
+c0097,2,specs,1,,nperm,1
+c0097,2,specs,1,,start_date,15jan2000
+c0097,2,specs,1,,end_date,15sep2005
+c0097,2,specs,1,,weighting,diff
+c0097,2,specs,1,,agg,policy
+c0097,4,agg,1,A,att,-0.20365222215556136
+c0097,4,agg,1,A,se,0.1155770642805284
+c0097,4,agg,1,A,pval,0.098421627550118837
+c0097,4,agg,1,A,ri_pval,1
+c0097,4,agg,1,A,jknife_se,NA
+c0097,4,agg,1,A,jknife_pval,NA
+c0097,4,specs,1,,adoption,common
+c0097,4,specs,1,,implementation,region
+c0097,4,specs,1,,nperm,1
+c0097,4,specs,1,,start_date,15jan2000
+c0097,4,specs,1,,end_date,15sep2005
+c0097,4,specs,1,,weighting,diff
+c0097,4,specs,1,,agg,policy
+c0123,1,agg,1,Pooled,att,0.12642605467769791
+c0123,1,agg,2,A,att,0.025704797312274527
+c0123,1,agg,3,B,att,0.17678668336040959
+c0123,1,agg,1,Pooled,se,0.067147504910282249
+c0123,1,agg,2,A,se,0.22058829555512385
+c0123,1,agg,3,B,se,0.18030303374455683
+c0123,1,agg,1,Pooled,pval,0.31081888871230368
+c0123,1,agg,2,A,pval,0.9082453216884725
+c0123,1,agg,3,B,pval,0.33443117429098146
+c0123,1,agg,1,Pooled,ri_pval,0.58897733279992193
+c0123,1,agg,2,A,ri_pval,0.87752527952412795
+c0123,1,agg,3,B,ri_pval,0.47877481970082114
+c0123,1,agg,1,Pooled,jknife_se,0.20502023523933349
+c0123,1,agg,2,A,jknife_se,NA
+c0123,1,agg,3,B,jknife_se,0.28652075212569944
+c0123,1,agg,1,Pooled,jknife_pval,0.5644558360335955
+c0123,1,agg,2,A,jknife_pval,NA
+c0123,1,agg,3,B,jknife_pval,0.56423637592988385
+c0123,1,agg,1,Pooled,policy_weight,NA
+c0123,1,agg,2,A,policy_weight,0.33333333333333331
+c0123,1,agg,3,B,policy_weight,0.66666666666666663
+c0123,1,specs,1,,adoption,common
+c0123,1,specs,1,,implementation,blended
+c0123,1,specs,1,,nperm,59
+c0123,1,specs,1,,start_date,01/31/2000
+c0123,1,specs,1,,end_date,01/31/2004
+c0123,1,specs,1,,weighting,att
+c0123,1,specs,1,,agg,policy
+c0123,3,agg,1,,att,0.13648239726789024
+c0123,3,agg,1,,se,0.20359310833490804
+c0123,3,agg,1,,pval,0.50657343596309468
+c0123,3,agg,1,,ri_pval,0.69999999999999996
+c0123,3,agg,1,,jknife_se,0.20971612632901479
+c0123,3,agg,1,,jknife_pval,0.54389626073915243
+c0123,3,specs,1,,adoption,common
+c0123,3,specs,1,,implementation,blended
+c0123,3,specs,1,,nperm,19
+c0123,3,specs,1,,start_date,01/31/2000
+c0123,3,specs,1,,end_date,01/31/2004
+c0123,3,specs,1,,weighting,att
+c0123,3,specs,1,,agg,none
+c0123,4,agg,1,,att,0.13648239726789024
+c0123,4,agg,1,,se,0.14102492762786434
+c0123,4,agg,1,,pval,0.33911333228765494
+c0123,4,agg,1,,ri_pval,0.69999999999999996
+c0123,4,agg,1,,jknife_se,0.20971612632901479
+c0123,4,agg,1,,jknife_pval,0.54389626073915243
+c0123,4,specs,1,,adoption,common
+c0123,4,specs,1,,implementation,blended
+c0123,4,specs,1,,nperm,19
+c0123,4,specs,1,,start_date,01/31/2000
+c0123,4,specs,1,,end_date,01/31/2004
+c0123,4,specs,1,,weighting,diff
+c0123,4,specs,1,,agg,none
+c0123,5,agg,1,Pooled,att,0.025183493360454948
+c0123,5,agg,2,A,att,-0.037409314786351532
+c0123,5,agg,3,B,att,0.049867981080322296
+c0123,5,agg,1,Pooled,se,0.025035845952226916
+c0123,5,agg,2,A,se,0.26613277318731149
+c0123,5,agg,3,B,se,0.21889098722126885
+c0123,5,agg,1,Pooled,pval,0.4981283109280974
+c0123,5,agg,2,A,pval,0.88943634154705764
+c0123,5,agg,3,B,pval,0.82128132269056597
+c0123,5,agg,1,Pooled,ri_pval,0.90000000000000002
+c0123,5,agg,2,A,ri_pval,0.93333333333333335
+c0123,5,agg,3,B,ri_pval,0.90000000000000002
+c0123,5,agg,1,Pooled,jknife_se,0.39397400307650182
+c0123,5,agg,2,A,jknife_se,NA
+c0123,5,agg,3,B,jknife_se,0.4105140173693409
+c0123,5,agg,1,Pooled,jknife_pval,0.95150939974470772
+c0123,5,agg,2,A,jknife_pval,NA
+c0123,5,agg,3,B,jknife_pval,0.90804432345233543
+c0123,5,agg,1,Pooled,policy_weight,NA
+c0123,5,agg,2,A,policy_weight,0.28282828282828282
+c0123,5,agg,3,B,policy_weight,0.71717171717171713
+c0123,5,specs,1,,adoption,common
+c0123,5,specs,1,,implementation,blended
+c0123,5,specs,1,,nperm,59
+c0123,5,specs,1,,start_date,01/31/2000
+c0123,5,specs,1,,end_date,01/31/2004
+c0123,5,specs,1,,weighting,none
+c0123,5,specs,1,,agg,policy
+c0135,2,agg,1,,att,-1.5737620200978084
+c0135,2,agg,1,,se,0.88648065036114088
+c0135,2,agg,1,,pval,0.094871879554830216
+c0135,2,agg,1,,ri_pval,0.25
+c0135,2,agg,1,,jknife_se,NA
+c0135,2,agg,1,,jknife_pval,NA
+c0135,2,specs,1,,adoption,common
+c0135,2,specs,1,,implementation,region
+c0135,2,specs,1,,nperm,3
+c0135,2,specs,1,,start_date,2000
+c0135,2,specs,1,,end_date,2006
+c0135,2,specs,1,,weighting,none
+c0135,2,specs,1,,agg,none
+c0138,1,agg,1,A,att,-0.35232746159814854
+c0138,1,agg,1,A,se,0.27284521216003627
+c0138,1,agg,1,A,pval,0.23760003837486038
+c0138,1,agg,1,A,ri_pval,0.80000000000000004
+c0138,1,agg,1,A,jknife_se,NA
+c0138,1,agg,1,A,jknife_pval,NA
+c0138,1,specs,1,,adoption,common
+c0138,1,specs,1,,implementation,blended
+c0138,1,specs,1,,nperm,4
+c0138,1,specs,1,,start_date,2000
+c0138,1,specs,1,,end_date,2004
+c0138,1,specs,1,,weighting,both
+c0138,1,specs,1,,agg,policy
+c0138,2,agg,1,,att,-0.44524006400055366
+c0138,2,agg,1,,se,0.36600691064944624
+c0138,2,agg,1,,pval,0.27808919898849099
+c0138,2,agg,1,,ri_pval,0.63378627240172958
+c0138,2,agg,1,,jknife_se,NA
+c0138,2,agg,1,,jknife_pval,NA
+c0138,2,specs,1,,adoption,common
+c0138,2,specs,1,,implementation,region
+c0138,2,specs,1,,nperm,3
+c0138,2,specs,1,,start_date,2000
+c0138,2,specs,1,,end_date,2004
+c0138,2,specs,1,,weighting,none
+c0138,2,specs,1,,agg,none
+c0138,3,agg,1,Pooled,att,-0.34002171298921818
+c0138,3,agg,2,A,att,-0.34002171298921818
+c0138,3,agg,1,Pooled,se,NA
+c0138,3,agg,2,A,se,NA
+c0138,3,agg,1,Pooled,pval,NA
+c0138,3,agg,2,A,pval,NA
+c0138,3,agg,1,Pooled,ri_pval,1
+c0138,3,agg,2,A,ri_pval,1
+c0138,3,agg,1,Pooled,jknife_se,NA
+c0138,3,agg,2,A,jknife_se,NA
+c0138,3,agg,1,Pooled,jknife_pval,NA
+c0138,3,agg,2,A,jknife_pval,NA
+c0138,3,agg,1,Pooled,policy_weight,NA
+c0138,3,agg,2,A,policy_weight,1
+c0138,3,specs,1,,adoption,common
+c0138,3,specs,1,,implementation,blended
+c0138,3,specs,1,,nperm,4
+c0138,3,specs,1,,start_date,2000
+c0138,3,specs,1,,end_date,2004
+c0138,3,specs,1,,weighting,both
+c0138,3,specs,1,,agg,policy
+c0138,5,agg,1,Pooled,att,-0.35232746159814854
+c0138,5,agg,2,A,att,-0.35232746159814854
+c0138,5,agg,1,Pooled,se,NA
+c0138,5,agg,2,A,se,NA
+c0138,5,agg,1,Pooled,pval,NA
+c0138,5,agg,2,A,pval,NA
+c0138,5,agg,1,Pooled,ri_pval,0.80000000000000004
+c0138,5,agg,2,A,ri_pval,0.80000000000000004
+c0138,5,agg,1,Pooled,jknife_se,NA
+c0138,5,agg,2,A,jknife_se,NA
+c0138,5,agg,1,Pooled,jknife_pval,NA
+c0138,5,agg,2,A,jknife_pval,NA
+c0138,5,agg,1,Pooled,policy_weight,NA
+c0138,5,agg,2,A,policy_weight,1
+c0138,5,specs,1,,adoption,common
+c0138,5,specs,1,,implementation,blended
+c0138,5,specs,1,,nperm,4
+c0138,5,specs,1,,start_date,2000
+c0138,5,specs,1,,end_date,2004
+c0138,5,specs,1,,weighting,att
+c0138,5,specs,1,,agg,policy
+c0163,1,agg,1,,att,0.18384123263385821
+c0163,1,agg,1,,se,0.22254039597447053
+c0163,1,agg,1,,pval,0.42630082493349508
+c0163,1,agg,1,,ri_pval,0.64165194130871495
+c0163,1,agg,1,,jknife_se,NA
+c0163,1,agg,1,,jknife_pval,NA
+c0163,1,specs,1,,adoption,common
+c0163,1,specs,1,,implementation,region
+c0163,1,specs,1,,nperm,6
+c0163,1,specs,1,,start_date,1999-12-01
+c0163,1,specs,1,,end_date,2001-12-01
+c0163,1,specs,1,,weighting,diff
+c0163,1,specs,1,,agg,none
+c0163,2,agg,1,B,att,0.21931397888943538
+c0163,2,agg,1,B,se,0.18493883073099757
+c0163,2,agg,1,B,pval,0.26603554267414126
+c0163,2,agg,1,B,ri_pval,0.56751707589098799
+c0163,2,agg,1,B,jknife_se,NA
+c0163,2,agg,1,B,jknife_pval,NA
+c0163,2,specs,1,,adoption,common
+c0163,2,specs,1,,implementation,region
+c0163,2,specs,1,,nperm,5
+c0163,2,specs,1,,start_date,1999-12-01
+c0163,2,specs,1,,end_date,2001-12-01
+c0163,2,specs,1,,weighting,diff
+c0163,2,specs,1,,agg,policy
+c0163,3,agg,1,,att,0.21469517656480266
+c0163,3,agg,1,,se,0.15447628961739074
+c0163,3,agg,1,,pval,0.19206701498269169
+c0163,3,agg,1,,ri_pval,0.42857142857142855
+c0163,3,agg,1,,jknife_se,NA
+c0163,3,agg,1,,jknife_pval,NA
+c0163,3,specs,1,,adoption,common
+c0163,3,specs,1,,implementation,region
+c0163,3,specs,1,,nperm,6
+c0163,3,specs,1,,start_date,1999-12-01
+c0163,3,specs,1,,end_date,2001-12-01
+c0163,3,specs,1,,weighting,none
+c0163,3,specs,1,,agg,none
+c0163,4,agg,1,B,att,0.17870856200765806
+c0163,4,agg,1,B,se,0.23958871865243234
+c0163,4,agg,1,B,pval,0.47475965927242214
+c0163,4,agg,1,B,ri_pval,0.70347802768657974
+c0163,4,agg,1,B,jknife_se,NA
+c0163,4,agg,1,B,jknife_pval,NA
+c0163,4,specs,1,,adoption,common
+c0163,4,specs,1,,implementation,region
+c0163,4,specs,1,,nperm,5
+c0163,4,specs,1,,start_date,1999-12-01
+c0163,4,specs,1,,end_date,2001-12-01
+c0163,4,specs,1,,weighting,none
+c0163,4,specs,1,,agg,policy
+c0163,5,agg,1,B,att,0.18384123263385821
+c0163,5,agg,1,B,se,0.22254039597447053
+c0163,5,agg,1,B,pval,0.42630082493349508
+c0163,5,agg,1,B,ri_pval,0.64165194130871495
+c0163,5,agg,1,B,jknife_se,NA
+c0163,5,agg,1,B,jknife_pval,NA
+c0163,5,specs,1,,adoption,common
+c0163,5,specs,1,,implementation,region
+c0163,5,specs,1,,nperm,6
+c0163,5,specs,1,,start_date,1999-12-01
+c0163,5,specs,1,,end_date,2001-12-01
+c0163,5,specs,1,,weighting,diff
+c0163,5,specs,1,,agg,policy
+c0170,1,agg,1,,att,-0.24265504232804114
+c0170,1,agg,1,,se,0.2611137502518559
+c0170,1,agg,1,,pval,0.45083554743703713
+c0170,1,agg,1,,ri_pval,NA
+c0170,1,agg,1,,jknife_se,0.43300637940215997
+c0170,1,agg,1,,jknife_pval,0.59938868159867398
+c0170,1,sub,1,2001,att,0.21449201587302014
+c0170,1,sub,2,2002,att,-0.25258823412698328
+c0170,1,sub,3,2003,att,-0.68986890873016027
+c0170,1,sub,1,2001,se,NA
+c0170,1,sub,2,2002,se,NA
+c0170,1,sub,3,2003,se,0.18560069359662215
+c0170,1,sub,1,2001,pval,NA
+c0170,1,sub,2,2002,pval,NA
+c0170,1,sub,3,2003,pval,0.065364430570379217
+c0170,1,sub,1,2001,ri_pval,NA
+c0170,1,sub,2,2002,ri_pval,NA
+c0170,1,sub,3,2003,ri_pval,NA
+c0170,1,sub,1,2001,jknife_se,NA
+c0170,1,sub,2,2002,jknife_se,NA
+c0170,1,sub,3,2003,jknife_se,0.62195558923261662
+c0170,1,sub,1,2001,jknife_pval,NA
+c0170,1,sub,2,2002,jknife_pval,NA
+c0170,1,sub,3,2003,jknife_pval,0.3178255360396362
+c0170,1,sub,1,2001,weights,NA
+c0170,1,sub,2,2002,weights,NA
+c0170,1,sub,3,2003,weights,NA
+c0170,1,att_rt,1,11 2001-01-01,att,0.21449201587302014
+c0170,1,att_rt,2,11 2002-01-01,att,-0.25258823412698328
+c0170,1,att_rt,3,11 2003-01-01,att,-0.80386255952381003
+c0170,1,att_rt,4,35 2003-01-01,att,-0.32693591666667077
+c0170,1,att_rt,5,s11 2003-01-01,att,-0.93880825000000012
+c0170,1,att_rt,1,11 2001-01-01,se,NA
+c0170,1,att_rt,2,11 2002-01-01,se,NA
+c0170,1,att_rt,3,11 2003-01-01,se,NA
+c0170,1,att_rt,4,35 2003-01-01,se,NA
+c0170,1,att_rt,5,s11 2003-01-01,se,NA
+c0170,1,att_rt,1,11 2001-01-01,pval,NA
+c0170,1,att_rt,2,11 2002-01-01,pval,NA
+c0170,1,att_rt,3,11 2003-01-01,pval,NA
+c0170,1,att_rt,4,35 2003-01-01,pval,NA
+c0170,1,att_rt,5,s11 2003-01-01,pval,NA
+c0170,1,att_rt,1,11 2001-01-01,n_t,12
+c0170,1,att_rt,2,11 2002-01-01,n_t,8
+c0170,1,att_rt,3,11 2003-01-01,n_t,8
+c0170,1,att_rt,4,35 2003-01-01,n_t,5
+c0170,1,att_rt,5,s11 2003-01-01,n_t,7
+c0170,1,att_rt,1,11 2001-01-01,n_controls,3
+c0170,1,att_rt,2,11 2002-01-01,n_controls,3
+c0170,1,att_rt,3,11 2003-01-01,n_controls,2
+c0170,1,att_rt,4,35 2003-01-01,n_controls,2
+c0170,1,att_rt,5,s11 2003-01-01,n_controls,2
+c0170,1,att_rt,1,11 2001-01-01,event_time,0
+c0170,1,att_rt,2,11 2002-01-01,event_time,1
+c0170,1,att_rt,3,11 2003-01-01,event_time,2
+c0170,1,att_rt,4,35 2003-01-01,event_time,0
+c0170,1,att_rt,5,s11 2003-01-01,event_time,1
+c0170,1,specs,1,,adoption,staggered
+c0170,1,specs,1,,implementation,region
+c0170,1,specs,1,,nperm,NA
+c0170,1,specs,1,,start_date,2000
+c0170,1,specs,1,,end_date,2003
+c0170,1,specs,1,,weighting,none
+c0170,1,specs,1,,agg,calendar
+c0170,2,agg,1,,att,-0.083710968635672373
+c0170,2,agg,1,,se,0.14141987065864434
+c0170,2,agg,1,,pval,0.61389755608918928
+c0170,2,agg,1,,ri_pval,NA
+c0170,2,agg,1,,jknife_se,0.21427637165573796
+c0170,2,agg,1,,jknife_pval,0.71213300622354758
+c0170,2,sub,1,2001,att,-0.35442578774638323
+c0170,2,sub,2,2002,att,-0.088020396748563545
+c0170,2,sub,3,2003,att,0.080441694075910619
+c0170,2,sub,1,2001,se,0.18518349475554957
+c0170,2,sub,2,2002,se,0.47575728669951689
+c0170,2,sub,3,2003,se,0.27963129484741089
+c0170,2,sub,1,2001,pval,0.19573939656637712
+c0170,2,sub,2,2002,pval,0.87028268832762001
+c0170,2,sub,3,2003,pval,0.80066828260019407
+c0170,2,sub,1,2001,ri_pval,NA
+c0170,2,sub,2,2002,ri_pval,NA
+c0170,2,sub,3,2003,ri_pval,NA
+c0170,2,sub,1,2001,jknife_se,NA
+c0170,2,sub,2,2002,jknife_se,NA
+c0170,2,sub,3,2003,jknife_se,0.33019275840969509
+c0170,2,sub,1,2001,jknife_pval,NA
+c0170,2,sub,2,2002,jknife_pval,NA
+c0170,2,sub,3,2003,jknife_pval,0.81720479740072305
+c0170,2,sub,1,2001,weights,0.29999999999999999
+c0170,2,sub,2,2002,weights,0.20000000000000001
+c0170,2,sub,3,2003,weights,0.5
+c0170,2,att_rt,1,11 2001-01-01,att,-0.35442578774638323
+c0170,2,att_rt,2,11 2002-01-01,att,-0.088020396748563545
+c0170,2,att_rt,3,11 2003-01-01,att,0.18490576736095532
+c0170,2,att_rt,4,35 2003-01-01,att,-0.63247874677943949
+c0170,2,att_rt,5,s11 2003-01-01,att,0.47028306807539533
+c0170,2,att_rt,1,11 2001-01-01,se,0.18518349475554957
+c0170,2,att_rt,2,11 2002-01-01,se,0.47575728669951689
+c0170,2,att_rt,3,11 2003-01-01,se,0.30132237960929453
+c0170,2,att_rt,4,35 2003-01-01,se,0.068972845400506175
+c0170,2,att_rt,5,s11 2003-01-01,se,0.10186446803493371
+c0170,2,att_rt,1,11 2001-01-01,pval,0.19573939656637712
+c0170,2,att_rt,2,11 2002-01-01,pval,0.87028268832762001
+c0170,2,att_rt,3,11 2003-01-01,pval,0.64960820790565599
+c0170,2,att_rt,4,35 2003-01-01,pval,0.06915117371961034
+c0170,2,att_rt,5,s11 2003-01-01,pval,0.13579565165031585
+c0170,2,att_rt,1,11 2001-01-01,n_t,12
+c0170,2,att_rt,2,11 2002-01-01,n_t,8
+c0170,2,att_rt,3,11 2003-01-01,n_t,8
+c0170,2,att_rt,4,35 2003-01-01,n_t,5
+c0170,2,att_rt,5,s11 2003-01-01,n_t,7
+c0170,2,att_rt,1,11 2001-01-01,n_controls,3
+c0170,2,att_rt,2,11 2002-01-01,n_controls,3
+c0170,2,att_rt,3,11 2003-01-01,n_controls,2
+c0170,2,att_rt,4,35 2003-01-01,n_controls,2
+c0170,2,att_rt,5,s11 2003-01-01,n_controls,2
+c0170,2,att_rt,1,11 2001-01-01,event_time,0
+c0170,2,att_rt,2,11 2002-01-01,event_time,1
+c0170,2,att_rt,3,11 2003-01-01,event_time,2
+c0170,2,att_rt,4,35 2003-01-01,event_time,0
+c0170,2,att_rt,5,s11 2003-01-01,event_time,1
+c0170,2,specs,1,,adoption,staggered
+c0170,2,specs,1,,implementation,region
+c0170,2,specs,1,,nperm,NA
+c0170,2,specs,1,,start_date,2000
+c0170,2,specs,1,,end_date,2003
+c0170,2,specs,1,,weighting,att
+c0170,2,specs,1,,agg,calendar
+c0170,3,agg,1,,att,-0.016404220413669748
+c0170,3,agg,1,,se,0.14301154021456186
+c0170,3,agg,1,,pval,0.91420582612874091
+c0170,3,agg,1,,ri_pval,NA
+c0170,3,agg,1,,jknife_se,0.15051445669156702
+c0170,3,agg,1,,jknife_pval,0.91745111546125035
+c0170,3,sub,1,2001;2001,att,-0.050920518955973104
+c0170,3,sub,2,2001;2002,att,-0.20674455882416565
+c0170,3,sub,3,2001;2003,att,0.18490576736095532
+c0170,3,sub,4,2002;2003,att,0.47028306807539533
+c0170,3,sub,5,2003;2003,att,-0.63247874677943949
+c0170,3,sub,1,2001;2001,se,0.30855259566639165
+c0170,3,sub,2,2001;2002,se,0.35173640717061871
+c0170,3,sub,3,2001;2003,se,0.30132237960929453
+c0170,3,sub,4,2002;2003,se,0.10186446803493371
+c0170,3,sub,5,2003;2003,se,0.068972845400506175
+c0170,3,sub,1,2001;2001,pval,0.8769245921517923
+c0170,3,sub,2,2001;2002,pval,0.59799199657235846
+c0170,3,sub,3,2001;2003,pval,0.64960820790565599
+c0170,3,sub,4,2002;2003,pval,0.13579565165031585
+c0170,3,sub,5,2003;2003,pval,0.06915117371961034
+c0170,3,sub,1,2001;2001,ri_pval,NA
+c0170,3,sub,2,2001;2002,ri_pval,NA
+c0170,3,sub,3,2001;2003,ri_pval,NA
+c0170,3,sub,4,2002;2003,ri_pval,NA
+c0170,3,sub,5,2003;2003,ri_pval,NA
+c0170,3,sub,1,2001;2001,jknife_se,NA
+c0170,3,sub,2,2001;2002,jknife_se,NA
+c0170,3,sub,3,2001;2003,jknife_se,NA
+c0170,3,sub,4,2002;2003,jknife_se,NA
+c0170,3,sub,5,2003;2003,jknife_se,NA
+c0170,3,sub,1,2001;2001,jknife_pval,NA
+c0170,3,sub,2,2001;2002,jknife_pval,NA
+c0170,3,sub,3,2001;2003,jknife_pval,NA
+c0170,3,sub,4,2002;2003,jknife_pval,NA
+c0170,3,sub,5,2003;2003,jknife_pval,NA
+c0170,3,sub,1,2001;2001,weights,0.29999999999999999
+c0170,3,sub,2,2001;2002,weights,0.20000000000000001
+c0170,3,sub,3,2001;2003,weights,0.20000000000000001
+c0170,3,sub,4,2002;2003,weights,0.17499999999999999
+c0170,3,sub,5,2003;2003,weights,0.125
+c0170,3,att_rt,1,11 2001-01-01,att,-0.050920518955973104
+c0170,3,att_rt,2,11 2002-01-01,att,-0.20674455882416565
+c0170,3,att_rt,3,11 2003-01-01,att,0.18490576736095532
+c0170,3,att_rt,4,35 2003-01-01,att,-0.63247874677943949
+c0170,3,att_rt,5,s11 2003-01-01,att,0.47028306807539533
+c0170,3,att_rt,1,11 2001-01-01,se,0.30855259566639165
+c0170,3,att_rt,2,11 2002-01-01,se,0.35173640717061871
+c0170,3,att_rt,3,11 2003-01-01,se,0.30132237960929453
+c0170,3,att_rt,4,35 2003-01-01,se,0.068972845400506175
+c0170,3,att_rt,5,s11 2003-01-01,se,0.10186446803493371
+c0170,3,att_rt,1,11 2001-01-01,pval,0.8769245921517923
+c0170,3,att_rt,2,11 2002-01-01,pval,0.59799199657235846
+c0170,3,att_rt,3,11 2003-01-01,pval,0.64960820790565599
+c0170,3,att_rt,4,35 2003-01-01,pval,0.06915117371961034
+c0170,3,att_rt,5,s11 2003-01-01,pval,0.13579565165031585
+c0170,3,att_rt,1,11 2001-01-01,n_t,12
+c0170,3,att_rt,2,11 2002-01-01,n_t,8
+c0170,3,att_rt,3,11 2003-01-01,n_t,8
+c0170,3,att_rt,4,35 2003-01-01,n_t,5
+c0170,3,att_rt,5,s11 2003-01-01,n_t,7
+c0170,3,att_rt,1,11 2001-01-01,n_controls,5
+c0170,3,att_rt,2,11 2002-01-01,n_controls,4
+c0170,3,att_rt,3,11 2003-01-01,n_controls,2
+c0170,3,att_rt,4,35 2003-01-01,n_controls,2
+c0170,3,att_rt,5,s11 2003-01-01,n_controls,2
+c0170,3,att_rt,1,11 2001-01-01,event_time,0
+c0170,3,att_rt,2,11 2002-01-01,event_time,1
+c0170,3,att_rt,3,11 2003-01-01,event_time,2
+c0170,3,att_rt,4,35 2003-01-01,event_time,0
+c0170,3,att_rt,5,s11 2003-01-01,event_time,1
+c0170,3,specs,1,,adoption,staggered
+c0170,3,specs,1,,implementation,region
+c0170,3,specs,1,,nperm,NA
+c0170,3,specs,1,,start_date,2000
+c0170,3,specs,1,,end_date,2003
+c0170,3,specs,1,,weighting,att
+c0170,3,specs,1,,agg,simple
+c0170,4,agg,1,,att,-0.083710968635672373
+c0170,4,agg,1,,se,0.17170918234057225
+c0170,4,agg,1,,pval,0.65140561448836043
+c0170,4,agg,1,,ri_pval,NA
+c0170,4,agg,1,,jknife_se,0.21427637165573796
+c0170,4,agg,1,,jknife_pval,0.71213300622354758
+c0170,4,sub,1,2001;2001,att,-0.35442578774638323
+c0170,4,sub,2,2001;2002,att,-0.088020396748563545
+c0170,4,sub,3,2001;2003,att,0.18490576736095532
+c0170,4,sub,4,2002;2003,att,0.47028306807539533
+c0170,4,sub,5,2003;2003,att,-0.63247874677943949
+c0170,4,sub,1,2001;2001,se,0.18518349475554957
+c0170,4,sub,2,2001;2002,se,0.47575728669951689
+c0170,4,sub,3,2001;2003,se,0.30132237960929453
+c0170,4,sub,4,2002;2003,se,0.10186446803493371
+c0170,4,sub,5,2003;2003,se,0.068972845400506175
+c0170,4,sub,1,2001;2001,pval,0.19573939656637712
+c0170,4,sub,2,2001;2002,pval,0.87028268832762001
+c0170,4,sub,3,2001;2003,pval,0.64960820790565599
+c0170,4,sub,4,2002;2003,pval,0.13579565165031585
+c0170,4,sub,5,2003;2003,pval,0.06915117371961034
+c0170,4,sub,1,2001;2001,ri_pval,NA
+c0170,4,sub,2,2001;2002,ri_pval,NA
+c0170,4,sub,3,2001;2003,ri_pval,NA
+c0170,4,sub,4,2002;2003,ri_pval,NA
+c0170,4,sub,5,2003;2003,ri_pval,NA
+c0170,4,sub,1,2001;2001,jknife_se,NA
+c0170,4,sub,2,2001;2002,jknife_se,NA
+c0170,4,sub,3,2001;2003,jknife_se,NA
+c0170,4,sub,4,2002;2003,jknife_se,NA
+c0170,4,sub,5,2003;2003,jknife_se,NA
+c0170,4,sub,1,2001;2001,jknife_pval,NA
+c0170,4,sub,2,2001;2002,jknife_pval,NA
+c0170,4,sub,3,2001;2003,jknife_pval,NA
+c0170,4,sub,4,2002;2003,jknife_pval,NA
+c0170,4,sub,5,2003;2003,jknife_pval,NA
+c0170,4,sub,1,2001;2001,weights,0.29999999999999999
+c0170,4,sub,2,2001;2002,weights,0.20000000000000001
+c0170,4,sub,3,2001;2003,weights,0.20000000000000001
+c0170,4,sub,4,2002;2003,weights,0.17499999999999999
+c0170,4,sub,5,2003;2003,weights,0.125
+c0170,4,att_rt,1,11 2001-01-01,att,-0.35442578774638323
+c0170,4,att_rt,2,11 2002-01-01,att,-0.088020396748563545
+c0170,4,att_rt,3,11 2003-01-01,att,0.18490576736095532
+c0170,4,att_rt,4,35 2003-01-01,att,-0.63247874677943949
+c0170,4,att_rt,5,s11 2003-01-01,att,0.47028306807539533
+c0170,4,att_rt,1,11 2001-01-01,se,0.18518349475554957
+c0170,4,att_rt,2,11 2002-01-01,se,0.47575728669951689
+c0170,4,att_rt,3,11 2003-01-01,se,0.30132237960929453
+c0170,4,att_rt,4,35 2003-01-01,se,0.068972845400506175
+c0170,4,att_rt,5,s11 2003-01-01,se,0.10186446803493371
+c0170,4,att_rt,1,11 2001-01-01,pval,0.19573939656637712
+c0170,4,att_rt,2,11 2002-01-01,pval,0.87028268832762001
+c0170,4,att_rt,3,11 2003-01-01,pval,0.64960820790565599
+c0170,4,att_rt,4,35 2003-01-01,pval,0.06915117371961034
+c0170,4,att_rt,5,s11 2003-01-01,pval,0.13579565165031585
+c0170,4,att_rt,1,11 2001-01-01,n_t,12
+c0170,4,att_rt,2,11 2002-01-01,n_t,8
+c0170,4,att_rt,3,11 2003-01-01,n_t,8
+c0170,4,att_rt,4,35 2003-01-01,n_t,5
+c0170,4,att_rt,5,s11 2003-01-01,n_t,7
+c0170,4,att_rt,1,11 2001-01-01,n_controls,3
+c0170,4,att_rt,2,11 2002-01-01,n_controls,3
+c0170,4,att_rt,3,11 2003-01-01,n_controls,2
+c0170,4,att_rt,4,35 2003-01-01,n_controls,2
+c0170,4,att_rt,5,s11 2003-01-01,n_controls,2
+c0170,4,att_rt,1,11 2001-01-01,event_time,0
+c0170,4,att_rt,2,11 2002-01-01,event_time,1
+c0170,4,att_rt,3,11 2003-01-01,event_time,2
+c0170,4,att_rt,4,35 2003-01-01,event_time,0
+c0170,4,att_rt,5,s11 2003-01-01,event_time,1
+c0170,4,specs,1,,adoption,staggered
+c0170,4,specs,1,,implementation,region
+c0170,4,specs,1,,nperm,NA
+c0170,4,specs,1,,start_date,2000
+c0170,4,specs,1,,end_date,2003
+c0170,4,specs,1,,weighting,att
+c0170,4,specs,1,,agg,simple
+c0170,5,agg,1,Pooled,att,-0.18477974667876243
+c0170,5,agg,2,A,att,-0.60432070055625453
+c0170,5,agg,3,B,att,0.024990730259983621
+c0170,5,agg,1,Pooled,se,0.33203336266291739
+c0170,5,agg,2,A,se,NA
+c0170,5,agg,3,B,se,0.14747901988094458
+c0170,5,agg,1,Pooled,pval,0.67670714659993636
+c0170,5,agg,2,A,pval,NA
+c0170,5,agg,3,B,pval,0.8762224405548652
+c0170,5,agg,1,Pooled,ri_pval,NA
+c0170,5,agg,2,A,ri_pval,NA
+c0170,5,agg,3,B,ri_pval,NA
+c0170,5,agg,1,Pooled,jknife_se,0.23571724179457712
+c0170,5,agg,2,A,jknife_se,NA
+c0170,5,agg,3,B,jknife_se,0.37824679671470135
+c0170,5,agg,1,Pooled,jknife_pval,0.46858662308121146
+c0170,5,agg,2,A,jknife_pval,NA
+c0170,5,agg,3,B,jknife_pval,0.94988259065015412
+c0170,5,agg,1,Pooled,policy_weight,NA
+c0170,5,agg,2,A,policy_weight,0.33333333333333331
+c0170,5,agg,3,B,policy_weight,0.66666666666666663
+c0170,5,att_rt,1,11 2001-01-01,att,-0.063595279785334802
+c0170,5,att_rt,2,11 2002-01-01,att,-0.29266590395238734
+c0170,5,att_rt,3,11 2003-01-01,att,0.041389029947958011
+c0170,5,att_rt,4,35 2003-01-01,att,-0.60432070055625453
+c0170,5,att_rt,5,s11 2003-01-01,att,0.41483507482969861
+c0170,5,att_rt,1,11 2001-01-01,se,NA
+c0170,5,att_rt,2,11 2002-01-01,se,NA
+c0170,5,att_rt,3,11 2003-01-01,se,NA
+c0170,5,att_rt,4,35 2003-01-01,se,NA
+c0170,5,att_rt,5,s11 2003-01-01,se,NA
+c0170,5,att_rt,1,11 2001-01-01,pval,NA
+c0170,5,att_rt,2,11 2002-01-01,pval,NA
+c0170,5,att_rt,3,11 2003-01-01,pval,NA
+c0170,5,att_rt,4,35 2003-01-01,pval,NA
+c0170,5,att_rt,5,s11 2003-01-01,pval,NA
+c0170,5,att_rt,1,11 2001-01-01,n_t,12
+c0170,5,att_rt,2,11 2002-01-01,n_t,8
+c0170,5,att_rt,3,11 2003-01-01,n_t,8
+c0170,5,att_rt,4,35 2003-01-01,n_t,5
+c0170,5,att_rt,5,s11 2003-01-01,n_t,7
+c0170,5,att_rt,1,11 2001-01-01,n_controls,5
+c0170,5,att_rt,2,11 2002-01-01,n_controls,4
+c0170,5,att_rt,3,11 2003-01-01,n_controls,2
+c0170,5,att_rt,4,35 2003-01-01,n_controls,2
+c0170,5,att_rt,5,s11 2003-01-01,n_controls,2
+c0170,5,att_rt,1,11 2001-01-01,event_time,0
+c0170,5,att_rt,2,11 2002-01-01,event_time,1
+c0170,5,att_rt,3,11 2003-01-01,event_time,2
+c0170,5,att_rt,4,35 2003-01-01,event_time,0
+c0170,5,att_rt,5,s11 2003-01-01,event_time,1
+c0170,5,specs,1,,adoption,staggered
+c0170,5,specs,1,,implementation,region
+c0170,5,specs,1,,nperm,NA
+c0170,5,specs,1,,start_date,2000
+c0170,5,specs,1,,end_date,2003
+c0170,5,specs,1,,weighting,diff
+c0170,5,specs,1,,agg,policy
+c0177,1,agg,1,B,att,0.49158607440457508
+c0177,1,agg,1,B,se,0.24680779725818919
+c0177,1,agg,1,B,pval,0.060967257378653078
+c0177,1,agg,1,B,ri_pval,0.33727022466488321
+c0177,1,agg,1,B,jknife_se,NA
+c0177,1,agg,1,B,jknife_pval,NA
+c0177,1,specs,1,,adoption,common
+c0177,1,specs,1,,implementation,region
+c0177,1,specs,1,,nperm,7
+c0177,1,specs,1,,start_date,2000
+c0177,1,specs,1,,end_date,2006
+c0177,1,specs,1,,weighting,att
+c0177,1,specs,1,,agg,policy
+c0177,2,agg,1,,att,1.3080255285226059
+c0177,2,agg,1,,se,NA
+c0177,2,agg,1,,pval,NA
+c0177,2,agg,1,,ri_pval,0.25
+c0177,2,agg,1,,jknife_se,NA
+c0177,2,agg,1,,jknife_pval,NA
+c0177,2,specs,1,,adoption,common
+c0177,2,specs,1,,implementation,blended
+c0177,2,specs,1,,nperm,7
+c0177,2,specs,1,,start_date,2000
+c0177,2,specs,1,,end_date,2006
+c0177,2,specs,1,,weighting,att
+c0177,2,specs,1,,agg,none
+c0177,3,agg,1,,att,1.6687365419135254
+c0177,3,agg,1,,se,NA
+c0177,3,agg,1,,pval,NA
+c0177,3,agg,1,,ri_pval,0.29424238305760708
+c0177,3,agg,1,,jknife_se,NA
+c0177,3,agg,1,,jknife_pval,NA
+c0177,3,specs,1,,adoption,common
+c0177,3,specs,1,,implementation,region
+c0177,3,specs,1,,nperm,7
+c0177,3,specs,1,,start_date,2000
+c0177,3,specs,1,,end_date,2006
+c0177,3,specs,1,,weighting,none
+c0177,3,specs,1,,agg,none
+c0177,4,agg,1,,att,1.3080255285226059
+c0177,4,agg,1,,se,NA
+c0177,4,agg,1,,pval,NA
+c0177,4,agg,1,,ri_pval,0.32963214823921683
+c0177,4,agg,1,,jknife_se,NA
+c0177,4,agg,1,,jknife_pval,NA
+c0177,4,specs,1,,adoption,common
+c0177,4,specs,1,,implementation,blended
+c0177,4,specs,1,,nperm,7
+c0177,4,specs,1,,start_date,2000
+c0177,4,specs,1,,end_date,2006
+c0177,4,specs,1,,weighting,diff
+c0177,4,specs,1,,agg,none
+c0177,5,agg,1,Pooled,att,0.49493231205455646
+c0177,5,agg,2,B,att,0.49493231205455646
+c0177,5,agg,1,Pooled,se,NA
+c0177,5,agg,2,B,se,NA
+c0177,5,agg,1,Pooled,pval,NA
+c0177,5,agg,2,B,pval,NA
+c0177,5,agg,1,Pooled,ri_pval,0.14285714285714285
+c0177,5,agg,2,B,ri_pval,0.14285714285714285
+c0177,5,agg,1,Pooled,jknife_se,NA
+c0177,5,agg,2,B,jknife_se,NA
+c0177,5,agg,1,Pooled,jknife_pval,NA
+c0177,5,agg,2,B,jknife_pval,NA
+c0177,5,agg,1,Pooled,policy_weight,NA
+c0177,5,agg,2,B,policy_weight,1
+c0177,5,specs,1,,adoption,common
+c0177,5,specs,1,,implementation,region
+c0177,5,specs,1,,nperm,6
+c0177,5,specs,1,,start_date,2000
+c0177,5,specs,1,,end_date,2006
+c0177,5,specs,1,,weighting,none
+c0177,5,specs,1,,agg,policy
+c0196,2,agg,1,Pooled,att,-0.52191497966621059
+c0196,2,agg,2,A,att,-1.3095823842047958
+c0196,2,agg,3,B,att,0.26575242487237455
+c0196,2,agg,1,Pooled,se,0.78766740453858519
+c0196,2,agg,2,A,se,NA
+c0196,2,agg,3,B,se,NA
+c0196,2,agg,1,Pooled,pval,0.62745792856754989
+c0196,2,agg,2,A,pval,NA
+c0196,2,agg,3,B,pval,NA
+c0196,2,agg,1,Pooled,ri_pval,0.59999999999999998
+c0196,2,agg,2,A,ri_pval,0.29999999999999999
+c0196,2,agg,3,B,ri_pval,0.84999999999999998
+c0196,2,agg,1,Pooled,jknife_se,1.2087162290638058
+c0196,2,agg,2,A,jknife_se,NA
+c0196,2,agg,3,B,jknife_se,NA
+c0196,2,agg,1,Pooled,jknife_pval,0.68814804064162471
+c0196,2,agg,2,A,jknife_pval,NA
+c0196,2,agg,3,B,jknife_pval,NA
+c0196,2,agg,1,Pooled,policy_weight,NA
+c0196,2,agg,2,A,policy_weight,0.5
+c0196,2,agg,3,B,policy_weight,0.5
+c0196,2,specs,1,,adoption,common
+c0196,2,specs,1,,implementation,region
+c0196,2,specs,1,,nperm,19
+c0196,2,specs,1,,start_date,2000
+c0196,2,specs,1,,end_date,2002
+c0196,2,specs,1,,weighting,both
+c0196,2,specs,1,,agg,policy
+c0196,3,agg,1,A,att,-1.3095823842047958
+c0196,3,agg,2,B,att,0.26575242487237455
+c0196,3,agg,1,A,se,0.7198932969926356
+c0196,3,agg,2,B,se,0.56437235928279395
+c0196,3,agg,1,A,pval,0.12855234767520554
+c0196,3,agg,2,B,pval,0.65755288196901307
+c0196,3,agg,1,A,ri_pval,0.29999999999999999
+c0196,3,agg,2,B,ri_pval,0.84999999999999998
+c0196,3,agg,1,A,jknife_se,NA
+c0196,3,agg,2,B,jknife_se,NA
+c0196,3,agg,1,A,jknife_pval,NA
+c0196,3,agg,2,B,jknife_pval,NA
+c0196,3,specs,1,,adoption,common
+c0196,3,specs,1,,implementation,region
+c0196,3,specs,1,,nperm,19
+c0196,3,specs,1,,start_date,2000
+c0196,3,specs,1,,end_date,2002
+c0196,3,specs,1,,weighting,att
+c0196,3,specs,1,,agg,policy
+c0196,4,agg,1,Pooled,att,-0.52191497966621059
+c0196,4,agg,2,A,att,-1.3095823842047958
+c0196,4,agg,3,B,att,0.26575242487237455
+c0196,4,agg,1,Pooled,se,1.1139299261376823
+c0196,4,agg,2,A,se,NA
+c0196,4,agg,3,B,se,NA
+c0196,4,agg,1,Pooled,pval,0.72105858820087643
+c0196,4,agg,2,A,pval,NA
+c0196,4,agg,3,B,pval,NA
+c0196,4,agg,1,Pooled,ri_pval,0.60516129403459062
+c0196,4,agg,2,A,ri_pval,0.32221792249923453
+c0196,4,agg,3,B,ri_pval,0.83557383843214139
+c0196,4,agg,1,Pooled,jknife_se,1.2087162290638058
+c0196,4,agg,2,A,jknife_se,NA
+c0196,4,agg,3,B,jknife_se,NA
+c0196,4,agg,1,Pooled,jknife_pval,0.68814804064162471
+c0196,4,agg,2,A,jknife_pval,NA
+c0196,4,agg,3,B,jknife_pval,NA
+c0196,4,agg,1,Pooled,policy_weight,NA
+c0196,4,agg,2,A,policy_weight,0.5
+c0196,4,agg,3,B,policy_weight,0.5
+c0196,4,specs,1,,adoption,common
+c0196,4,specs,1,,implementation,region
+c0196,4,specs,1,,nperm,19
+c0196,4,specs,1,,start_date,2000
+c0196,4,specs,1,,end_date,2002
+c0196,4,specs,1,,weighting,diff
+c0196,4,specs,1,,agg,policy
+c0196,5,agg,1,Pooled,att,0.012776287997807945
+c0196,5,agg,2,A,att,-0.7786880280221169
+c0196,5,agg,3,B,att,0.80424060401773279
+c0196,5,agg,1,Pooled,se,0.79146431601992484
+c0196,5,agg,2,A,se,NA
+c0196,5,agg,3,B,se,NA
+c0196,5,agg,1,Pooled,pval,0.98972419728119621
+c0196,5,agg,2,A,pval,NA
+c0196,5,agg,3,B,pval,NA
+c0196,5,agg,1,Pooled,ri_pval,1
+c0196,5,agg,2,A,ri_pval,0.58333333333333337
+c0196,5,agg,3,B,ri_pval,0.5
+c0196,5,agg,1,Pooled,jknife_se,1.2052592022843027
+c0196,5,agg,2,A,jknife_se,NA
+c0196,5,agg,3,B,jknife_se,NA
+c0196,5,agg,1,Pooled,jknife_pval,0.9922077498927514
+c0196,5,agg,2,A,jknife_pval,NA
+c0196,5,agg,3,B,jknife_pval,NA
+c0196,5,agg,1,Pooled,policy_weight,NA
+c0196,5,agg,2,A,policy_weight,0.5
+c0196,5,agg,3,B,policy_weight,0.5
+c0196,5,specs,1,,adoption,common
+c0196,5,specs,1,,implementation,region
+c0196,5,specs,1,,nperm,11
+c0196,5,specs,1,,start_date,2000
+c0196,5,specs,1,,end_date,2002
+c0196,5,specs,1,,weighting,att
+c0196,5,specs,1,,agg,policy

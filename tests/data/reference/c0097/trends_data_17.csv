@@ -1,0 +1,19 @@
+silo_name,treatment_time,time,mean_outcome,lambda_covariates,covariates,date_format,freq,n,diff_var,diff_var_covariates,weights,anonymize_size,implementation
+17,15sep2002,15jan2000,3.033274,2.7890538280312,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15may2000,2.54122,2.56427082509242,x3;x1,ddmonyyyy,4 months,2,NA,NA,none,2,region
+17,15sep2002,15sep2000,4.0753925,3.91357984376282,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15jan2001,4.5775,4.68763950522092,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15may2001,4.92147333333333,5.01820515722469,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15sep2001,5.42569,5.54462617702475,x3;x1,ddmonyyyy,4 months,2,NA,NA,none,2,region
+17,15sep2002,15jan2002,4.080096,4.07360511734852,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15may2002,NA,NA,x3;x1,ddmonyyyy,4 months,0,NA,NA,none,2,region
+17,15sep2002,15sep2002,5.863806,5.91874643878471,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15jan2003,7.671225,7.85133349847962,x3;x1,ddmonyyyy,4 months,2,NA,NA,none,2,region
+17,15sep2002,15may2003,7.250315,7.25365017670726,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15sep2003,7.67938666666667,7.37303773618957,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15jan2004,7.38416,6.79243321853265,x3;x1,ddmonyyyy,4 months,2,NA,NA,none,2,region
+17,15sep2002,15may2004,7.077284,6.95984548598026,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15sep2004,8.347765,8.29260537194716,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15jan2005,8.29895333333333,8.36860575399765,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region
+17,15sep2002,15may2005,8.63365,8.51721948027297,x3;x1,ddmonyyyy,4 months,2,NA,NA,none,2,region
+17,15sep2002,15sep2005,9.167215,8.93266008583185,x3;x1,ddmonyyyy,4 months,4,NA,NA,none,2,region

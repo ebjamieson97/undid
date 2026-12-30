@@ -1,5 +1,5 @@
 # undid
-A framework for estimating difference-in-differences with unpoolable data, based on [Karim, Webb, Austin, and Strumpf (2025)](https://arxiv.org/abs/2403.15910v2). Supports common or staggered adoption, multiple groups, and the inclusion of covariates. Also computes p-values for the aggregate average treatment effect on the treated via the randomization inference procedure described in [MacKinnon and Webb (2020)](https://doi.org/10.1016/j.jeconom.2020.04.024).
+A framework for estimating difference-in-differences with unpoolable data, based on [Karim, Webb, Austin, and Strumpf (2026)](https://arxiv.org/abs/2403.15910). Supports common or staggered adoption, multiple groups, and the inclusion of covariates. Also computes p-values for the aggregate average treatment effect on the treated via the randomization inference procedure described in [MacKinnon and Webb (2020)](https://doi.org/10.1016/j.jeconom.2020.04.024).
 
 ![undid schematic](./images/undid_schematic.png)
 
@@ -18,6 +18,11 @@ ssc install undid, replace
 ## Requirements
 * **Stata**: Version 16 or later
 
+## Version 3.0.0
+Version 3.0.0 computes ATTs as in the latest version of the paper, so results change. **Every silo needs to rerun `undid_stage_two`.** See the [changelog](./CHANGELOG.md).
+
+The CSV files are the same as those of the R package [undidR](https://github.com/ebjamieson97/undidR) (version 4.0.0 or later). For example, one silo can use Stata and another one R.
+
 ## Stage One: Initialize
 
 #### 1. `undid_init` - Creates an initial CSV file (`init.csv`) and displays its filepath
@@ -33,7 +38,7 @@ Ensure that dates are all entered in the same date format, a list of compatible 
 **Parameters:**
 
 - **silo_names** (*string*):  
-  A string specifying the different silo names. Silo names should be separated by spaces, e.g. `silo_names("Ontario Quebec")`.
+  A string specifying the different silo names. Silo names should be separated by spaces, e.g. `silo_names("Ontario Quebec")`. Put names that contain spaces in quotes, e.g. `silo_names("Nova Scotia" "Quebec")`.
   
 - **start_times** (*string*):  
   A string which indicates the starting time for the analysis at each silo.
@@ -85,6 +90,8 @@ init.csv saved to: C:\Users\Eric Bruce Jamieson\Documents\My Cool undid Files\in
 
 Creates the `empty_diff_df.csv` which lists all of the differences that need to calculated at each silo in order to compute the aggregate ATT. The `empty_diff_df.csv` is then to be sent out to each silo to be filled out.
 
+If a treatment time falls inside a period, observations from the treatment time on belong to the next period. For example, with yearly periods from January 1 and a treatment on July 1, 2005, the first treated period is 2006 and includes the second half of 2005. Observations after the end time are not used. With daily dates and yearly periods, write the end time as `2000-12-31` rather than `2000`, which stands for January 1, 2000.
+
 **Parameters:**
 
 - **init_filepath** (*string*):  
@@ -107,13 +114,21 @@ Creates the `empty_diff_df.csv` which lists all of the differences that need to 
   A string indicating the type of weighting to use. Defaults to "both". Options are:
   - "none", "diff", "att", or "both". The various options describe the level at which weights are applied (to the contrasts/differences, to the sub-aggregate ATTs, to both, or to none).
 
+- **implementation** (*string, optional*):  
+  Sets how the covariates enter under staggered adoption: `"blended"` (the default), `"region"`, or `"both"`. 
+  - `"blended"`: each silo estimates the effects of the covariates separately for every pair of periods.
+  - `"region"`: each silo estimates one effect per covariate from all of its periods. The results are the same as those of `ccc("region")` in the [didint](https://github.com/ebjamieson97/didint) package.
+  - `"both"`: each silo computes both, and the choice is made in stage three.
+
+  Without covariates, and under common adoption, all of them give the same results.
+
 - **filename** (*string, optional*):  
-  A string specifying the outputted filename. Must end in `.csv`. Defaults to `"init.csv"`.
+  A string specifying the outputted filename. Must end in `.csv`. Defaults to `"empty_diff_df.csv"`.
 
 - **filepath** (*string, optional*):  
   A string specifying the path to the folder in which to save the output file, e.g. `` "`c(pwd)'" ``. Defaults to `` "`c(tempdir)'" ``.
 ```stata
-undid_diff, filepath("C:/Users/Eric Bruce Jamieson/Documents/My Cool undid Files/init.csv") date_format("yyyy") freq("year")
+undid_diff, init_filepath("C:/Users/Eric Bruce Jamieson/Documents/My Cool undid Files/init.csv") date_format("yyyy") freq("year")
 
 empty_diff_df.csv saved to: C:\Users\Eric Bruce Jamieson\Documents\My Cool undid Files\empty_diff_df.csv
 ```
@@ -123,9 +138,11 @@ empty_diff_df.csv saved to: C:\Users\Eric Bruce Jamieson\Documents\My Cool undid
 
 #### 3. `undid_stage_two` - Creates two CSV files (filled_diff_df_silo_name.csv and trends_data_silo_name.csv) and displays their filepaths
 
-Based on the information given in the `empty_diff_df.csv`, computes the appropriate differences in mean outcomes at the local silo and saves as `filled_diff_df_silo_name.csv`. 
+Based on the information given in the `empty_diff_df.csv`, computes the appropriate differences in mean outcomes at the local silo and saves as `filled_diff_df_silo_name.csv`. The mean outcomes of every period are saved as `trends_data_silo_name.csv`.
 
-Note that the `time_column` should reference a string variable.
+Under common adoption, and with `implementation("region")`, only `trends_data_silo_name.csv` is created. It is all that stage three needs.
+
+Observations with missing values are left out, with a warning.
 
 Further, covariates at the local silo should be renamed to match the spelling used in the `empty_diff_df.csv`. 
 
@@ -140,16 +157,19 @@ Ensure that the local silo data is loaded as Stata's active dataset before runni
   A string which specifies the local silo's name as it is written in the `empty_diff_df.csv`. 
 
 - **time_column** (*varname*):  
-  A string which indicates the name of the variable in the local silo data which contains the date information. This variable should be a string. 
+  A string which indicates the name of the variable in the local silo data which contains the date information. Either a string variable, a Stata date variable (e.g. with format `%td` or `%tm`), or a numeric variable with years.
 
 - **outcome_column** (*varname*):  
   A string specifying the name of the variable in the local silo data which contains the outcome of interest.
 
-- **silo_date_format** (*string*):  
-  A string specifying the [date format](#compatible-date-formats) used in the `time_column` variable. 
+- **silo_date_format** (*string, optional*):  
+  A string specifying the [date format](#compatible-date-formats) used in the `time_column` variable. Only needed if `time_column` is a string variable.
   
 - **consider_covariates** (*int, optional*):  
-  An integer which if set to 0 (false) ignores computations involving the covariates specified in the `empty_diff_df.csv`. Defaults to 1 (true) 
+  An integer which if set to 0 (false) ignores computations involving the covariates specified in the `empty_diff_df.csv`. Defaults to 1 (true).
+
+- **factor** (*varlist, optional*):  
+  Covariates whose numbers stand for categories, e.g. `factor(educ)`. They are turned into dummy variables. String covariates always are.
 
 - **filepath** (*string, optional*):  
   A string specifying the path to the folder in which to save the output file, e.g. `` "`c(pwd)'" ``. Defaults to `` "`c(tempdir)'" ``.
@@ -159,63 +179,80 @@ Ensure that the local silo data is loaded as Stata's active dataset before runni
   associated with each contrast to the nearest multiple of **anonymize_size**. Defaults to 0 (false). 
 
 - **anonymize_size** (*int, optional*):
-  An integer which defines to the value to be rounded to should **anonymize_size** be toggled on. Defaults to 5. 
+  An integer which defines to the value to be rounded to should **anonymize_weights** be toggled on. Defaults to 5. 
 ```stata
 * An analogous script would be run at each silo 
-use "tests\\test_dta_files\\State71.dta", clear
-tostring year, replace
-undid_stage_two, empty_diff_filepath("test_csv_files\empty_diff_df_staggered.csv") silo_name("71") time_column(year) outcome_column(coll) silo_date_format("yyyy") filepath("`c(pwd)'")
+use "test_dta_files\State71.dta", clear
+undid_stage_two, empty_diff_filepath("data\staggered\empty_diff_df.csv") silo_name("71") time_column(year) outcome_column(coll) filepath("`c(pwd)'")
 
-filled_diff_df_71.csv saved to
-C:/Users/User/Current Folder/filled_diff_df_73.csv
-trends_data_71.csv saved to
-C:/Users/User/Current Folder/trends_data_73.csv
+filled_diff_df_71.csv saved to: C:\Users\User\Current Folder\filled_diff_df_71.csv
+trends_data_71.csv saved to: C:\Users\User\Current Folder\trends_data_71.csv
 ```
 
 ## Stage Three: Analysis
 
 #### 4. `undid_stage_three` - Computes and displays UNDID results (aggregate ATT, standard errors, p-values)
 
-Takes in all of the `filled_diff_df_silo_name.csv`'s and uses them to compute the aggregate ATT and standard errors. 
+Takes in all of the `filled_diff_df_silo_name.csv`'s and `trends_data_silo_name.csv`'s and uses them to compute the aggregate ATT and the sub-aggregate ATTs, with their standard errors and p-values.
 
-The `agg` parameter specifies the aggregation method to be used. By default it is set to `"g"` so that the ATTs are aggregated across the various treatment times, but can be set to any of `"g"`, `"gt"`, `"silo"`, `"sgt"`, `"time"`, `"none"`. 
+**Staggered adoption.** For every treated silo r and every period t from its treatment on, ATT(r,t) is the change in the silo's outcome since the period before treatment, minus the average change of its control silos. The sub-aggregate ATTs chosen with `agg` are averages of ATT(r,t)'s, and the aggregate ATT is an average of the sub-aggregate ATTs.
 
-For common adoption scenarios, the valid aggregation methods are `"silo"` and `"none"` (as there is only one treatment time so there are not multiple sub-aggregate ATTs to be calculated for each treatment time). 
+**Common adoption.** The aggregate ATT is the coefficient on the treatment indicator in a regression of the mean outcomes of every silo and period on silo and time fixed effects ([Karim, Webb, Austin, and Strumpf, 2026](https://arxiv.org/abs/2403.15910), Section 5.1). There are no sub-aggregate ATTs.
 
 **Parameters:**
 
 - **dir_path** (*string*):  
-  A string specifying the filepath to the folder containing all of the `filled_diff_df_silo_name.csv`'s.
+  A string specifying the filepath to the folder containing all of the `filled_diff_df_silo_name.csv`'s and `trends_data_silo_name.csv`'s.
   
 - **agg** (*string, optional*):  
-  A string which specifies the aggregation methodology for computing the aggregate ATT. Either `"silo"`, `"g"`, `"gt"`, `"sgt"`, `"time"`, or `"none"`. Defaults to `"g"`.
+  A string which specifies the sub-aggregate ATTs under staggered adoption. Defaults to `"cohort"`. Options are:
+  - `"cohort"`: one for each treatment time.
+  - `"region"`: one for each treated silo.
+  - `"simple"`: one for each treatment time and period.
+  - `"rgt"`: one for each treated silo and period, i.e. the ATT(r,t)'s.
+  - `"time"`: one for each number of periods since treatment.
+  - `"calendar"`: one for each period.
+  - `"policy"`: none, but one ATT for each policy (see `treated_policies`).
+  - `"policy_cohort"`, `"policy_gt"`, `"policy_time"`, `"policy_calendar"`: one ATT for each policy, with the sub-aggregate ATTs of `"cohort"`, `"simple"`, `"time"`, and `"calendar"` within each policy.
 
 - **weights** (*string, optional*):
-  A string, one of: `"none"`, `"diff"`, `"att"`, or `"both"`. Defines if weights should be applied when computing the sub-aggregate ATTs and/or when computing the aggregate ATT (or neither). Defaults to the weighting method that was specified in the `empty_diff_df.csv` file. 
+  A string, one of: `"none"`, `"diff"`, `"att"`, or `"both"`. `"diff"` weights the control silos of each ATT(r,t) by their numbers of observations, `"att"` weights the ATT(r,t)'s by the numbers of treated observations, and `"both"` does both. Under common adoption, every option other than `"none"` weights by the number of observations of each silo and period. Defaults to the weighting method that was specified in the `empty_diff_df.csv` file. 
 
 - **covariates** (*int, optional*):  
-  An integer, either 0 (false) or 1 (true) which specifies whether to use the `diff_estimate` (0) or the `diff_estimate_covariates` (1) column when computing the aggregate ATT. Defaults to 0.
+  An integer, either 0 (false) or 1 (true) which specifies whether to use the estimates that adjust for the covariates. Defaults to 0.
 
 - **notyet** (*int, optional*):
-  An integer, either 0 (false) or 1 (true). If set to true, computations will use contrasts (diffs) from pre-treatment periods of treatment silos as controls where applicable. Defaults to 0 (false).
+  An integer, either 0 (false) or 1 (true). If set to true, silos that are treated later are used as controls before their treatment, in addition to the never-treated silos. Defaults to 0 (false).
 
 - **nperm** (*int, optional*):
-  An integer, defines the number of random permutations to consider for the randomization inference procedure. Defaults to 999. 
+  An integer, defines the number of random permutations to consider for the randomization inference procedure. Defaults to 999. If there are fewer, all of them are used.
 
 - **verbose** (*int, optional*):
-  An integer value that controls progress reporting frequency during the randomization inference procedure. When set to a positive integer N, progress updates will be displayed every N permutations. Setting to 0 disables the progress messages. Defaults to 250.
+  An integer value that controls progress reporting frequency during the randomization inference procedure. When set to a positive integer N, progress updates will be displayed every N permutations. Setting to 0 disables the progress messages. Defaults to 500.
 
 - **seed** (*int, optional*):
   An integer which allows you to set the seed for the randomization inference procedure. If set to 0, does not set a seed. Defaults to 0.
 
-- **max_attempts** (*int, optional*):
-  An integer, sets the maximum number of attempts to find a new unique random permutations during the randomization inference procedure. Defaults to 100.
+- **ri_kernel_cutoff** (*int, optional*):
+  The randomization inference p-values are kernel-smoothed ([Racine and MacKinnon, 2007](https://doi.org/10.1016/j.csda.2006.11.013)) if fewer than this number of permutations are used. Defaults to 99. Set to 0 for no smoothing.
+
+- **implementation** (*string, optional*):
+  Either `"blended"` or `"region"`. Defaults to the choice made in `undid_diff` (`"blended"` if both were chosen).
+
+- **treated_policies** (*string, optional*):
+  For the policy options of `agg`: every treated silo followed by its policy, e.g. `treated_policies(71 A 58 B)`.
+
+- **combine_policies** (*int, optional*):
+  An integer, either 0 (false) or 1 (true). For the policy options of `agg`, 1 also computes a pooled ATT, the average of the ATTs of the policies. Defaults to 0.
+
+- **policy_weighting** (*string, optional*):
+  The weights of the policies in the pooled ATT: `"equal"` (default), `"treated_obs"` (the numbers of treated observations), `"treated_cells"` (the numbers of ATT(r,t)'s), or `"treated_regions"` (the numbers of treated silos).
 
 - **check_anon_size** (*int, optional*):
   An integer, either 0 (false) or 1 (true), which if toggled on, displays which silos enabled the 'anonymize_weights' argument in stage two, and the respective 'anonymize_size' values. Defaults to 0.
 
 - **hc** (*int, optional*):
-  An integer, either 0, 1, 2, 3, or 4, which specifies the heteroskedasticity-consistent covariance matrix estimator (HCCME) to use. Defaults to 3.
+  An integer, either 0, 1, 2, 3, or 4, which specifies the heteroskedasticity-consistent covariance matrix estimator (HCCME) to use. Defaults to 1.
 
 - **omit** (*string, optional*):
   Silo names separated by spaces, indicating any silos to omit from the analysis.
@@ -223,78 +260,72 @@ For common adoption scenarios, the valid aggregation methods are `"silo"` and `"
 - **only** (*string, optional*):
   Silo names separated by spaces, indicating to only include these silos in the analysis.
 ```stata
-undid_stage_three, dir_path("C:/Users/User/Documents/Files From Silos")
-Completed 250 of 999 permutations! 
-Completed 500 of 999 permutations! 
-Completed 750 of 999 permutations! 
------------------------------------------------------------------------------------------------------
-                                     undid: Sub-Aggregate Results                    
------------------------------------------------------------------------------------------------------
-Sub-Aggregate Group       | ATT             | SE     | p-val  | JKNIFE SE  | JKNIFE p-val | RI p-val
---------------------------|-----------------|--------|--------|------------|--------------|---------|
-1991                      |0.0529100        | 0.024  | 0.031  | .          | .            |0.525    |
---------------------------|-----------------|--------|--------|------------|--------------|---------|
-1993                      |0.0235928        | 0.019  | 0.204  | .          | .            |0.685    |
---------------------------|-----------------|--------|--------|------------|--------------|---------|
-1996                      |0.0564351        | 0.030  | 0.057  | .          | .            |0.505    |
---------------------------|-----------------|--------|--------|------------|--------------|---------|
-1997                      |0.0711167        | 0.027  | 0.009  | 0.026      | 0.008        |0.208    |
---------------------------|-----------------|--------|--------|------------|--------------|---------|
-1998                      |0.0485436        | 0.039  | 0.215  | 0.084      | 0.565        |0.484    |
---------------------------|-----------------|--------|--------|------------|--------------|---------|
-1999                      |0.0120440        | 0.021  | 0.563  | .          | .            |0.868    |
---------------------------|-----------------|--------|--------|------------|--------------|---------|
-2000                      |-0.0330623       | 0.098  | 0.736  | 0.097      | 0.734        |0.687    |
---------------------------|-----------------|--------|--------|------------|--------------|---------|
+undid_stage_three, dir_path("C:/Users/User/Documents/Files From Silos") seed(1)
+Completed 500 of 999 permutations
+
+undid: Sub-Aggregate ATTs
+----------------------------------------------------------------------
+               |                            Jackknife  Jackkn.      RI
+Treatment Time |      ATT       SE   p-val         SE    p-val   p-val
+---------------+------------------------------------------------------
+1991           |   0.0545   0.0228   0.041          .        .   0.475
+1993           |   0.0241   0.0152   0.157          .        .   0.694
+1996           |   0.0606   0.0258   0.079          .        .   0.477
+1997           |   0.0707   0.0242   0.022     0.0258    0.008   0.238
+1998           |   0.0491   0.0340   0.209     0.0787    0.536   0.477
+1999           |   0.0119   0.0052   0.264          .        .   0.889
+2000           |  -0.0365   0.0338   0.476     0.0985    0.713   0.691
+----------------------------------------------------------------------
 
 ------------------------------
    undid: Aggregate Results
 ------------------------------
-Aggregation: g
+Adoption: staggered
+Aggregation: cohort
 Weighting: both
-Aggregate ATT: .04582252
-Standard error: .01440005
-p-value: .01902511
-Jackknife SE: .01520398
-Jackknife p-value: .00404305
-RI p-value: .14614615
+Covariates: none
+Periods: 1 year, from 1989 to 2000
+Aggregate ATT: .04625188
+Standard error: .01156683
+p-value: .0071298
+Jackknife SE: .01508832
+Jackknife p-value: .00350035
+RI p-value: .134
 Permutations: 999
 
+. return list
 
-. matrix list r(undid)
+scalars:
+                r(att) =  .0462518783817467
+                 r(se) =  .0115668256385549
+                  r(p) =  .0071298005717587
+               r(jkse) =  .0150883157370733
+                r(jkp) =  .0035003548132682
+                r(rip) =  .134
+              r(nperm) =  999
+              r(perms) =  999
 
-r(undid)[7,7]
-              ATT           SE         pval    JKNIFE_SE  JKNIFE_pval      RI_pval            W
-1991    .05290996    .02439807    .03067544            .            .    .52452452    .20179564
-1993    .02359277    .01855183    .20435664            .            .    .68468468    .19153484
-1996    .05643511    .02950858    .05718608            .            .     .5045045    .07567336
-1997    .07111675    .02705265    .00935306    .02574683    .00801206    .20820821    .32107738
-1998    .04854361    .03891876    .21458048    .08378975    .56495417    .48448448    .10859342
-1999    .01204398    .02073484    .56292977            .            .    .86786787    .03548525
-2000   -.03306235    .09756409    .73643097    .09660284    .73359709    .68668669     .0658401
+macros:
+           r(adoption) : "staggered"
+                r(agg) : "cohort"
+     r(implementation) : "blended"
+            r(weights) : "both"
+         r(covariates) : "none"
+             r(period) : "1 year"
+         r(start_date) : "1989"
+           r(end_date) : "2000"
 
+matrices:
+              r(undid) :  7 x 7
+             r(att_rt) :  41 x 6
+```
 
-. di r(att)
-.04582252
+The jackknife leaves out one silo at a time. It needs at least two treated and two control silos, also for each sub-aggregate ATT. The matrix `r(att_rt)` contains the ATT(r,t)'s.
 
-. di r(se)
-.01440005
-
-. di r(p)
-.01902511
-
-. di r(jkse)
-.01520398
-
-. di r(jkp)
-.00404305
-
-. di r(rip)
-.14614615
-
-
-. di r(nperm)
-999
+With different policies:
+```stata
+undid_stage_three, dir_path("C:/Users/User/Documents/Files From Silos") agg("policy_cohort") ///
+    treated_policies(71 A 58 A 64 A 59 B 85 B 57 B 72 B 61 B 34 B 88 B) combine_policies(1)
 ```
 
 #### 5. `undid_plot` - Plots parallel trends figures or event study plots
@@ -307,13 +338,18 @@ Combines all of the `trends_data_silo_name.csv` files and uses this data to plot
   A string specifying the filepath to the folder containing all of the `trends_data_silo_name.csv`'s.
 
 - **plot** (*string, optional*):
-  Specifies the type of plot to make. Options are: "agg", "dis", "silo", or "event". Defaults to "agg".
+  Specifies the type of plot to make. Defaults to "agg". Options are:
+  - "agg": the average of the treated silos and the average of the control silos.
+  - "dis" (or "conditional"): every silo.
+  - "silo": every treated silo and the average of the control silos.
+  - "event": event study plot.
+  - "conditional2": the change of each treated silo since the period before treatment, next to that of its control silos. With implementation "region", the gap from the treatment on is ATT(r,t).
 
 - **weights** (*int, optional*):
   Either 1 (true) or 0 (false), which determines whether or not the weights should be used. Defaults to 1.
 
 - **covariates** (*int, optional*):
-  either 1 (true) or 0 (false), which specifies whether to use the `mean_outcome` column or the `mean_outcome_residualized` column from the trends data CSV files while plotting. Setting to 0 (false) selects the `mean_outcome` column and 1 (true) selects the `mean_outcome_residualized` column. Defaults to 0 (false).
+  Either 1 (true) or 0 (false), which specifies whether to plot the covariate-adjusted mean outcomes. Defaults to 0 (false).
 
 - **omit** (*string, optional*):
   Silo names separated by spaces, indicating any silos to omit from the plot.
@@ -333,13 +369,31 @@ Combines all of the `trends_data_silo_name.csv` files and uses this data to plot
 - **event_window** (*numlist, optional*):
   If supplied, determines the periods before (the first value) and the periods after (the second value) the event that should be included in the plot.
 
+- **groupmin** (*int, optional*):
+  Confidence intervals of the event study plot are only drawn for estimates from at least this number of treated silos. Defaults to 3.
+
 - **hc** (*int, optional*):
-  An integer, either 0, 1, 2, 3, or 4, which specifies the heteroskedasticity-consistent covariance matrix estimator (HCCME) to use for event study standard errors. Defaults to 3.
+  An integer, either 0, 1, 2, 3, or 4, which specifies the heteroskedasticity-consistent covariance matrix estimator (HCCME) to use for event study standard errors. Defaults to 1.
+
+- **treated_silos** (*string, optional*):
+  The treated silos to show when the 'plot' argument is set to "conditional2". Defaults to all of them.
+
+- **controls** (*string, optional*):
+  Either "average" (default) or "separate": whether "conditional2" shows the average of the control silos or every control silo.
+
+- **notyet** (*int, optional*):
+  Either 1 (true) or 0 (false). If 1, "conditional2" also uses silos that are treated later as controls before their treatment. Defaults to 0.
 ```stata
 undid_plot, dir_path("C:/Users/User/Documents/Files From Silos") plot("event") ci(0.90) event_window(-7 7)
 ```
 
 ![event study plot](./images/event_study.png)
+
+```stata
+undid_plot, dir_path("C:/Users/User/Documents/Files From Silos") plot("conditional2") treated_silos(71 58 64 59)
+```
+
+![changes since the period before treatment](./images/conditional2.png)
 
 ### Appendix
 

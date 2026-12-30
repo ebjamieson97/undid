@@ -1,0 +1,4 @@
+silo_name,gvar,treat,diff_times,gt,RI,start_time,end_time,weights,diff_estimate,diff_var,diff_estimate_covariates,diff_var_covariates,covariates,date_format,freq,n,n_t,anonymize_size,treatment_times,implementation
+38,2002,1,2002;2001,2002;2002,0,2000,2002,att,0.1352475,0.330851890353125,0.307364498311721,0.252613551802143,x1;x2,yyyy,1 year,NA,8,NA,2001;2002,blended
+38,2001,-1,2001;2000,2001;2001,1,2000,2002,att,1.05135170454545,0.359475671827125,0.790240807770178,0.159762898638556,x1;x2,yyyy,1 year,NA,8,NA,2001;2002,blended
+38,2001,-1,2002;2000,2001;2002,1,2000,2002,att,1.18659920454545,0.472760150697897,1.10205055490105,0.215078421277384,x1;x2,yyyy,1 year,NA,8,NA,2001;2002,blended

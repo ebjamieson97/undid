@@ -38,7 +38,11 @@ illustrate treatment effect dynamics.
 {cmd:control_colours(}{it:string}{cmd:)}
 {cmd:ci(}{it:real}{cmd:)}
 {cmd:event_window(}{it:numlist}{cmd:)}
-{cmd:hc(}{it:integer}{cmd:)}]
+{cmd:hc(}{it:integer}{cmd:)}
+{cmd:groupmin(}{it:integer}{cmd:)}
+{cmd:treated_silos(}{it:string}{cmd:)}
+{cmd:controls(}{it:string}{cmd:)}
+{cmd:notyet(}{it:integer}{cmd:)}]
 {p_end}
 
 {title:Parameters}
@@ -50,9 +54,9 @@ illustrate treatment effect dynamics.
 {synopt:{opt dir_path(string)}}filepath to folder containing trends data CSV files from stage two{p_end}
 
 {syntab:Plot Type and Options}
-{synopt:{opt plot(string)}}plot type: "agg", "dis", "silo", or "event" (default: "agg"){p_end}
+{synopt:{opt plot(string)}}plot type: "agg", "dis", "silo", "event", or "conditional2" (default: "agg"){p_end}
 {synopt:{opt weights(integer)}}use weights from trends data: 1 = yes, 0 = no (default: 1){p_end}
-{synopt:{opt covariates(integer)}}use covariate-adjusted means: 1 = use mean_outcome_residualized, 0 = use mean_outcome (default: 0){p_end}
+{synopt:{opt covariates(integer)}}use covariate-adjusted mean outcomes: 1 = yes, 0 = no (default: 0){p_end}
 
 {syntab:Silo Selection}
 {synopt:{opt omit(string)}}space-separated list of silos to exclude from plot{p_end}
@@ -65,7 +69,13 @@ illustrate treatment effect dynamics.
 {syntab:Event Study Options}
 {synopt:{opt ci(real)}}confidence level for event study plots, 0-1; 0 disables confidence intervals (default: 0.95){p_end}
 {synopt:{opt event_window(numlist)}}two numbers specifying [periods before, periods after] treatment to display (default: all periods){p_end}
-{synopt:{opt hc(integer)}}heteroskedasticity-consistent covariance matrix estimator for event study standard errors: 0, 1, 2, 3, or 4 (default: 3){p_end}
+{synopt:{opt hc(integer)}}heteroskedasticity-consistent covariance matrix estimator for event study standard errors: 0, 1, 2, 3, or 4 (default: 1){p_end}
+{synopt:{opt groupmin(integer)}}only draw confidence intervals for estimates from at least this number of treated silos (default: 3){p_end}
+
+{syntab:Options of conditional2}
+{synopt:{opt treated_silos(string)}}treated silos to show (default: all of them){p_end}
+{synopt:{opt controls(string)}}"average" shows the average of the control silos, "separate" every control silo (default: "average"){p_end}
+{synopt:{opt notyet(integer)}}also use silos that are treated later as controls before their treatment: 1 = yes, 0 = no (default: 0){p_end}
 {synoptline}
 {p2colreset}{...}
 
@@ -82,7 +92,7 @@ The {cmd:plot()} option determines which type of visualization is created:
 treated and control groups over time. All treated silos are averaged into one line, and all 
 control silos are averaged into another line.{p_end}
 
-{synopt:{bf:dis}}Parallel trends plot. Shows separate trend lines for every 
+{synopt:{bf:dis} (or {bf:conditional})}Parallel trends plot. Shows separate trend lines for every 
 individual silo, with each silo displayed as its own line.{p_end}
 
 {synopt:{bf:silo}}Shows individual trend lines for each 
@@ -90,6 +100,10 @@ treated silo, with all control silos averaged together into a single control lin
 
 {synopt:{bf:event}}Event study plot. Shows treatment effects by periods relative to treatment 
 with confidence intervals.{p_end}
+
+{synopt:{bf:conditional2}}One panel for each treated silo: its change since the period before 
+treatment, next to that of its control silos. With implementation "region", the gap between the lines 
+from the treatment on is ATT(r,t).{p_end}
 
 {synoptline}
 {p2colreset}{...}
@@ -145,6 +159,12 @@ Shows individual trend lines for treated silos (except California and Texas if t
 and an averaged control line.{p_end}
 
 {pstd}
+{bf:Changes since the period before treatment:}{p_end}
+
+{phang2}{cmd:. undid_plot, dir_path("output/stage_two/") plot("conditional2") ///}{p_end}
+{phang2}{cmd:    treated_silos("71 58")}{p_end}
+
+{pstd}
 {bf:Custom color scheme:}{p_end}
 
 {phang2}{cmd:. undid_plot, dir_path("output/stage_two/") plot("silo") ///}{p_end}
@@ -174,10 +194,10 @@ To cite the {cmd:undid} Stata package:{p_end}
 
 {pstd}
 Eric Jamieson (2026). undid: Difference-in-Differences with Unpoolable Data. 
-Stata package version 2.0.0. {browse "https://github.com/ebjamieson97/undid"}{p_end}
+Stata package version 3.0.0. {browse "https://github.com/ebjamieson97/undid"}{p_end}
 
 {* undid_plot                                         }
 {* written by Eric Jamieson                           }
-{* version 2.0.0 2026-02-16                           }
+{* version 3.0.0 2026-12-29                           }
 
 {smcl}

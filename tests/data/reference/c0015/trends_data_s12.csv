@@ -1,0 +1,6 @@
+silo_name,treatment_time,time,mean_outcome,lambda_covariates,covariates,date_format,freq,n,diff_var,diff_var_covariates,weights,anonymize_size,implementation
+s12,2003,2000,6.88837416666667,6.71970641144036,x1;x2,yyyy,1 year,12,NA,NA,both,NA,region
+s12,2003,2001,7.144538,6.89495433025927,x1;x2,yyyy,1 year,5,NA,NA,both,NA,region
+s12,2003,2002,7.06592375,7.26483780027878,x1;x2,yyyy,1 year,8,NA,NA,both,NA,region
+s12,2003,2003,7.17346272727273,7.26178376905631,x1;x2,yyyy,1 year,11,NA,NA,both,NA,region
+s12,2003,2004,8.4583925,7.7551224358452,x1;x2,yyyy,1 year,12,NA,NA,both,NA,region

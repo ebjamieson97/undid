@@ -1,14 +1,15 @@
 d 'UNDID': Difference-in-differences with unpoolable data
 d 
-d A framework for estimating difference-in-differences with unpoolable data, based on Karim, Webb, Austin, and Strumpf (2025)
+d A framework for estimating difference-in-differences with unpoolable data, based on Karim, Webb, Austin, and Strumpf (2026)
 d <doi:10.48550/arXiv.2403.15910>. Supports common or staggered adoption, multiple groups, and the inclusion of covariates.
-d Also computes p-values for the aggregate average treatment effect on the treated via the randomization inference procedure
+d Also computes jackknife standard errors and p-values for the aggregate average treatment effect on the treated via the randomization inference procedure
 d described in MacKinnon and Webb (2020) <doi:10.1016/j.jeconom.2020.04.024>.
 d
 d
 d KW: undid
 d KW: unpoolable data
 d KW: difference in differences
+d KW: randomization inference
 d
 d
 d Requires: Stata 16 or later
@@ -17,8 +18,17 @@ d Author: Eric Jamieson
 d Support: ericbrucejamieson@gmail.com
 d 
 d
-f package_functions/helpers/_parse_string_to_date.ado
-f package_functions/helpers/_parse_date_to_string.ado
+f package_functions/helpers/_undid_mata.ado
+f package_functions/mata/undid_helpers.mata
+f package_functions/mata/undid_periods.mata
+f package_functions/mata/undid_stage_one.mata
+f package_functions/mata/undid_first_stage.mata
+f package_functions/mata/undid_stage_two.mata
+f package_functions/mata/undid_inference.mata
+f package_functions/mata/undid_common_adoption.mata
+f package_functions/mata/undid_staggered_adoption.mata
+f package_functions/mata/undid_stage_three.mata
+f package_functions/mata/undid_plot.mata
 f package_functions/stage_one/undid_init.ado
 f package_functions/stage_one/undid_init.sthlp
 f package_functions/stage_one/undid_diff.ado
