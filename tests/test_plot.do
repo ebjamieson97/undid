@@ -17,6 +17,23 @@ undid_plot, dir_path("data/staggered") plot(event) ci(0)
 undid_plot, dir_path("data/staggered") plot(conditional2) treated_silos(71 58) controls(separate) notyet(1)
 undid_plot, dir_path("data/staggered") plot(silo) omit(71) treated_colours(red blue) control_colours(green)
 
+// The default has one line for each of the 12 silos
+undid_plot, dir_path("data/staggered")
+frame create trends
+frame create points
+local dir_path "data/staggered"
+local covariates 0
+local notyet 0
+local weights 1
+local groupmin 3
+local hc 1
+local ci .95
+local plot ""
+mata: und_plot("trends", "points")
+assert "`plot'" == "conditional" & `n_lines' == 12
+frame drop trends
+frame drop points
+
 // Errors
 fails_with "only available for staggered adoption" : undid_plot, dir_path("data/common") plot(conditional2)
 fails_with "are not treated silos" : undid_plot, dir_path("data/staggered") plot(conditional2) treated_silos(73)

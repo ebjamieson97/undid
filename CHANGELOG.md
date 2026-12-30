@@ -24,6 +24,7 @@ Version 3.0.0 matches version 4.0.0 of the R package [undidR](https://github.com
   * leaves out observations with missing values, with a warning, instead of stopping,
   * warns about covariates that it leaves out because they are collinear.
 * `undid_plot`:
+  * now draws one line for every silo by default, `plot("conditional")`, as in R and Python. The control silos are grey and share one entry of the legend. The averages of the treated and of the control silos, the default before, are `plot("agg")`. `"dis"` still works as another name for `"conditional"`,
   * has the new plot type `"conditional2"`, which shows the change of each treated silo since the period before treatment next to that of its control silos, with the options `treated_silos()`, `controls()`, and `notyet()`,
   * only draws event study confidence intervals for estimates from at least three treated silos (option `groupmin()`),
   * now uses HC1 standard errors by default, like `undid_stage_three`.

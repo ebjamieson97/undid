@@ -38,15 +38,17 @@ program define undid_plot
             // ------------------------- Parallel trends plots of the outcomes -------------------- //
             // ------------------------------------------------------------------------------------ //
 
-            if inlist("`plot'", "agg", "dis", "silo") {
+            if inlist("`plot'", "agg", "conditional", "silo") {
                 if "`treated_colours'" == "" {
                     local treated_colours "cranberry maroon red orange_red dkorange sienna brown gold pink magenta purple"
                 }
+                // With a line for every silo, the control silos are grey and share one entry of the legend
+                local grey = ("`plot'" == "conditional" & "`control_colours'" == "")
                 if "`control_colours'" == "" {
                     local control_colours "navy dknavy blue midblue ltblue teal dkgreen emerald forest_green mint cyan"
                 }
                 if "`plot'" == "agg" local subtitle "Plot Type: Aggregated"
-                if "`plot'" == "dis" local subtitle "Plot Type: Disaggregated"
+                if "`plot'" == "conditional" local subtitle "Plot Type: Conditional"
                 if "`plot'" == "silo" local subtitle "Plot Type: Silo"
 
                 local lines ""
@@ -70,11 +72,20 @@ program define undid_plot
                         local suffix " (C)"
                     }
                     if "`plot'" == "agg" local suffix ""
-                    local lines `"`lines' (connected y x if line == `i', lwidth(medthick) lpattern(solid) lcolor(`colour') mcolor(`colour') msize(small) msymbol(`symbol'))"'
+                    if "`plot'" == "conditional" & `treated_`i'' local suffix " (`start_`i'')"
+                    local width "medthick"
+                    if `grey' & !`treated_`i'' {
+                        local colour "gs12"
+                        local width "thin"
+                    }
+                    local lines `"`lines' (connected y x if line == `i', lwidth(`width') lpattern(solid) lcolor(`colour') mcolor(`colour') msize(small) msymbol(`symbol'))"'
                     local ++plotted
-                    local legend_order `"`legend_order' `plotted' "`line_`i''`suffix'""'
+                    if !(`grey' & !`treated_`i'') local legend_order `"`legend_order' `plotted' "`line_`i''`suffix'""'
+                    else if `n_control' == 1 local legend_order `"`legend_order' `plotted' "Control silos""'
                 }
-                local ncols = min(5, max(2, ceil(`plotted' / 10)))
+                local n_entries = `plotted'
+                if `grey' local n_entries = `n_treated' + (`n_control' > 0)
+                local ncols = min(5, max(2, ceil(`n_entries' / 3)))
                 twoway `lines', `treatment_lines' ///
                        xlabel(`period_labels', `grid') ylabel(, `grid') ///
                        legend(order(`legend_order') position(6) ring(1) cols(`ncols') `legend_look') ///
@@ -138,7 +149,7 @@ end
 /*--------------------------------------*/
 /* Change Log */
 /*--------------------------------------*/
-*3.0.0 - added plot("conditional2") with the changes since the period before treatment, and the options treated_silos, notyet, controls and groupmin. The covariates option uses lambda_covariates. Confidence intervals of event studies need at least 3 silos by default, and hc defaults to 1 as in undid_stage_three
+*3.0.0 - the default is now plot("conditional") with a line for every silo (previously "agg"); "dis" is another name for it. Added plot("conditional2") with the changes since the period before treatment, and the options treated_silos, notyet, controls and groupmin. The covariates option uses lambda_covariates. Confidence intervals of event studies need at least 3 silos by default, and hc defaults to 1 as in undid_stage_three
 *2.0.1 - made the HCCME computation more efficient
 *2.0.0 - changed the args include_silos and omit_silos to only and omit, respectively, to better align with the undid_stage_three Stata function (as well as the R package). Also added hc arg.
 *1.1.0 - now shows which silo-year combinations have missing values of mean_outcome or mean_outcome_residualized before dropping them

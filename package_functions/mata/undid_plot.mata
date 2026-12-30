@@ -17,11 +17,11 @@ void und_plot(string scalar data_frame, string scalar plot_frame)
     string scalar plot, folder, controls
     real colvector period, own, silo, keep, starts
     real scalar weights, groupmin, hc, ci, step, i
-    plot = und_option("plot", "agg", ("agg", "dis", "conditional", "silo", "event", "conditional2"))
-    if (plot == "conditional") plot = "dis"
+    plot = und_option("plot", "conditional", ("conditional", "conditional2", "event", "agg", "silo", "dis"))
+    if (plot == "dis") plot = "conditional"         // (its name in earlier versions)
     st_local("plot", plot)
     controls = und_option("controls", "average", ("average", "separate"))
-    weights = und_flag("weights")
+    weights = und_flag("weights") & plot != "conditional"         // (which has no averages)
     groupmin = strtoreal(st_local("groupmin"))
     if (groupmin < 1) und_error("groupmin must be a positive integer.")
     hc = strtoreal(st_local("hc"))
@@ -102,9 +102,9 @@ void und_plot_levels(string scalar frame, string scalar plot, struct und_trends 
                      real colvector period, real colvector treated, real colvector shown)
 {
     // The outcomes in levels: averages of the treated and of the control silos (agg), of the control
-    // silos only (silo), or none (dis). The lines are numbered, and the macros line_# have their names.
+    // silos only (silo), or none (conditional). The lines are numbered, and the macros line_# have their names.
     real matrix values, sums
-    real colvector line, keep, cell
+    real colvector line, keep, cell, start
     string colvector names
     real scalar i
     if (plot == "agg") {
@@ -117,6 +117,11 @@ void und_plot_levels(string scalar frame, string scalar plot, struct und_trends 
         names = silos
         if (plot == "silo") names = names :* treated + "Control Silos" :* !treated
         names = uniqrows((names, strofreal(treated)))[., 1]
+        // One line for every silo: first the control silos, then the treated ones by treatment time
+        if (plot == "conditional") {
+            start = trends.treatment[und_match(silos, trends.silo)]
+            names = silos[order((treated, start, (1::rows(silos))), (1, 2, 3))]
+        }
         line = und_match((plot == "silo" ? silos :* treated + "Control Silos" :* !treated : silos), names)
     }
     keep = und_which(shown[silo])
@@ -127,6 +132,7 @@ void und_plot_levels(string scalar frame, string scalar plot, struct und_trends 
     st_local("n_lines", strofreal(rows(names)))
     for (i = 1; i <= rows(names); i++) {
         st_local("line_" + strofreal(i), names[i])
+        if (plot == "conditional") st_local("start_" + strofreal(i), trends.treatment_text[und_match(names[i], trends.silo)])
         st_local("treated_" + strofreal(i), strofreal(any(select(treated, line :== i))))
     }
 }

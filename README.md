@@ -338,9 +338,9 @@ Combines all of the `trends_data_silo_name.csv` files and uses this data to plot
   A string specifying the filepath to the folder containing all of the `trends_data_silo_name.csv`'s.
 
 - **plot** (*string, optional*):
-  Specifies the type of plot to make. Defaults to "agg". Options are:
+  Specifies the type of plot to make. Defaults to "conditional". Options are:
+  - "conditional" (or "dis"): every silo, with the control silos in grey.
   - "agg": the average of the treated silos and the average of the control silos.
-  - "dis" (or "conditional"): every silo.
   - "silo": every treated silo and the average of the control silos.
   - "event": event study plot.
   - "conditional2": the change of each treated silo since the period before treatment, next to that of its control silos. With implementation "region", the gap from the treatment on is ATT(r,t).
@@ -358,10 +358,10 @@ Combines all of the `trends_data_silo_name.csv` files and uses this data to plot
   Silo names separated by spaces, indicating to only include these silos in the plot.
 
 - **treated_colours** (*string, optional*):
-  Different colours seprated by spaces, used to select the colours used for treated silos when the 'plot' argument is set to either "silo" or "dis". Defaults to "cranberry maroon red orange_red dkorange sienna brown gold pink magenta purple".
+  Different colours seprated by spaces, used to select the colours used for treated silos when the 'plot' argument is set to either "silo" or "conditional". Defaults to "cranberry maroon red orange_red dkorange sienna brown gold pink magenta purple".
 
 - **control_colours** (*string, optional*):
-  Different colours seprated by spaces, used to select the colours used for control silos when the 'plot' argument is set to either "silo" or "dis". Defaults to "navy dknavy blue midblue ltblue teal dkgreen emerald forest_green mint cyan".
+  Different colours seprated by spaces, used to select the colours used for control silos when the 'plot' argument is set to either "silo" or "conditional". By default, "conditional" shows them in grey. The other plots default to "navy dknavy blue midblue ltblue teal dkgreen emerald forest_green mint cyan".
 
 - **ci** (*real, optional*):
   Between 0 and 1, used to indicate the confidence interval for event study plots, i.e. when the 'plot' argument is set to  "event". Setting to 0 toggles off the confidence intervals. Defaults to 0.95.

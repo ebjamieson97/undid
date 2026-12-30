@@ -54,7 +54,7 @@ illustrate treatment effect dynamics.
 {synopt:{opt dir_path(string)}}filepath to folder containing trends data CSV files from stage two{p_end}
 
 {syntab:Plot Type and Options}
-{synopt:{opt plot(string)}}plot type: "agg", "dis", "silo", "event", or "conditional2" (default: "agg"){p_end}
+{synopt:{opt plot(string)}}plot type: "conditional", "conditional2", "event", "agg", or "silo" (default: "conditional"){p_end}
 {synopt:{opt weights(integer)}}use weights from trends data: 1 = yes, 0 = no (default: 1){p_end}
 {synopt:{opt covariates(integer)}}use covariate-adjusted mean outcomes: 1 = yes, 0 = no (default: 0){p_end}
 
@@ -64,7 +64,7 @@ illustrate treatment effect dynamics.
 
 {syntab:Appearance}
 {synopt:{opt treated_colours(string)}}space-separated list of colors for treated silos (default: "cranberry maroon red orange_red dkorange sienna brown gold pink magenta purple"){p_end}
-{synopt:{opt control_colours(string)}}space-separated list of colors for control silos (default: "navy dknavy blue midblue ltblue teal dkgreen emerald forest_green mint cyan"){p_end}
+{synopt:{opt control_colours(string)}}space-separated list of colors for control silos (default: grey for "conditional", otherwise "navy dknavy blue midblue ltblue teal dkgreen emerald forest_green mint cyan"){p_end}
 
 {syntab:Event Study Options}
 {synopt:{opt ci(real)}}confidence level for event study plots, 0-1; 0 disables confidence intervals (default: 0.95){p_end}
@@ -88,12 +88,12 @@ The {cmd:plot()} option determines which type of visualization is created:
 {synopthdr:Plot Option}
 {synoptline}
 
-{synopt:{bf:agg}}Aggregated trends plot (default). Shows weighted average trends for 
+{synopt:{bf:conditional}}Parallel trends plot (default). Shows separate trend lines for every 
+individual silo, with the control silos in grey. {bf:dis} is another name for it.{p_end}
+
+{synopt:{bf:agg}}Aggregated trends plot. Shows weighted average trends for 
 treated and control groups over time. All treated silos are averaged into one line, and all 
 control silos are averaged into another line.{p_end}
-
-{synopt:{bf:dis} (or {bf:conditional})}Parallel trends plot. Shows separate trend lines for every 
-individual silo, with each silo displayed as its own line.{p_end}
 
 {synopt:{bf:silo}}Shows individual trend lines for each 
 treated silo, with all control silos averaged together into a single control line.{p_end}
@@ -116,12 +116,12 @@ For more examples and sample data, please visit the GitHub repository:{p_end}
 {browse "https://github.com/ebjamieson97/undid"}{p_end}
 
 {pstd}
-{bf:Basic aggregated plot:}{p_end}
+{bf:Basic parallel trends plot:}{p_end}
 
 {phang2}{cmd:. undid_plot, dir_path("output/stage_two/")}{p_end}
 
 {pstd}
-Creates a trends plot showing weighted average trends for treated vs control groups.{p_end}
+Creates a parallel trends plot with one line for every silo.{p_end}
 
 {pstd}
 {bf:Event study plot with 95% confidence intervals:}{p_end}
@@ -141,9 +141,9 @@ Creates an event study plot showing treatment effects over time with 95% confide
 Shows 5 periods before through 10 periods after treatment with 90% confidence intervals.{p_end}
 
 {pstd}
-{bf:Disaggregated plot with covariate adjustment:}{p_end}
+{bf:Parallel trends plot with covariate adjustment:}{p_end}
 
-{phang2}{cmd:. undid_plot, dir_path("output/stage_two/") plot("dis") covariates(1)}{p_end}
+{phang2}{cmd:. undid_plot, dir_path("output/stage_two/") plot("conditional") covariates(1)}{p_end}
 
 {pstd}
 Shows separate trend lines for every silo using covariate-adjusted outcome means.{p_end}
