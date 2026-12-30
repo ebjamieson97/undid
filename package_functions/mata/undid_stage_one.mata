@@ -48,8 +48,7 @@ void und_init()
 void und_check_init(string matrix init)
 {
     // Checks of the silo names (column 1), start times, end times, and treatment times (column 4)
-    string colvector repeated, treatments, separators
-    string matrix dates
+    string colvector repeated, treatments, dates, patterns
     if (rows(init) < 2) und_error("There must be at least two silos.")
     if (any(init[|1, 1 \ ., 4|] :== "")) und_error("There are missing values in the names or the times of the silos.")
     repeated = init[., 1]
@@ -63,11 +62,16 @@ void und_check_init(string matrix init)
     treatments = select(init[., 4], init[., 4] :!= "control")
     if (rows(treatments) == 0) und_error("At least one treatment_time must be a date instead of control.")
 
-    // All dates in the same format. Months such as 2000m1 can have one or two digits.
+    repeated = select(init[., 1], strpos(init[., 1], "/") :| strpos(init[., 1], "\"))
+    if (rows(repeated)) {
+        und_error("The following silo names have a slash: " + und_join(repeated) + ". The names are used as file names, so they cannot " +
+                  "contain / or \.")
+    }
+
+    // Dates in the same format have the same separators. Days and months can have one or two digits, such as 1/1/2000.
     dates = init[1, 2] \ init[1, 3] \ treatments
-    dates = dates :+ ((strlen(dates) :== 6) :& (substr(dates, 5, 1) :== "m")) :* " "
-    separators = strofreal(strpos(dates, "/")) :+ " " :+ strofreal(strpos(dates, "-"))
-    if (rows(und_unique(strofreal(strlen(dates)))) > 1 | rows(und_unique(separators)) > 1) {
+    patterns = ustrregexra(ustrregexra(dates, "(?<![0-9])[0-9]{1,2}(?![0-9])", "0"), "[0-9]", "0")
+    if (rows(und_unique(ustrregexra(patterns, "[A-Za-z]", "a"))) > 1) {
         und_error("All dates must be written in the same date format.")
     }
 }
@@ -95,6 +99,14 @@ string scalar und_implementation(string scalar text)
     if (rows(chosen) == 1) if (chosen == "both" | chosen == "all") return("blended;region")
     if (any((chosen :!= "blended") :& (chosen :!= "region"))) und_error("implementation must be blended, region, or both.")
     return(und_join(chosen, ";"))
+}
+
+string scalar und_covariate_list(string scalar text)
+{
+    // The covariates in an init.csv, which can be separated by semicolons or by commas, as "a;b"
+    string colvector names
+    names = strtrim(tokens(strpos(text, ";") ? text : subinstr(text, ",", ";"), ";")')
+    return(und_join(select(names, (names :!= ";") :& (names :!= "")), ";"))
 }
 
 void und_diff(string scalar frame)
@@ -157,7 +169,7 @@ void und_diff(string scalar frame)
 
     // The rows. The columns that the silos fill in are missing.
     covariates = und_join(und_names(st_local("covariates"), ""), ";")
-    if (covariates == "" & und_has_column(csv, "covariates")) covariates = und_column(csv, "covariates")[1]
+    if (covariates == "" & und_has_column(csv, "covariates")) covariates = und_covariate_list(und_column(csv, "covariates")[1])
     if (covariates == "") covariates = "none"
     if (common) {
         n = rows(silos)

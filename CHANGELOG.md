@@ -30,5 +30,8 @@ Version 3.0.0 matches version 4.0.0 of the R package [undidR](https://github.com
   * now uses HC1 standard errors by default, like `undid_stage_three`.
 * `undid_stage_three` also returns the ATT(r,t)'s in `r(att_rt)`, the ATTs of the policies in `r(policies)`, and the settings.
 * `undid_stage_three` stops if the folder has two files of the same silo, such as a file that was downloaded twice, and warns about names in `only()` and `omit()` that are not silos in the data.
+* `undid_stage_three` warns about silos that are left out because only one of their two files is in the folder, and stops if the files of some silos were made with another `empty_diff_df.csv` that has other periods. Before, it gave an ATT without saying so.
+* Dates can have days and months with one digit, such as 1/1/2000. The covariates in the `init.csv` can be separated by semicolons or commas.
+* `undid_plot` shows fewer labels of periods if they are long, so that they do not overlap.
 * Silo names can contain spaces.
 * All commands are faster. With 51 silos and 12 years, stage two for all silos takes 2.3 seconds instead of 25, and stage three 0.8 seconds instead of 7.

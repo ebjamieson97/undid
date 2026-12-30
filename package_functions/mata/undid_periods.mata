@@ -42,6 +42,10 @@ real colvector und_parse_dates(string colvector text, string scalar date_format)
     s = strlower(strtrim(text))
     if (rows(s) == 0) return(J(0, 1, .))
     d = J(rows(s), 1, 1)
+    // Days and months can have one digit, such as 1/1/2000 or 1jan2000
+    if (strpos(date_format, "/") | strpos(date_format, "-") | date_format == "ddmonyyyy") {
+        s = ustrregexra(s, "(?<![0-9])([0-9])(?![0-9])", "0$1")
+    }
     if (date_format == "yyyy") {
         y = strtoreal(s) :/ (strlen(s) :== 4)
         m = d
@@ -60,7 +64,8 @@ real colvector und_parse_dates(string colvector text, string scalar date_format)
     else {
         // The places of the year, month and day are those of the letters in the format
         pattern = date_format
-        y = strtoreal(substr(s, strpos(pattern, "yyyy"), 4)) :/ (strlen(s) :== strlen(pattern))
+        y = strtoreal(substr(s, strpos(pattern, "yyyy"), 4)) :/
+            ((strlen(s) :== strlen(pattern)) :& (ustrregexra(s, "[0-9]", "") :== subinstr(subinstr(subinstr(pattern, "y", ""), "m", ""), "d", "")))
         m = strtoreal(substr(s, strpos(pattern, "mm"), 2))
         if (strpos(pattern, "dd")) d = strtoreal(substr(s, strpos(pattern, "dd"), 2))
     }

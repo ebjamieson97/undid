@@ -36,13 +36,9 @@ void und_plot(string scalar data_frame, string scalar plot_frame)
     if (!trends.any_rows) und_error("No trends_data_*.csv files found in: " + folder)
     silos = und_unique(trends.silo)
     keep = J(rows(trends.silo), 1, 1)
-    chosen = und_names(st_local("only"), silos)
-    unknown = select(chosen, und_match(chosen, silos) :== 0)
-    if (rows(unknown)) und_error("The following silos in only() do not exist in the data: " + und_join(unknown))
+    chosen = und_chosen_silos("only", silos)
     if (rows(chosen)) keep = (und_match(trends.silo, chosen) :> 0)
-    chosen = und_names(st_local("omit"), silos)
-    unknown = select(chosen, und_match(chosen, silos) :== 0)
-    if (rows(unknown)) und_error("The following silos in omit() do not exist in the data: " + und_join(unknown))
+    chosen = und_chosen_silos("omit", silos)
     keep = keep :& (und_match(trends.silo, chosen) :== 0)
     if (!any(keep)) und_error("No data remaining after applying only() and omit().")
     und_keep_trends(trends, keep)
@@ -50,10 +46,6 @@ void und_plot(string scalar data_frame, string scalar plot_frame)
     // The periods are numbered, and labelled by their first day
     starts = uniqrows(trends.time)
     labels = trends.time_text[und_match(starts, trends.time)]
-    step = ceil(rows(starts) / 10)
-    unknown = J(0, 1, "")
-    for (i = 1; i <= rows(starts); i = i + step) unknown = unknown \ (strofreal(i) + " " + char(34) + labels[i] + char(34))
-    st_local("period_labels", und_join(unknown, " "))
     st_local("period_length", trends.freq)
 
     // The values that can be plotted
@@ -77,6 +69,14 @@ void und_plot(string scalar data_frame, string scalar plot_frame)
         if (rows(unknown)) und_error("The following are not treated silos in the data: " + und_join(unknown))
     }
     else chosen = select(silos, keep)
+
+    // As many labels of periods as fit next to each other, given their length and the number of panels
+    i = (plot == "conditional2" ? ceil(sqrt(rows(chosen))) : 1)
+    step = ceil(rows(starts) * (max(strlen(labels)) + 2) * i / 60)
+    unknown = J(0, 1, "")
+    for (i = 1; i <= rows(starts); i = i + step) unknown = unknown \ (strofreal(i) + " " + char(34) + labels[i] + char(34))
+    st_local("period_labels", und_join(unknown, " "))
+
     st_local("treatment_periods", und_join(strofreal(uniqrows(select(own, (own :> 0) :& (und_match(silos, chosen) :> 0))))', " "))
 
     if (plot == "event") und_plot_event(plot_frame, trends, silo, period, own, und_match(silos, chosen) :> 0, weights, groupmin, hc, ci)

@@ -105,6 +105,38 @@ foreach file of local files {
 quietly undid_stage_three, dir_path("`copies'") nperm(400)
 assert reldif(`att', r(att)) < 1e-12
 
+// A silo without one of its two files is left out, with a warning
+erase "`copies'/filled_diff_df_58.csv"
+warns_with "a trends_data CSV file but no filled_diff_df CSV file in the folder, so they are left out: 58" : ///
+    undid_stage_three, dir_path("`copies'") nperm(400)
+local att = r(att)
+quietly undid_stage_three, dir_path("data/staggered") omit(58) nperm(400)
+assert reldif(`att', r(att)) < 1e-12
+quietly undid_stage_three, dir_path("`copies'") implementation(region) nperm(400)
+erase "`copies'/trends_data_57.csv"
+warns_with "a filled_diff_df CSV file but no trends_data CSV file in the folder, so they are left out: 57" : ///
+    undid_stage_three, dir_path("`copies'") implementation(region) nperm(400)
+
+// A silo whose files have other periods
+file open csv using "`copies'/trends_data_57.csv", write text
+file write csv "silo_name,treatment_time,time,mean_outcome,lambda_covariates,covariates,date_format,freq,n,weights,implementation" _n
+forvalues year = 1989(2)1999 {
+    file write csv "57,1998,`year',1,1,none,yyyy,2 years,10,both,blended" _n
+}
+file close csv
+fails_with "made with another empty_diff_df.csv than those of the other silos, as they have other periods: 57" : ///
+    undid_stage_three, dir_path("`copies'")
+
+// Files that cannot be read
+file open csv using "`copies'/trends_data_57.csv", write text replace
+file write csv "silo_name;time;mean_outcome" _n "57;1989;1" _n
+file close csv
+fails_with "has semicolons between the values" : undid_stage_three, dir_path("`copies'")
+file open csv using "`copies'/trends_data_57.csv", write text replace
+file write csv "name,mean" _n "57,1" _n
+file close csv
+fails_with "trends_data_57.csv is not a trends data CSV file: it has no column silo_name" : undid_stage_three, dir_path("`copies'")
+
 // Errors and warnings
 local three undid_stage_three, dir_path("data/staggered")
 fails_with "agg must be one of" : `three' agg(state)

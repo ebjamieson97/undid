@@ -189,6 +189,7 @@ real matrix und_sums_by(real matrix values, real colvector group, real scalar n_
 // ---------------------------------------------------------------------------------------- //
 
 struct und_csv {
+    string scalar path
     string rowvector names        // the header
     string matrix values
 }
@@ -198,8 +199,17 @@ struct und_csv scalar und_read_csv(string scalar path, string scalar frame)
     // Read a CSV file as text, using the frame with this name
     struct und_csv scalar csv
     string scalar current
-    real scalar rc
+    string matrix header
+    real scalar rc, f
     if (!fileexists(path)) und_error("The file " + path + " could not be found.")
+    f = fopen(path, "r")
+    header = fget(f)
+    fclose(f)
+    if (rows(header) == 0) und_error("The file " + path + " is empty.")
+    if (strpos(header, ";") & !strpos(header, ",")) {
+        und_error("The file " + path + " has semicolons between the values instead of commas. Save it as a CSV file with commas.")
+    }
+    csv.path = path
     current = st_framecurrent()
     st_framecurrent(frame)
     rc = _stata("import delimited using " + char(96) + char(34) + path + char(34) + char(39) +
@@ -213,6 +223,9 @@ struct und_csv scalar und_read_csv(string scalar path, string scalar frame)
     }
     st_framecurrent(current)
     if (rc) und_error("The file " + path + " could not be read.")
+    if (any(strpos(csv.values, uchar(65533))) | any(ustrinvalidcnt(csv.values))) {
+        und_error("The file " + path + " is not saved as UTF-8, so its accents cannot be read. In Excel, save it as CSV UTF-8.")
+    }
     return(csv)
 }
 
@@ -231,7 +244,13 @@ string colvector und_column(struct und_csv scalar csv, string scalar name)
 real colvector und_number_column(struct und_csv scalar csv, string scalar name)
 {
     // A column as numbers. NA (R) and missing (Julia) are missing values.
-    return(strtoreal(und_column(csv, name)))
+    string colvector text
+    real colvector number, wrong
+    text = und_column(csv, name)
+    number = strtoreal(text)
+    wrong = und_which((number :>= .) :& (text :!= "") :& (text :!= ".") :& (text :!= "NA") :& (text :!= "NaN") :& (text :!= "missing"))
+    if (rows(wrong)) und_error("The column " + name + " of " + csv.path + " has a value that is not a number: " + text[wrong[1]])
+    return(number)
 }
 
 string matrix und_numbers(real matrix values)

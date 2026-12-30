@@ -25,6 +25,7 @@ struct und_trends {
     real colvector y                    // the outcome that is used, given the option covariates
     real colvector n, var
     string colvector anonymize_size
+    string colvector freqs, implementations         // as in the files ("" in files from earlier versions)
     string scalar date_format, freq, weights, covariates, implementation
     real scalar any_rows, has_lambda
 }
@@ -63,6 +64,14 @@ void und_check_repeated_silos(string colvector silos, string colvector files)
               ". Keep only one of them in the folder.")
 }
 
+string scalar und_used_covariates(string colvector values)
+{
+    // The covariates, from a silo that ran stage two with covariates
+    string scalar chosen
+    chosen = und_first_value(select(values, values :!= "none"))
+    return(chosen == "" ? "none" : chosen)
+}
+
 string scalar und_first_value(string colvector values)
 {
     // The first value that is not missing
@@ -76,8 +85,9 @@ struct und_trends scalar und_read_trends(string scalar folder, real scalar covar
     struct und_trends scalar trends
     struct und_csv scalar csv
     string colvector files, file, freq, weights, covariate_lists, implementation, formats
+    string rowvector needed
     string scalar y_name
-    real scalar i
+    real scalar i, j
     files = und_files(folder, "trends_data_*.csv")
     trends.any_rows = trends.has_lambda = 0
     trends.silo = trends.time_text = trends.treatment_text = trends.anonymize_size = J(0, 1, "")
@@ -85,6 +95,10 @@ struct und_trends scalar und_read_trends(string scalar folder, real scalar covar
     file = freq = weights = covariate_lists = implementation = formats = J(0, 1, "")
     for (i = 1; i <= rows(files); i++) {
         csv = und_read_csv(files[i], frame)
+        needed = ("silo_name", "treatment_time", "time", "mean_outcome", "covariates", "date_format", "freq", "n")
+        for (j = 1; j <= cols(needed); j++) {
+            if (!und_has_column(csv, needed[j])) und_error(files[i] + " is not a trends data CSV file: it has no column " + needed[j] + ".")
+        }
         if (rows(csv.values) == 0) continue
         trends.any_rows = 1
         file = file \ J(rows(csv.values), 1, pathbasename(files[i]))
@@ -109,8 +123,10 @@ struct und_trends scalar und_read_trends(string scalar folder, real scalar covar
     und_check_repeated_silos(trends.silo, file)
     trends.date_format = und_check_date_format(und_first_value(formats), "date_format in the trends data")
     trends.freq = und_first_value(freq)
+    trends.freqs = freq
+    trends.implementations = implementation
     trends.weights = und_first_value(weights)
-    trends.covariates = und_first_value(covariate_lists)
+    trends.covariates = und_used_covariates(covariate_lists)
     trends.implementation = und_first_value(implementation)
     trends.time = und_parse_dates(trends.time_text, trends.date_format)
     trends.treatment = J(rows(trends.silo), 1, .)
@@ -135,6 +151,8 @@ void und_keep_trends(struct und_trends scalar trends, real colvector keep)
     trends.n = trends.n[k]
     trends.var = trends.var[k]
     trends.anonymize_size = trends.anonymize_size[k]
+    trends.freqs = trends.freqs[k]
+    trends.implementations = trends.implementations[k]
 }
 
 struct und_diffs scalar und_read_diffs(string scalar folder, real scalar covariates, string scalar frame)
@@ -179,7 +197,7 @@ struct und_diffs scalar und_read_diffs(string scalar folder, real scalar covaria
     diffs.date_format = und_check_date_format(und_first_value(formats), "date_format in the filled diff_df files")
     diffs.freq = und_first_value(freq)
     diffs.weights = und_first_value(weights)
-    diffs.covariates = und_first_value(covariate_lists)
+    diffs.covariates = und_used_covariates(covariate_lists)
     diffs.implementation = und_first_value(implementation)
     diffs.start_text = und_first_value(starts)
     diffs.end_text = und_first_value(ends)
@@ -301,6 +319,55 @@ void und_check_trends(struct und_trends scalar trends, real scalar covariates, s
     treated = uniqrows(select(trends.treatment, trends.treatment :< .))
     if (any(und_match(treated, trends.time) :== 0)) {
         und_error("No period in the trends data CSV files starts at the treatment time. Rerun undid_stage_two with this version of undid.")
+    }
+}
+
+void und_check_same_periods(struct und_trends scalar trends)
+{
+    // Were the files of all silos made with the same empty_diff_df.csv? They then have the same length of a
+    // period, and the same periods between the first and the last one that they share. (Files from earlier
+    // versions are not compared.)
+    string colvector silos, keys, different
+    real colvector rows_of, times, usual, own, shared, counts
+    real scalar i, u, first, last
+    rows_of = und_which((trends.implementations :!= "") :& (trends.implementations :!= "NA"))
+    if (rows(rows_of) == 0) return
+    silos = und_unique(trends.silo[rows_of])
+    keys = J(rows(silos), 1, "")
+    for (i = 1; i <= rows(silos); i++) {
+        own = und_which(trends.silo :== silos[i])
+        keys[i] = trends.freqs[own[1]] + ":" + invtokens(strofreal(sort(trends.time[own], 1))')
+    }
+    // The most common periods are the usual ones
+    counts = J(rows(silos), 1, 0)
+    for (i = 1; i <= rows(silos); i++) counts[i] = sum(keys :== keys[i])
+    u = selectindex(counts :== max(counts))[1]
+    usual = sort(trends.time[und_which(trends.silo :== silos[u])], 1)
+    different = J(0, 1, "")
+    for (i = 1; i <= rows(silos); i++) {
+        if (keys[i] == keys[u]) continue
+        times = sort(trends.time[und_which(trends.silo :== silos[i])], 1)
+        first = max((times[1], usual[1]))
+        last = min((times[rows(times)], usual[rows(usual)]))
+        own = select(times, (times :>= first) :& (times :<= last))
+        shared = select(usual, (usual :>= first) :& (usual :<= last))
+        if (substr(keys[i], 1, strpos(keys[i], ":")) != substr(keys[u], 1, strpos(keys[u], ":")) | own != shared) different = different \ silos[i]
+    }
+    if (rows(different)) {
+        und_error("The files of the following silos were made with another empty_diff_df.csv than those of the other silos, as they have " +
+                  "other periods: " + und_join(different) + ". All silos need to run undid_stage_two with the same empty_diff_df.csv.")
+    }
+}
+
+void und_warn_missing_files(string colvector silos, string colvector used, string scalar name, string scalar used_name)
+{
+    // Silos that have only one of the two kinds of files, and not the one that is used
+    string colvector absent
+    absent = und_unique(silos)
+    absent = select(absent, und_match(absent, used) :== 0)
+    if (rows(absent)) {
+        und_warn("The following silos have a " + name + " CSV file but no " + used_name + " CSV file in the folder, so they are left out: " +
+                 und_join(absent))
     }
 }
 
@@ -487,6 +554,12 @@ void und_stage_three(string scalar frame)
             und_error("No filled_diff_df_*.csv files found in: " + opt.dir_path + ". They are needed for implementation(blended). " +
                       "implementation(region) only needs the trends data.")
         }
+    }
+
+    if (trends.any_rows) und_check_same_periods(trends)
+    if (trends.any_rows & diffs.any_rows) {
+        if (use_trends) und_warn_missing_files(diffs.silo, trends.silo, "filled_diff_df", "trends_data")
+        else und_warn_missing_files(trends.silo, diffs.silo, "trends_data", "filled_diff_df")
     }
 
     // Policies, and the weights that can be used

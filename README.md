@@ -105,7 +105,7 @@ If a treatment time falls inside a period, observations from the treatment time 
   - `year month week day years months weeks days`
 
 - **covariates** (*string, optional*):  
-  A string specifying covariates to be considered at each silo. If left blank uses covariates from `init.csv`. 
+  A string specifying covariates to be considered at each silo. If left blank uses the covariates in the column `covariates` of the `init.csv`, separated by semicolons.
 
 - **freq_multiplier** (*integer, optional*):  
   Specify if the frequency should be multiplied by a non-zero integer. For example, if the time periods to consider are two years, set `freq("years") freq_multiplier(2)`.
@@ -433,10 +433,10 @@ Combines all of the `trends_data_silo_name.csv` files and uses this data to plot
   Silo names separated by spaces, indicating to only include these silos in the plot.
 
 - **treated_colours** (*string, optional*):
-  Different colours seprated by spaces, used to select the colours used for treated silos when the 'plot' argument is set to either "silo" or "conditional". Defaults to "cranberry maroon red orange_red dkorange sienna brown gold pink magenta purple".
+  Different colours separated by spaces, used to select the colours used for treated silos when the 'plot' argument is set to either "silo" or "conditional". Defaults to "cranberry maroon red orange_red dkorange sienna brown gold pink magenta purple".
 
 - **control_colours** (*string, optional*):
-  Different colours seprated by spaces, used to select the colours used for control silos when the 'plot' argument is set to either "silo" or "conditional". By default, "conditional" shows them in grey. The other plots default to "navy dknavy blue midblue ltblue teal dkgreen emerald forest_green mint cyan".
+  Different colours separated by spaces, used to select the colours used for control silos when the 'plot' argument is set to either "silo" or "conditional". By default, "conditional" shows them in grey. The other plots default to "navy dknavy blue midblue ltblue teal dkgreen emerald forest_green mint cyan".
 
 - **ci** (*real, optional*):
   Between 0 and 1, used to indicate the confidence interval for event study plots, i.e. when the 'plot' argument is set to  "event". Setting to 0 toggles off the confidence intervals. Defaults to 0.95.

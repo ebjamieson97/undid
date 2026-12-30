@@ -177,9 +177,9 @@ real scalar und_check_diff_columns(struct und_csv scalar csv)
     common = und_has_column(csv, "common_treatment_time")
     needed = shared, (common ? "common_treatment_time" : ("gvar", "diff_times", "gt", "RI"))
     for (j = 1; j <= cols(needed); j++) {
-        if (!und_has_column(csv, needed[j])) und_error("The CSV file is not a diff_df CSV file: it has no column " + needed[j] + ".")
+        if (!und_has_column(csv, needed[j])) und_error(csv.path + " is not a diff_df CSV file: it has no column " + needed[j] + ".")
     }
-    if (rows(csv.values) == 0) und_error("The diff_df CSV file has no rows.")
+    if (rows(csv.values) == 0) und_error(csv.path + " has no rows.")
     return(common)
 }
 

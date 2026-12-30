@@ -41,4 +41,4 @@ fails_with "plot must be one of" : undid_plot, dir_path("data/staggered") plot(a
 fails_with "ci must be" : undid_plot, dir_path("data/staggered") plot(event) ci(95)
 fails_with "groupmin must be" : undid_plot, dir_path("data/staggered") plot(event) groupmin(0)
 fails_with "within the event window" : undid_plot, dir_path("data/staggered") plot(event) event_window(50 60)
-fails_with "do not exist in the data" : undid_plot, dir_path("data/staggered") only(1)
+fails_with "No data remaining" : undid_plot, dir_path("data/staggered") only(1)
