@@ -48,6 +48,21 @@ string colvector und_files(string scalar folder, string scalar pattern)
     return(folder + "/" :+ sort(files, 1))
 }
 
+void und_check_repeated_silos(string colvector silos, string colvector files)
+{
+    // A silo in more than one of the files that are combined, such as a file and a second download of
+    // it, is an error. files has the file of every row.
+    string matrix pairs
+    real colvector k
+    if (rows(silos) == 0) return
+    pairs = und_unique((silos, files))
+    k = und_which(und_match(pairs[., 1], pairs[., 1]) :!= (1::rows(pairs)))
+    if (rows(k) == 0) return
+    k = und_which(pairs[., 1] :== pairs[k[1], 1])
+    und_error("The silo " + pairs[k[1], 1] + " is in more than one CSV file: " + und_join(pairs[k, 2]) +
+              ". Keep only one of them in the folder.")
+}
+
 string scalar und_first_value(string colvector values)
 {
     // The first value that is not missing
@@ -60,18 +75,19 @@ struct und_trends scalar und_read_trends(string scalar folder, real scalar covar
 {
     struct und_trends scalar trends
     struct und_csv scalar csv
-    string colvector files, freq, weights, covariate_lists, implementation, formats
+    string colvector files, file, freq, weights, covariate_lists, implementation, formats
     string scalar y_name
     real scalar i
     files = und_files(folder, "trends_data_*.csv")
     trends.any_rows = trends.has_lambda = 0
     trends.silo = trends.time_text = trends.treatment_text = trends.anonymize_size = J(0, 1, "")
     trends.y = trends.n = trends.var = J(0, 1, .)
-    freq = weights = covariate_lists = implementation = formats = J(0, 1, "")
+    file = freq = weights = covariate_lists = implementation = formats = J(0, 1, "")
     for (i = 1; i <= rows(files); i++) {
         csv = und_read_csv(files[i], frame)
         if (rows(csv.values) == 0) continue
         trends.any_rows = 1
+        file = file \ J(rows(csv.values), 1, pathbasename(files[i]))
         trends.silo = trends.silo \ und_column(csv, "silo_name")
         trends.time_text = trends.time_text \ und_column(csv, "time")
         trends.treatment_text = trends.treatment_text \ und_column(csv, "treatment_time")
@@ -90,6 +106,7 @@ struct und_trends scalar und_read_trends(string scalar folder, real scalar covar
         formats = formats \ und_column(csv, "date_format")
     }
     if (!trends.any_rows) return(trends)
+    und_check_repeated_silos(trends.silo, file)
     trends.date_format = und_check_date_format(und_first_value(formats), "date_format in the trends data")
     trends.freq = und_first_value(freq)
     trends.weights = und_first_value(weights)
@@ -125,20 +142,21 @@ struct und_diffs scalar und_read_diffs(string scalar folder, real scalar covaria
     // Files for common adoption, which earlier versions wrote, are left out
     struct und_diffs scalar diffs
     struct und_csv scalar csv
-    string colvector files, gt, g, freq, weights, covariate_lists, implementation, formats, starts, ends
+    string colvector files, file, gt, g, freq, weights, covariate_lists, implementation, formats, starts, ends
     string scalar suffix
     real colvector o
     real scalar i
     files = und_files(folder, "filled_diff_df_*.csv")
     suffix = (covariates ? "_covariates" : "")
     diffs.any_rows = 0
-    diffs.silo = diffs.anonymize_size = gt = g = freq = weights = covariate_lists = implementation = formats = starts = ends = J(0, 1, "")
+    diffs.silo = diffs.anonymize_size = file = gt = g = freq = weights = covariate_lists = implementation = formats = starts = ends = J(0, 1, "")
     diffs.treat = diffs.diff = diffs.var = diffs.n = diffs.n_t = J(0, 1, .)
     for (i = 1; i <= rows(files); i++) {
         csv = und_read_csv(files[i], frame)
         if (und_has_column(csv, "common_treatment_time") | rows(csv.values) == 0) continue
         (void) und_check_diff_columns(csv)
         diffs.any_rows = 1
+        file = file \ J(rows(csv.values), 1, pathbasename(files[i]))
         diffs.silo = diffs.silo \ und_column(csv, "silo_name")
         g = g \ und_column(csv, "gvar")
         gt = gt \ und_column(csv, "gt")
@@ -157,6 +175,7 @@ struct und_diffs scalar und_read_diffs(string scalar folder, real scalar covaria
         ends = ends \ und_column(csv, "end_time")
     }
     if (!diffs.any_rows) return(diffs)
+    und_check_repeated_silos(diffs.silo, file)
     diffs.date_format = und_check_date_format(und_first_value(formats), "date_format in the filled diff_df files")
     diffs.freq = und_first_value(freq)
     diffs.weights = und_first_value(weights)
@@ -206,6 +225,17 @@ string scalar und_read_agg()
     if (agg == "" | agg == "none") return(agg == "" ? "cohort" : agg)
     st_local("agg", agg)
     return(und_option("agg", "cohort", und_agg_names()))
+}
+
+string colvector und_chosen_silos(string scalar option, string colvector silos)
+{
+    // The silos in only() or omit(), with a warning about names that are not in the data
+    string colvector chosen, unknown
+    chosen = und_names(st_local(option), silos)
+    if (rows(chosen) == 0) return(chosen)
+    unknown = select(chosen, und_match(chosen, silos) :== 0)
+    if (rows(unknown)) und_warn("The following names in " + option + "() are not silos in the data: " + und_join(unknown))
+    return(chosen)
 }
 
 string colvector und_silo_policies(string scalar text, string colvector silos, real colvector treated, real scalar by_policy)
@@ -435,9 +465,9 @@ void und_stage_three(string scalar frame)
     treated = J(rows(silos), 1, 0)
     if (diffs.any_rows) treated = treated :| (und_match(silos, select(diffs.silo, diffs.treat :== 1)) :> 0)
     if (trends.any_rows) treated = treated :| (und_match(silos, select(trends.silo, trends.treatment :< .)) :> 0)
-    chosen = und_names(st_local("only"), silos)
+    chosen = und_chosen_silos("only", silos)
     keep = (rows(chosen) ? und_match(silos, chosen) :> 0 : J(rows(silos), 1, 1))
-    chosen = und_names(st_local("omit"), silos)
+    chosen = und_chosen_silos("omit", silos)
     if (rows(chosen)) keep = keep :& (und_match(silos, chosen) :== 0)
     if (!any(keep)) und_error("No data remaining after applying only() and omit(). Check that the silo names match those in the data.")
     if (!all(keep)) {

@@ -208,6 +208,8 @@ struct und_csv scalar und_read_csv(string scalar path, string scalar frame)
     if (rc == 0) {
         csv.names = st_nvar() ? st_varname(1..st_nvar()) : J(1, 0, "")
         csv.values = st_nvar() ? strtrim(st_sdata(., .)) : J(0, 0, "")
+        // Spreadsheet programs can add empty rows
+        if (rows(csv.values)) csv.values = select(csv.values, rowsum(csv.values :!= "") :> 0)
     }
     st_framecurrent(current)
     if (rc) und_error("The file " + path + " could not be read.")

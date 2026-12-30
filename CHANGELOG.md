@@ -29,5 +29,6 @@ Version 3.0.0 matches version 4.0.0 of the R package [undidR](https://github.com
   * only draws event study confidence intervals for estimates from at least three treated silos (option `groupmin()`),
   * now uses HC1 standard errors by default, like `undid_stage_three`.
 * `undid_stage_three` also returns the ATT(r,t)'s in `r(att_rt)`, the ATTs of the policies in `r(policies)`, and the settings.
+* `undid_stage_three` stops if the folder has two files of the same silo, such as a file that was downloaded twice, and warns about names in `only()` and `omit()` that are not silos in the data.
 * Silo names can contain spaces.
 * All commands are faster. With 51 silos and 12 years, stage two for all silos takes 2.3 seconds instead of 25, and stage three 0.8 seconds instead of 7.

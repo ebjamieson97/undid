@@ -75,6 +75,36 @@ local att = r(att)
 quietly undid_stage_three, dir_path("data/staggered") only(46 54 23 86 32 58 64 59 85 57) nperm(400)
 assert `att' == r(att)
 
+// A name that is not in the data
+warns_with "names in omit() are not silos in the data: 72" : undid_stage_three, dir_path("data/staggered") omit(72 71 73) nperm(400)
+assert `att' == r(att)
+
+// A second copy of a file is an error. Empty rows are ignored.
+foreach kind in filled_diff_df trends_data {
+    tempfile copies
+    mkdir "`copies'"
+    local files : dir "data/staggered" files "*.csv"
+    foreach file of local files {
+        quietly copy "data/staggered/`file'" "`copies'/`file'"
+    }
+    quietly copy "data/staggered/`kind'_71.csv" "`copies'/`kind'_71 (1).csv"
+    fails_with "The silo 71 is in more than one CSV file: `kind'_71 (1).csv, `kind'_71.csv" : undid_stage_three, dir_path("`copies'")
+}
+erase "`copies'/trends_data_71 (1).csv"
+quietly undid_stage_three, dir_path("data/staggered") nperm(400)
+local att = r(att)
+foreach file of local files {
+    file open csv using "`copies'/`file'", read text
+    file read csv line
+    file close csv
+    local commas = strlen("`line'") - strlen(subinstr("`line'", ",", "", .))
+    file open csv using "`copies'/`file'", write text append
+    file write csv (`commas' * ",") _n
+    file close csv
+}
+quietly undid_stage_three, dir_path("`copies'") nperm(400)
+assert reldif(`att', r(att)) < 1e-12
+
 // Errors and warnings
 local three undid_stage_three, dir_path("data/staggered")
 fails_with "agg must be one of" : `three' agg(state)

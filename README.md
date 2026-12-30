@@ -487,4 +487,7 @@ undid_plot, dir_path("C:/Users/User/Documents/Files From Silos") plot("condition
 - `mm/dd/yyyy` → 08/25/1990
 - `mm-dd-yyyy` → 08-25-1990
 - `mmddyyyy` → 08251990
+- `mm/yyyy` → 08/1990
+- `mm-yyyy` → 08-1990
+- `mmyyyy` → 081990
 - `yyyy` → 1990

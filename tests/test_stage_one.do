@@ -75,6 +75,15 @@ warns_with "treated at or before the start time" : undid_diff, `start' date_form
 undid_init, silo_names("a b c") treatment_times("2003 2004 control") `rest'
 warns_with "THE ESTIMATES MAY BE BIASED" : undid_diff, `start' date_format("yyyy") freq("year") freq_multiplier(2)
 
+// Dates that are months
+foreach separator in "-" "/" "" {
+    undid_init, silo_names("a b c") start_times("01`separator'2000") end_times("06`separator'2000") ///
+        treatment_times("03`separator'2000 04`separator'2000 control") filepath("`folder'")
+    undid_diff, `start' date_format("mm`separator'yyyy") freq("month")
+    quietly import delimited using "`folder'/empty_diff_df.csv", clear varnames(1) stringcols(_all)
+    assert gvar[1] == "03`separator'2000" & diff_times[1] == "03`separator'2000;02`separator'2000"
+}
+
 // A treatment inside a period starts with the next period
 undid_init, silo_names("a b") start_times("2000-01-01") end_times("2009-12-31") treatment_times("2005-07-01 control") filepath("`folder'")
 undid_diff, `start' date_format("yyyy-mm-dd") freq("year")

@@ -18,7 +18,7 @@ mata:
 string rowvector und_date_formats()
 {
     return(("ddmonyyyy", "yyyym00", "yyyy/mm/dd", "yyyy-mm-dd", "yyyymmdd", "yyyy/dd/mm", "yyyy-dd-mm", "yyyyddmm",
-            "dd/mm/yyyy", "dd-mm-yyyy", "ddmmyyyy", "mm/dd/yyyy", "mm-dd-yyyy", "mmddyyyy", "yyyy"))
+            "dd/mm/yyyy", "dd-mm-yyyy", "ddmmyyyy", "mm/dd/yyyy", "mm-dd-yyyy", "mmddyyyy", "mm/yyyy", "mm-yyyy", "mmyyyy", "yyyy"))
 }
 
 string scalar und_check_date_format(string scalar date_format, string scalar name)
@@ -62,7 +62,7 @@ real colvector und_parse_dates(string colvector text, string scalar date_format)
         pattern = date_format
         y = strtoreal(substr(s, strpos(pattern, "yyyy"), 4)) :/ (strlen(s) :== strlen(pattern))
         m = strtoreal(substr(s, strpos(pattern, "mm"), 2))
-        d = strtoreal(substr(s, strpos(pattern, "dd"), 2))
+        if (strpos(pattern, "dd")) d = strtoreal(substr(s, strpos(pattern, "dd"), 2))
     }
     dates = mdy(m, d, y)
     bad = und_which(dates :>= .)

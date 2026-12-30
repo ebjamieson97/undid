@@ -162,6 +162,7 @@ c0047,three 5,W:'nperm' is less than 399.
 c0093,diff,"W:The following silos are treated at or before the start time (1999-12-01), so they have no period before treatment and cannot serve as controls. They are left out: 31"
 c0093,two 13,"W:Collinear covariates were dropped for `implementation = ""blended""`: x2_b (2004-05-26;2000-11-29, 2003-11-26;2001-11-28, 2004-05-26;2001-11-28 and 1 more); x2_c (2001-11-28;2000-11-29, 2003-11-26;2000-11-29, 2004-05-26;2000-11-29 and 2 more); x2_d (2001-11-28;2000-11-29, 2003-05-28;2000-11-29, 2003-11-26;2000-11-29 and 3 more). Which of them is dropped depends on the order in which the covariates are listed, and the estimates can depend on that choice."
 c0093,two B.C.,W:Found missing values in the following columns:   x2: 2 Dropped 2 row(s) with missing values. 185 row(s) remain.
+c0093,three 1,"W:The following names in 'omit' are not silos in the data: 31"
 c0093,three 1,"W:Selected weights require values for n_t but all of these are missing. Setting `weights = ""none""`."
 c0093,three 1,"W:No difference is available for 42 of the 42 combinations of silo and (treatment time;period): 13 (2001-05-30;2001-05-30), B.C. (2001-05-30;2001-05-30), s6 (2001-05-30;2001-05-30), 13 (2001-05-30;2001-11-28), B.C. (2001-05-30;2001-11-28), and 37 more. These are left out."
 c0093,three 1,E:No treated silo has a difference for the same treatment time and period as a control silo. Unable to compute any ATTs.
