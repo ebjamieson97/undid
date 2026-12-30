@@ -328,6 +328,81 @@ undid_stage_three, dir_path("C:/Users/User/Documents/Files From Silos") agg("pol
     treated_policies(71 A 58 A 64 A 59 B 85 B 57 B 72 B 61 B 34 B 88 B) combine_policies(1)
 ```
 
+#### Same results as `didint`
+
+If the data can be pooled, the [didint](https://github.com/ebjamieson97/didint) package can be used instead. With `implementation("region")`, `undid_stage_three` gives the same results as `didint` with `ccc(region)`, although no silo shares its data. This example repeats [the first example of the didint guide](https://github.com/ebjamieson97/didint/blob/main/docs/guide.md#staggered-adoption), which uses all 51 silos and three covariates.
+
+Here, the silos compute both implementations (`implementation("both")` in stage one), and `implementation()` in stage three sets which one is used. Run it in a new folder, because stage three reads all files of the silos in the folder.
+```stata
+import delimited "https://raw.githubusercontent.com/ebjamieson97/DiDInt.jl/main/test/data/merit.csv", clear asdouble
+
+// The treatment time of every silo
+quietly levelsof state, local(silos)
+local treated "34 57 58 59 61 64 71 72 85 88"
+local years   "2000 1998 1993 1997 1999 1996 1991 1998 1997 2000"
+local times ""
+foreach silo of local silos {
+    local i : list posof "`silo'" in treated
+    if `i' local time : word `i' of `years'
+    else local time "control"
+    local times "`times' `time'"
+}
+
+// Stage one
+undid_init, silo_names(`silos') start_times(1989) end_times(2000) treatment_times(`times') filepath(".")
+undid_diff, init_filepath("init.csv") date_format("yyyy") freq("year") ///
+    covariates(male asian black) implementation("both") filepath(".")
+
+// Stage two, which every silo would run on its own data
+foreach silo of local silos {
+    undid_stage_two if state == `silo', empty_diff_filepath("empty_diff_df.csv") silo_name("`silo'") ///
+        time_column(year) outcome_column(coll) filepath(".")
+}
+
+// Stage three
+undid_stage_three, dir_path(".") covariates(1) implementation("region") nperm(399) seed(1234)
+
+undid: Sub-Aggregate ATTs
+----------------------------------------------------------------------
+               |                            Jackknife  Jackkn.      RI
+Treatment Time |      ATT       SE   p-val         SE    p-val   p-val
+---------------+------------------------------------------------------
+1991           |   0.0553   0.0222   0.034          .        .   0.470
+1993           |   0.0504   0.0162   0.017          .        .   0.475
+1996           |   0.0424   0.0256   0.173          .        .   0.542
+1997           |   0.0607   0.0236   0.037     0.0329    0.071   0.253
+1998           |   0.0398   0.0407   0.373     0.0813    0.627   0.500
+1999           |   0.0017   0.0035   0.707          .        .   0.985
+2000           |  -0.0253   0.0333   0.586     0.0971    0.795   0.767
+----------------------------------------------------------------------
+
+------------------------------
+   undid: Aggregate Results
+------------------------------
+Adoption: staggered
+Aggregation: cohort
+Weighting: both
+Covariates: male asian black
+Implementation: region
+Periods: 1 year, from 1989 to 2000
+Aggregate ATT: .04624138
+Standard error: .00769881
+p-value: .00095924
+Jackknife SE: .01235155
+Jackknife p-value: .00046902
+RI p-value: .13
+Permutations: 399
+```
+
+The estimates, standard errors, and p-values are those in the didint guide, also for each treatment time.
+
+| | ATT | Standard error | Jackknife standard error |
+|---|---|---|---|
+| `didint` with `ccc(region)` | 0.0462414 | 0.0076988 | 0.0123516 |
+| `undid_stage_three` with `implementation("region")` | 0.0462414 | 0.0076988 | 0.0123516 |
+
+`implementation("blended")` uses the same files and gives an aggregate ATT of 0.0429.
+
 #### 5. `undid_plot` - Plots parallel trends figures or event study plots
 
 Combines all of the `trends_data_silo_name.csv` files and uses this data to plot parallel trends figures or event study plots.
