@@ -461,7 +461,7 @@ void und_stage_three(string scalar frame)
 
     // Policies, and the weights that can be used
     policies = und_silo_policies(st_local("treated_policies"), silos, treated, opt.by_policy)
-    opt.weights = (weights != "" ? weights : strlower(trends.any_rows ? trends.weights : diffs.weights))
+    opt.weights = (weights != "" ? weights : strlower(trends.weights != "" ? trends.weights : diffs.weights))
     if (!anyof(("none", "diff", "att", "both"), opt.weights)) opt.weights = "both"
 
     // The differences of the silos under staggered adoption

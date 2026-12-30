@@ -33,6 +33,25 @@ assert mreldif(blended, region) < 1e-12
 assert r(agg) == "cohort" & r(weights) == "both" & r(period) == "1 year" & r(start_date) == "1989"
 assert rowsof(r(undid)) == 5 & colsof(r(undid)) == 7
 
+// Trends data from earlier versions do not have the weights chosen in stage one. The filled diff
+// files do.
+tempfile folder
+mkdir "`folder'"
+local files : dir "data/staggered" files "*.csv"
+foreach file of local files {
+    quietly import delimited using "data/staggered/`file'", clear stringcols(_all) varnames(1) case(preserve)
+    if strpos("`file'", "trends_data_") == 1 drop weights
+    else capture replace weights = "none"
+    quietly export delimited using "`folder'/`file'", replace
+}
+clear
+quietly undid_stage_three, dir_path("`folder'") nperm(400)
+assert r(weights) == "none"
+foreach file of local files {
+    erase "`folder'/`file'"
+}
+rmdir "`folder'"
+
 // The same seed gives the same p-values
 quietly undid_stage_three, dir_path("data/staggered") seed(5) nperm(500)
 matrix first = r(undid)
